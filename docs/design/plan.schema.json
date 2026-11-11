@@ -1,0 +1,744 @@
+{
+  "$defs": {
+    "Col": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "col",
+          "default": "col",
+          "title": "Kind",
+          "type": "string"
+        },
+        "slot": {
+          "title": "Slot",
+          "type": "string"
+        }
+      },
+      "required": [
+        "slot"
+      ],
+      "title": "Col",
+      "type": "object"
+    },
+    "ColumnSlot": {
+      "additionalProperties": false,
+      "properties": {
+        "kinds": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Kinds",
+          "type": "array"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "name_required": {
+          "default": false,
+          "title": "Name Required",
+          "type": "boolean"
+        },
+        "names": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Names",
+          "type": "array"
+        },
+        "needs_semantics": {
+          "default": false,
+          "title": "Needs Semantics",
+          "type": "boolean"
+        },
+        "optional": {
+          "default": false,
+          "title": "Optional",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "name",
+        "kinds"
+      ],
+      "title": "ColumnSlot",
+      "type": "object"
+    },
+    "Ctx": {
+      "additionalProperties": false,
+      "properties": {
+        "attr": {
+          "enum": [
+            "source_id",
+            "dataset_id",
+            "resource_hash",
+            "src_row"
+          ],
+          "title": "Attr",
+          "type": "string"
+        },
+        "kind": {
+          "const": "ctx",
+          "default": "ctx",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "attr"
+      ],
+      "title": "Ctx",
+      "type": "object"
+    },
+    "ExampleQuery": {
+      "additionalProperties": false,
+      "properties": {
+        "question": {
+          "title": "Question",
+          "type": "string"
+        },
+        "sql": {
+          "title": "Sql",
+          "type": "string"
+        }
+      },
+      "required": [
+        "question",
+        "sql"
+      ],
+      "title": "ExampleQuery",
+      "type": "object"
+    },
+    "Fn": {
+      "additionalProperties": false,
+      "description": "Call into the Vocabulary (core + domain-pack functions). Names are checked by check_plan, not by the type.",
+      "properties": {
+        "args": {
+          "default": [],
+          "items": {
+            "discriminator": {
+              "mapping": {
+                "col": "#/$defs/Col",
+                "ctx": "#/$defs/Ctx",
+                "fn": "#/$defs/Fn",
+                "lit": "#/$defs/Lit",
+                "sem": "#/$defs/Sem"
+              },
+              "propertyName": "kind"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/Col"
+              },
+              {
+                "$ref": "#/$defs/Lit"
+              },
+              {
+                "$ref": "#/$defs/Sem"
+              },
+              {
+                "$ref": "#/$defs/Ctx"
+              },
+              {
+                "$ref": "#/$defs/Fn"
+              }
+            ]
+          },
+          "title": "Args",
+          "type": "array"
+        },
+        "kind": {
+          "const": "fn",
+          "default": "fn",
+          "title": "Kind",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "Fn",
+      "type": "object"
+    },
+    "InSet": {
+      "additionalProperties": false,
+      "properties": {
+        "col": {
+          "title": "Col",
+          "type": "string"
+        },
+        "kind": {
+          "const": "in_set",
+          "default": "in_set",
+          "title": "Kind",
+          "type": "string"
+        },
+        "values": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Values",
+          "type": "array"
+        }
+      },
+      "required": [
+        "col",
+        "values"
+      ],
+      "title": "InSet",
+      "type": "object"
+    },
+    "LineageIntact": {
+      "additionalProperties": false,
+      "description": "`_src_row` exists, is never null and is unique in the output, so every output row names its source row.\nThe executor appends it to every output table; a plan cannot omit it.",
+      "properties": {
+        "kind": {
+          "const": "lineage_intact",
+          "default": "lineage_intact",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "title": "LineageIntact",
+      "type": "object"
+    },
+    "Lit": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "lit",
+          "default": "lit",
+          "title": "Kind",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        }
+      },
+      "required": [
+        "value"
+      ],
+      "title": "Lit",
+      "type": "object"
+    },
+    "LossFree": {
+      "additionalProperties": false,
+      "description": "Every output value that came from a non-null input must be non-null: casts may not silently drop data.",
+      "properties": {
+        "cols": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Cols",
+          "type": "array"
+        },
+        "kind": {
+          "const": "loss_free",
+          "default": "loss_free",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "cols"
+      ],
+      "title": "LossFree",
+      "type": "object"
+    },
+    "NotNull": {
+      "additionalProperties": false,
+      "properties": {
+        "cols": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Cols",
+          "type": "array"
+        },
+        "kind": {
+          "const": "not_null",
+          "default": "not_null",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "cols"
+      ],
+      "title": "NotNull",
+      "type": "object"
+    },
+    "OutCol": {
+      "additionalProperties": false,
+      "properties": {
+        "concept": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Concept"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "dtype": {
+          "enum": [
+            "text",
+            "double",
+            "bigint",
+            "bool",
+            "date",
+            "timestamp"
+          ],
+          "title": "Dtype",
+          "type": "string"
+        },
+        "evidence": {
+          "default": false,
+          "title": "Evidence",
+          "type": "boolean"
+        },
+        "expr": {
+          "discriminator": {
+            "mapping": {
+              "col": "#/$defs/Col",
+              "ctx": "#/$defs/Ctx",
+              "fn": "#/$defs/Fn",
+              "lit": "#/$defs/Lit",
+              "sem": "#/$defs/Sem"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/Col"
+            },
+            {
+              "$ref": "#/$defs/Lit"
+            },
+            {
+              "$ref": "#/$defs/Sem"
+            },
+            {
+              "$ref": "#/$defs/Ctx"
+            },
+            {
+              "$ref": "#/$defs/Fn"
+            }
+          ],
+          "title": "Expr"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "nullable": {
+          "default": true,
+          "title": "Nullable",
+          "type": "boolean"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Lit"
+            },
+            {
+              "$ref": "#/$defs/Sem"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        }
+      },
+      "required": [
+        "name",
+        "expr",
+        "dtype"
+      ],
+      "title": "OutCol",
+      "type": "object"
+    },
+    "PackRef": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "version": {
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "version"
+      ],
+      "title": "PackRef",
+      "type": "object"
+    },
+    "Range": {
+      "additionalProperties": false,
+      "properties": {
+        "col": {
+          "title": "Col",
+          "type": "string"
+        },
+        "hi": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hi"
+        },
+        "kind": {
+          "const": "range",
+          "default": "range",
+          "title": "Kind",
+          "type": "string"
+        },
+        "lo": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lo"
+        }
+      },
+      "required": [
+        "col"
+      ],
+      "title": "Range",
+      "type": "object"
+    },
+    "RowCount": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "row_count",
+          "default": "row_count",
+          "title": "Kind",
+          "type": "string"
+        },
+        "rule": {
+          "enum": [
+            "preserved",
+            "at_most_input"
+          ],
+          "title": "Rule",
+          "type": "string"
+        }
+      },
+      "required": [
+        "rule"
+      ],
+      "title": "RowCount",
+      "type": "object"
+    },
+    "RowsAccounted": {
+      "additionalProperties": false,
+      "description": "Every physical input row is either in the output or counted as dropped by a filter or by distinct_on.\nThe executor appends it to every output table; a plan cannot omit it.",
+      "properties": {
+        "kind": {
+          "const": "rows_accounted",
+          "default": "rows_accounted",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "title": "RowsAccounted",
+      "type": "object"
+    },
+    "Sem": {
+      "additionalProperties": false,
+      "description": "A field of the dataset's semantic binding for a slot, e.g. Sem(y, endpoint). Resolved at bind time.",
+      "properties": {
+        "attr": {
+          "enum": [
+            "endpoint",
+            "target",
+            "unit",
+            "value_kind",
+            "transform"
+          ],
+          "title": "Attr",
+          "type": "string"
+        },
+        "kind": {
+          "const": "sem",
+          "default": "sem",
+          "title": "Kind",
+          "type": "string"
+        },
+        "slot": {
+          "title": "Slot",
+          "type": "string"
+        }
+      },
+      "required": [
+        "slot",
+        "attr"
+      ],
+      "title": "Sem",
+      "type": "object"
+    },
+    "TableSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "caveats": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Caveats",
+          "type": "array"
+        },
+        "columns": {
+          "items": {
+            "$ref": "#/$defs/OutCol"
+          },
+          "title": "Columns",
+          "type": "array"
+        },
+        "conforms_to": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Conforms To"
+        },
+        "distinct_on": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Distinct On",
+          "type": "array"
+        },
+        "doc": {
+          "default": "",
+          "title": "Doc",
+          "type": "string"
+        },
+        "examples": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/ExampleQuery"
+          },
+          "title": "Examples",
+          "type": "array"
+        },
+        "filters": {
+          "default": [],
+          "items": {
+            "discriminator": {
+              "mapping": {
+                "col": "#/$defs/Col",
+                "ctx": "#/$defs/Ctx",
+                "fn": "#/$defs/Fn",
+                "lit": "#/$defs/Lit",
+                "sem": "#/$defs/Sem"
+              },
+              "propertyName": "kind"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/Col"
+              },
+              {
+                "$ref": "#/$defs/Lit"
+              },
+              {
+                "$ref": "#/$defs/Sem"
+              },
+              {
+                "$ref": "#/$defs/Ctx"
+              },
+              {
+                "$ref": "#/$defs/Fn"
+              }
+            ]
+          },
+          "title": "Filters",
+          "type": "array"
+        },
+        "invariants": {
+          "default": [],
+          "items": {
+            "discriminator": {
+              "mapping": {
+                "in_set": "#/$defs/InSet",
+                "lineage_intact": "#/$defs/LineageIntact",
+                "loss_free": "#/$defs/LossFree",
+                "not_null": "#/$defs/NotNull",
+                "range": "#/$defs/Range",
+                "row_count": "#/$defs/RowCount",
+                "rows_accounted": "#/$defs/RowsAccounted",
+                "unique": "#/$defs/Unique"
+              },
+              "propertyName": "kind"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/NotNull"
+              },
+              {
+                "$ref": "#/$defs/Unique"
+              },
+              {
+                "$ref": "#/$defs/InSet"
+              },
+              {
+                "$ref": "#/$defs/Range"
+              },
+              {
+                "$ref": "#/$defs/RowCount"
+              },
+              {
+                "$ref": "#/$defs/LossFree"
+              },
+              {
+                "$ref": "#/$defs/RowsAccounted"
+              },
+              {
+                "$ref": "#/$defs/LineageIntact"
+              }
+            ]
+          },
+          "title": "Invariants",
+          "type": "array"
+        },
+        "merge": {
+          "default": "append",
+          "enum": [
+            "append",
+            "dedupe"
+          ],
+          "title": "Merge",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "primary_key": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Primary Key",
+          "type": "array"
+        }
+      },
+      "required": [
+        "name",
+        "columns"
+      ],
+      "title": "TableSpec",
+      "type": "object"
+    },
+    "Unique": {
+      "additionalProperties": false,
+      "properties": {
+        "cols": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Cols",
+          "type": "array"
+        },
+        "kind": {
+          "const": "unique",
+          "default": "unique",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "cols"
+      ],
+      "title": "Unique",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "outputs": {
+      "items": {
+        "$ref": "#/$defs/TableSpec"
+      },
+      "minItems": 1,
+      "title": "Outputs",
+      "type": "array"
+    },
+    "pack": {
+      "$ref": "#/$defs/PackRef"
+    },
+    "requires": {
+      "items": {
+        "$ref": "#/$defs/ColumnSlot"
+      },
+      "title": "Requires",
+      "type": "array"
+    },
+    "schema_version": {
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "pack",
+    "requires",
+    "outputs"
+  ],
+  "title": "Plan",
+  "type": "object"
+}

@@ -1,0 +1,56 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+build/
+dist/
+uv.lock
+
+# Secrets: API keys go in .env (see .env.example)
+.env
+.env.*
+!.env.example
+
+# Bojagi workspaces and build outputs
+.airt/
+.bojagi/
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Data: only the published records under data/eval-v2/ and data/census-holdout/ are tracked.
+# Third-party tables, injected copies, ADP builds and full agent transcripts stay local.
+data/*
+!data/README.md
+!data/eval-v2/
+!data/census-holdout/
+data/eval-v2/ws/
+data/eval-v2/b1/tasks/
+data/eval-v2/b1/_*
+data/eval-v2/b3/files/
+data/eval-v2/runs/*.messages/
+data/eval-v2/harness_fixture/
+data/eval-v2/*.lock
+data/census-holdout/files/
+data/census-holdout/ws/
+data/census-holdout/pilot1/
+data/census-holdout/*.log
+dataon-reference/
+
+# Web UI (Next.js) build intermediates; the built app ships in src/bojagi/web
+ui/node_modules/
+ui/.next/
+ui/out/
+ui/next-env.d.ts
+ui/*.tsbuildinfo
+
+# OS / IDE / assistants
+.DS_Store
+.idea/
+.vscode/
+.claude/

@@ -1,0 +1,74 @@
+[project]
+name = "airt"
+version = "0.0.1"
+description = "AI-ready data transformation framework (가칭): LLM-compiled, reusable transformation plans executed deterministically at catalog scale"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"   # ADR-001: duckdb 2.0 macOS arm64 휠이 cp312까지
+license = "Apache-2.0"
+authors = [{ name = "Dasol Kim" }]
+
+# 핵심(Phase 0~1) 의존성만. 무거운 파서·모델 의존성은 optional 그룹으로 분리.
+# 설치는 반드시 uv pip 사용:  uv pip install -e ".[dev]"
+dependencies = [
+  "pydantic>=2.14",
+  "httpx>=0.28",
+  "duckdb>=2.0",
+  "polars>=2.1",
+  "pyarrow>=26.0",
+  "rdflib>=7.6",              # DCAT/RDF 카탈로그 파싱
+  "charset-normalizer>=3.5",  # 인코딩 탐지 (CP949/EUC-KR)
+  "clevercsv>=0.8.5",         # CSV dialect 탐지
+  "typer>=0.27",
+  "rich>=15.0",
+]
+
+[project.optional-dependencies]
+agents = ["pydantic-ai>=2.64"]
+publish = ["mlcroissant>=1.1.1"]
+chem = ["rdkit>=2026.9"]
+serve = ["mcp>=2.3", "fastapi>=0.162", "uvicorn>=0.54"]
+xlsx = ["openpyxl>=3.1", "xlrd>=2.0"]  # xlrd: legacy .xls (BIFF)
+dev = [
+  "ruff>=0.17",
+  "pytest>=9.2",
+  "hypothesis>=6.170",
+  "pyright>=1.1.414",
+  "playwright>=1.64",
+]
+
+[project.scripts]
+airt = "airt.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/airt"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+# 설계 문서의 코드 예시는 서식 대상이 아니다.
+extend-exclude = ["docs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+# 코드 폭은 formatter가 관리한다. 주석·docstring 한국어/영어 산문의 줄 길이는 강제하지 않는다.
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+# 문서 생성기: 본문의 ×, − 같은 조판 기호는 의도한 것이다.
+"scripts/docs/**" = ["RUF001", "SIM115", "E702"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -m 'not external'"
+markers = ["external: calls a paid external model API; run with -m external (needs keys in .env)"]
+
+[tool.pyright]
+include = ["src"]
+pythonVersion = "3.12"
+venvPath = "."
+venv = ".venv"

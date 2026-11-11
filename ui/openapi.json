@@ -1,0 +1,3270 @@
+{
+  "components": {
+    "schemas": {
+      "AccessSummary": {
+        "additionalProperties": false,
+        "properties": {
+          "access_class": {
+            "title": "Access Class",
+            "type": "string"
+          },
+          "ai_use": {
+            "title": "Ai Use",
+            "type": "string"
+          },
+          "license": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "License"
+          },
+          "training_export_allowed": {
+            "title": "Training Export Allowed",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "access_class",
+          "license",
+          "ai_use",
+          "training_export_allowed"
+        ],
+        "title": "AccessSummary",
+        "type": "object"
+      },
+      "Binding": {
+        "additionalProperties": false,
+        "properties": {
+          "columns": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "title": "Columns",
+            "type": "object"
+          },
+          "semantics": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/SemanticBinding"
+            },
+            "title": "Semantics",
+            "type": "object"
+          }
+        },
+        "required": [
+          "columns"
+        ],
+        "title": "Binding",
+        "type": "object"
+      },
+      "ChatEventSchema": {
+        "description": "One `data:` line of the `POST /chat` event stream.",
+        "discriminator": {
+          "mapping": {
+            "done": "#/components/schemas/Done",
+            "error": "#/components/schemas/Failed",
+            "text": "#/components/schemas/TextDelta",
+            "tool_call": "#/components/schemas/ToolCall",
+            "tool_result": "#/components/schemas/ToolResult"
+          },
+          "propertyName": "type"
+        },
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/TextDelta"
+          },
+          {
+            "$ref": "#/components/schemas/ToolCall"
+          },
+          {
+            "$ref": "#/components/schemas/ToolResult"
+          },
+          {
+            "$ref": "#/components/schemas/Done"
+          },
+          {
+            "$ref": "#/components/schemas/Failed"
+          }
+        ],
+        "title": "ChatEventSchema"
+      },
+      "ChatInfo": {
+        "additionalProperties": false,
+        "properties": {
+          "hidden_datasets": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Hidden Datasets",
+            "type": "array"
+          },
+          "locality": {
+            "enum": [
+              "local",
+              "external"
+            ],
+            "title": "Locality",
+            "type": "string"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          }
+        },
+        "required": [
+          "model",
+          "locality",
+          "hidden_datasets"
+        ],
+        "title": "ChatInfo",
+        "type": "object"
+      },
+      "ChatRequest": {
+        "additionalProperties": false,
+        "properties": {
+          "messages": {
+            "items": {
+              "$ref": "#/components/schemas/ChatTurn"
+            },
+            "title": "Messages",
+            "type": "array"
+          }
+        },
+        "required": [
+          "messages"
+        ],
+        "title": "ChatRequest",
+        "type": "object"
+      },
+      "ChatTurn": {
+        "additionalProperties": false,
+        "properties": {
+          "content": {
+            "title": "Content",
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "user",
+              "assistant"
+            ],
+            "title": "Role",
+            "type": "string"
+          }
+        },
+        "required": [
+          "role",
+          "content"
+        ],
+        "title": "ChatTurn",
+        "type": "object"
+      },
+      "Col": {
+        "additionalProperties": false,
+        "properties": {
+          "kind": {
+            "const": "col",
+            "default": "col",
+            "title": "Kind",
+            "type": "string"
+          },
+          "slot": {
+            "title": "Slot",
+            "type": "string"
+          }
+        },
+        "required": [
+          "slot"
+        ],
+        "title": "Col",
+        "type": "object"
+      },
+      "ColumnDoc": {
+        "additionalProperties": false,
+        "properties": {
+          "changed": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ValueChange"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "description": {
+            "title": "Description",
+            "type": "string"
+          },
+          "dtype": {
+            "title": "Dtype",
+            "type": "string"
+          },
+          "evidence": {
+            "title": "Evidence",
+            "type": "boolean"
+          },
+          "max": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Max"
+          },
+          "min": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Min"
+          },
+          "n_distinct": {
+            "title": "N Distinct",
+            "type": "integer"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "null_rate": {
+            "title": "Null Rate",
+            "type": "number"
+          },
+          "top_values": {
+            "items": {
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ],
+              "type": "array"
+            },
+            "title": "Top Values",
+            "type": "array"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          }
+        },
+        "required": [
+          "name",
+          "dtype",
+          "unit",
+          "description",
+          "null_rate",
+          "n_distinct",
+          "min",
+          "max",
+          "top_values",
+          "evidence"
+        ],
+        "title": "ColumnDoc",
+        "type": "object"
+      },
+      "ColumnMeta": {
+        "additionalProperties": false,
+        "properties": {
+          "concept": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Concept"
+          },
+          "lineage": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Lineage",
+            "type": "array"
+          },
+          "nullable": {
+            "title": "Nullable",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "concept",
+          "nullable",
+          "lineage"
+        ],
+        "title": "ColumnMeta",
+        "type": "object"
+      },
+      "ColumnSlot": {
+        "additionalProperties": false,
+        "properties": {
+          "kinds": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Kinds",
+            "type": "array"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "name_required": {
+            "default": false,
+            "title": "Name Required",
+            "type": "boolean"
+          },
+          "names": {
+            "default": [],
+            "items": {
+              "type": "string"
+            },
+            "title": "Names",
+            "type": "array"
+          },
+          "needs_semantics": {
+            "default": false,
+            "title": "Needs Semantics",
+            "type": "boolean"
+          },
+          "optional": {
+            "default": false,
+            "title": "Optional",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "name",
+          "kinds"
+        ],
+        "title": "ColumnSlot",
+        "type": "object"
+      },
+      "Ctx": {
+        "additionalProperties": false,
+        "properties": {
+          "attr": {
+            "enum": [
+              "source_id",
+              "dataset_id",
+              "resource_hash",
+              "src_row"
+            ],
+            "title": "Attr",
+            "type": "string"
+          },
+          "kind": {
+            "const": "ctx",
+            "default": "ctx",
+            "title": "Kind",
+            "type": "string"
+          }
+        },
+        "required": [
+          "attr"
+        ],
+        "title": "Ctx",
+        "type": "object"
+      },
+      "DatasetDescription": {
+        "additionalProperties": false,
+        "description": "Compact enough to read in one agent turn: what is here, what each column means, what NOT to do.",
+        "properties": {
+          "access": {
+            "$ref": "#/components/schemas/AccessSummary"
+          },
+          "conformed_views": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Conformed Views",
+            "type": "array"
+          },
+          "dataset_id": {
+            "title": "Dataset Id",
+            "type": "string"
+          },
+          "description": {
+            "title": "Description",
+            "type": "string"
+          },
+          "identifiers": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Identifiers",
+            "type": "array"
+          },
+          "keywords": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Keywords",
+            "type": "array"
+          },
+          "landing_page": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Landing Page"
+          },
+          "readiness": {
+            "$ref": "#/components/schemas/ReadinessSummary"
+          },
+          "summary": {
+            "title": "Summary",
+            "type": "string"
+          },
+          "suspect_values": {
+            "default": [],
+            "items": {
+              "type": "string"
+            },
+            "title": "Suspect Values",
+            "type": "array"
+          },
+          "tables": {
+            "items": {
+              "$ref": "#/components/schemas/TableDoc"
+            },
+            "title": "Tables",
+            "type": "array"
+          },
+          "title": {
+            "title": "Title",
+            "type": "string"
+          }
+        },
+        "required": [
+          "dataset_id",
+          "title",
+          "description",
+          "keywords",
+          "identifiers",
+          "landing_page",
+          "summary",
+          "tables",
+          "readiness",
+          "access",
+          "conformed_views"
+        ],
+        "title": "DatasetDescription",
+        "type": "object"
+      },
+      "DatasetDetail": {
+        "additionalProperties": false,
+        "properties": {
+          "arl": {
+            "$ref": "#/components/schemas/ReadinessSummary"
+          },
+          "attention": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Attention",
+            "type": "array"
+          },
+          "column_meta": {
+            "additionalProperties": {
+              "additionalProperties": {
+                "$ref": "#/components/schemas/ColumnMeta"
+              },
+              "type": "object"
+            },
+            "title": "Column Meta",
+            "type": "object"
+          },
+          "dictionary": {
+            "$ref": "#/components/schemas/DatasetDescription"
+          },
+          "summary": {
+            "$ref": "#/components/schemas/DatasetSummary"
+          }
+        },
+        "required": [
+          "summary",
+          "dictionary",
+          "column_meta",
+          "arl",
+          "attention"
+        ],
+        "title": "DatasetDetail",
+        "type": "object"
+      },
+      "DatasetHit": {
+        "additionalProperties": false,
+        "properties": {
+          "arl": {
+            "title": "Arl",
+            "type": "integer"
+          },
+          "dataset_id": {
+            "title": "Dataset Id",
+            "type": "string"
+          },
+          "matched": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Matched",
+            "type": "array"
+          },
+          "score": {
+            "default": 0.0,
+            "title": "Score",
+            "type": "number"
+          },
+          "source_id": {
+            "title": "Source Id",
+            "type": "string"
+          },
+          "tables": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Tables",
+            "type": "array"
+          },
+          "title": {
+            "title": "Title",
+            "type": "string"
+          }
+        },
+        "required": [
+          "dataset_id",
+          "title",
+          "source_id",
+          "arl",
+          "tables",
+          "matched"
+        ],
+        "title": "DatasetHit",
+        "type": "object"
+      },
+      "DatasetSummary": {
+        "additionalProperties": false,
+        "properties": {
+          "access_class": {
+            "title": "Access Class",
+            "type": "string"
+          },
+          "ai_use": {
+            "title": "Ai Use",
+            "type": "string"
+          },
+          "arl": {
+            "title": "Arl",
+            "type": "integer"
+          },
+          "arl_name": {
+            "title": "Arl Name",
+            "type": "string"
+          },
+          "attention": {
+            "title": "Attention",
+            "type": "integer"
+          },
+          "build_id": {
+            "title": "Build Id",
+            "type": "string"
+          },
+          "dataset_id": {
+            "title": "Dataset Id",
+            "type": "string"
+          },
+          "license": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "License"
+          },
+          "source_id": {
+            "title": "Source Id",
+            "type": "string"
+          },
+          "tables": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "title": "Tables",
+            "type": "object"
+          },
+          "title": {
+            "title": "Title",
+            "type": "string"
+          },
+          "training_export_allowed": {
+            "title": "Training Export Allowed",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "dataset_id",
+          "title",
+          "source_id",
+          "build_id",
+          "arl",
+          "arl_name",
+          "tables",
+          "license",
+          "ai_use",
+          "access_class",
+          "training_export_allowed",
+          "attention"
+        ],
+        "title": "DatasetSummary",
+        "type": "object"
+      },
+      "Done": {
+        "additionalProperties": false,
+        "properties": {
+          "input_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Input Tokens"
+          },
+          "output_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Output Tokens"
+          },
+          "tool_calls": {
+            "title": "Tool Calls",
+            "type": "integer"
+          },
+          "type": {
+            "const": "done",
+            "default": "done",
+            "title": "Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "tool_calls",
+          "input_tokens",
+          "output_tokens"
+        ],
+        "title": "Done",
+        "type": "object"
+      },
+      "ErrorBody": {
+        "additionalProperties": false,
+        "properties": {
+          "error": {
+            "title": "Error",
+            "type": "string"
+          }
+        },
+        "required": [
+          "error"
+        ],
+        "title": "ErrorBody",
+        "type": "object"
+      },
+      "EvalReport": {
+        "additionalProperties": false,
+        "properties": {
+          "l3": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/L3Report"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "l5": {
+            "items": {
+              "$ref": "#/components/schemas/EvalRun"
+            },
+            "title": "L5",
+            "type": "array"
+          }
+        },
+        "required": [
+          "l3",
+          "l5"
+        ],
+        "title": "EvalReport",
+        "type": "object"
+      },
+      "EvalRun": {
+        "additionalProperties": false,
+        "properties": {
+          "file": {
+            "title": "File",
+            "type": "string"
+          },
+          "items": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "title": "Items",
+            "type": "object"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          },
+          "passed": {
+            "title": "Passed",
+            "type": "integer"
+          },
+          "ran_at": {
+            "title": "Ran At",
+            "type": "string"
+          },
+          "total": {
+            "title": "Total",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "file",
+          "model",
+          "ran_at",
+          "passed",
+          "total",
+          "items"
+        ],
+        "title": "EvalRun",
+        "type": "object"
+      },
+      "ExampleQuery": {
+        "additionalProperties": false,
+        "properties": {
+          "question": {
+            "title": "Question",
+            "type": "string"
+          },
+          "sql": {
+            "title": "Sql",
+            "type": "string"
+          }
+        },
+        "required": [
+          "question",
+          "sql"
+        ],
+        "title": "ExampleQuery",
+        "type": "object"
+      },
+      "Failed": {
+        "additionalProperties": false,
+        "properties": {
+          "message": {
+            "title": "Message",
+            "type": "string"
+          },
+          "type": {
+            "const": "error",
+            "default": "error",
+            "title": "Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "message"
+        ],
+        "title": "Failed",
+        "type": "object"
+      },
+      "Fn": {
+        "additionalProperties": false,
+        "description": "Call into the Vocabulary (core + domain-pack functions). Names are checked by check_plan, not by the type.",
+        "properties": {
+          "args": {
+            "default": [],
+            "items": {
+              "discriminator": {
+                "mapping": {
+                  "col": "#/components/schemas/Col",
+                  "ctx": "#/components/schemas/Ctx",
+                  "fn": "#/components/schemas/Fn",
+                  "lit": "#/components/schemas/Lit",
+                  "sem": "#/components/schemas/Sem"
+                },
+                "propertyName": "kind"
+              },
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/Col"
+                },
+                {
+                  "$ref": "#/components/schemas/Lit"
+                },
+                {
+                  "$ref": "#/components/schemas/Sem"
+                },
+                {
+                  "$ref": "#/components/schemas/Ctx"
+                },
+                {
+                  "$ref": "#/components/schemas/Fn"
+                }
+              ]
+            },
+            "title": "Args",
+            "type": "array"
+          },
+          "kind": {
+            "const": "fn",
+            "default": "fn",
+            "title": "Kind",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "title": "Fn",
+        "type": "object"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "title": "Detail",
+            "type": "array"
+          }
+        },
+        "title": "HTTPValidationError",
+        "type": "object"
+      },
+      "InSet": {
+        "additionalProperties": false,
+        "properties": {
+          "col": {
+            "title": "Col",
+            "type": "string"
+          },
+          "kind": {
+            "const": "in_set",
+            "default": "in_set",
+            "title": "Kind",
+            "type": "string"
+          },
+          "values": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Values",
+            "type": "array"
+          }
+        },
+        "required": [
+          "col",
+          "values"
+        ],
+        "title": "InSet",
+        "type": "object"
+      },
+      "IntakeBuilt": {
+        "additionalProperties": false,
+        "properties": {
+          "arl": {
+            "title": "Arl",
+            "type": "integer"
+          },
+          "attention": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Attention",
+            "type": "array"
+          },
+          "build_id": {
+            "title": "Build Id",
+            "type": "string"
+          },
+          "dataset_id": {
+            "title": "Dataset Id",
+            "type": "string"
+          },
+          "outcome": {
+            "title": "Outcome",
+            "type": "string"
+          }
+        },
+        "required": [
+          "dataset_id",
+          "build_id",
+          "outcome",
+          "arl",
+          "attention"
+        ],
+        "title": "IntakeBuilt",
+        "type": "object"
+      },
+      "IntakeRecordResult": {
+        "additionalProperties": false,
+        "properties": {
+          "downloaded": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Downloaded",
+            "type": "array"
+          },
+          "landing_page": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Landing Page"
+          },
+          "license": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "License"
+          },
+          "onboarded": {
+            "items": {
+              "$ref": "#/components/schemas/IntakeBuilt"
+            },
+            "title": "Onboarded",
+            "type": "array"
+          },
+          "record_id": {
+            "title": "Record Id",
+            "type": "string"
+          },
+          "repository": {
+            "title": "Repository",
+            "type": "string"
+          },
+          "skipped": {
+            "items": {
+              "$ref": "#/components/schemas/IntakeSkip"
+            },
+            "title": "Skipped",
+            "type": "array"
+          },
+          "title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Title"
+          }
+        },
+        "required": [
+          "repository",
+          "record_id",
+          "title",
+          "landing_page",
+          "license",
+          "downloaded",
+          "skipped",
+          "onboarded"
+        ],
+        "title": "IntakeRecordResult",
+        "type": "object"
+      },
+      "IntakeRequest": {
+        "additionalProperties": false,
+        "properties": {
+          "ref": {
+            "title": "Ref",
+            "type": "string"
+          }
+        },
+        "required": [
+          "ref"
+        ],
+        "title": "IntakeRequest",
+        "type": "object"
+      },
+      "IntakeResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "records": {
+            "items": {
+              "$ref": "#/components/schemas/IntakeRecordResult"
+            },
+            "title": "Records",
+            "type": "array"
+          },
+          "ref": {
+            "title": "Ref",
+            "type": "string"
+          }
+        },
+        "required": [
+          "ref",
+          "records"
+        ],
+        "title": "IntakeResponse",
+        "type": "object"
+      },
+      "IntakeSkip": {
+        "additionalProperties": false,
+        "properties": {
+          "item": {
+            "title": "Item",
+            "type": "string"
+          },
+          "why": {
+            "title": "Why",
+            "type": "string"
+          }
+        },
+        "required": [
+          "item",
+          "why"
+        ],
+        "title": "IntakeSkip",
+        "type": "object"
+      },
+      "InvariantRow": {
+        "additionalProperties": false,
+        "properties": {
+          "invariant": {
+            "discriminator": {
+              "mapping": {
+                "in_set": "#/components/schemas/InSet",
+                "lineage_intact": "#/components/schemas/LineageIntact",
+                "loss_free": "#/components/schemas/LossFree",
+                "not_null": "#/components/schemas/NotNull",
+                "range": "#/components/schemas/Range",
+                "row_count": "#/components/schemas/RowCount",
+                "rows_accounted": "#/components/schemas/RowsAccounted",
+                "unique": "#/components/schemas/Unique"
+              },
+              "propertyName": "kind"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/NotNull"
+              },
+              {
+                "$ref": "#/components/schemas/Unique"
+              },
+              {
+                "$ref": "#/components/schemas/InSet"
+              },
+              {
+                "$ref": "#/components/schemas/Range"
+              },
+              {
+                "$ref": "#/components/schemas/RowCount"
+              },
+              {
+                "$ref": "#/components/schemas/LossFree"
+              },
+              {
+                "$ref": "#/components/schemas/RowsAccounted"
+              },
+              {
+                "$ref": "#/components/schemas/LineageIntact"
+              }
+            ],
+            "title": "Invariant"
+          },
+          "table": {
+            "title": "Table",
+            "type": "string"
+          },
+          "violations": {
+            "title": "Violations",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "table",
+          "invariant",
+          "violations"
+        ],
+        "title": "InvariantRow",
+        "type": "object"
+      },
+      "L3Item": {
+        "properties": {
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "precision": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Precision"
+          },
+          "recall": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recall"
+          },
+          "scenario": {
+            "title": "Scenario",
+            "type": "string"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "scenario",
+          "status"
+        ],
+        "title": "L3Item",
+        "type": "object"
+      },
+      "L3Report": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/L3Item"
+            },
+            "title": "Items",
+            "type": "array"
+          },
+          "passed": {
+            "title": "Passed",
+            "type": "integer"
+          },
+          "total": {
+            "title": "Total",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "passed",
+          "total",
+          "items"
+        ],
+        "title": "L3Report",
+        "type": "object"
+      },
+      "LineageIntact": {
+        "additionalProperties": false,
+        "description": "`_src_row` exists, is never null and is unique in the output, so every output row names its source row.\nThe executor appends it to every output table; a plan cannot omit it.",
+        "properties": {
+          "kind": {
+            "const": "lineage_intact",
+            "default": "lineage_intact",
+            "title": "Kind",
+            "type": "string"
+          }
+        },
+        "title": "LineageIntact",
+        "type": "object"
+      },
+      "Lit": {
+        "additionalProperties": false,
+        "properties": {
+          "kind": {
+            "const": "lit",
+            "default": "lit",
+            "title": "Kind",
+            "type": "string"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "integer"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Value"
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "title": "Lit",
+        "type": "object"
+      },
+      "LossFree": {
+        "additionalProperties": false,
+        "description": "Every output value that came from a non-null input must be non-null: casts may not silently drop data.",
+        "properties": {
+          "cols": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Cols",
+            "type": "array"
+          },
+          "kind": {
+            "const": "loss_free",
+            "default": "loss_free",
+            "title": "Kind",
+            "type": "string"
+          }
+        },
+        "required": [
+          "cols"
+        ],
+        "title": "LossFree",
+        "type": "object"
+      },
+      "NotNull": {
+        "additionalProperties": false,
+        "properties": {
+          "cols": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Cols",
+            "type": "array"
+          },
+          "kind": {
+            "const": "not_null",
+            "default": "not_null",
+            "title": "Kind",
+            "type": "string"
+          }
+        },
+        "required": [
+          "cols"
+        ],
+        "title": "NotNull",
+        "type": "object"
+      },
+      "OutCol": {
+        "additionalProperties": false,
+        "properties": {
+          "concept": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Concept"
+          },
+          "description": {
+            "default": "",
+            "title": "Description",
+            "type": "string"
+          },
+          "dtype": {
+            "enum": [
+              "text",
+              "double",
+              "bigint",
+              "bool",
+              "date",
+              "timestamp"
+            ],
+            "title": "Dtype",
+            "type": "string"
+          },
+          "evidence": {
+            "default": false,
+            "title": "Evidence",
+            "type": "boolean"
+          },
+          "expr": {
+            "discriminator": {
+              "mapping": {
+                "col": "#/components/schemas/Col",
+                "ctx": "#/components/schemas/Ctx",
+                "fn": "#/components/schemas/Fn",
+                "lit": "#/components/schemas/Lit",
+                "sem": "#/components/schemas/Sem"
+              },
+              "propertyName": "kind"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Col"
+              },
+              {
+                "$ref": "#/components/schemas/Lit"
+              },
+              {
+                "$ref": "#/components/schemas/Sem"
+              },
+              {
+                "$ref": "#/components/schemas/Ctx"
+              },
+              {
+                "$ref": "#/components/schemas/Fn"
+              }
+            ],
+            "title": "Expr"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "nullable": {
+            "default": true,
+            "title": "Nullable",
+            "type": "boolean"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Lit"
+              },
+              {
+                "$ref": "#/components/schemas/Sem"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          }
+        },
+        "required": [
+          "name",
+          "expr",
+          "dtype"
+        ],
+        "title": "OutCol",
+        "type": "object"
+      },
+      "PackRef": {
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "version": {
+            "title": "Version",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "version"
+        ],
+        "title": "PackRef",
+        "type": "object"
+      },
+      "Plan": {
+        "additionalProperties": false,
+        "properties": {
+          "outputs": {
+            "items": {
+              "$ref": "#/components/schemas/TableSpec"
+            },
+            "minItems": 1,
+            "title": "Outputs",
+            "type": "array"
+          },
+          "pack": {
+            "$ref": "#/components/schemas/PackRef"
+          },
+          "requires": {
+            "items": {
+              "$ref": "#/components/schemas/ColumnSlot"
+            },
+            "title": "Requires",
+            "type": "array"
+          },
+          "schema_version": {
+            "default": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "pack",
+          "requires",
+          "outputs"
+        ],
+        "title": "Plan",
+        "type": "object"
+      },
+      "ProvenanceTrace": {
+        "additionalProperties": false,
+        "properties": {
+          "binding": {
+            "$ref": "#/components/schemas/Binding"
+          },
+          "content_hash": {
+            "title": "Content Hash",
+            "type": "string"
+          },
+          "dataset_id": {
+            "title": "Dataset Id",
+            "type": "string"
+          },
+          "evidence": {
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": "Evidence",
+            "type": "object"
+          },
+          "license": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "License"
+          },
+          "location": {
+            "title": "Location",
+            "type": "string"
+          },
+          "plan": {
+            "$ref": "#/components/schemas/Plan"
+          },
+          "plan_hash": {
+            "title": "Plan Hash",
+            "type": "string"
+          },
+          "plan_origin": {
+            "title": "Plan Origin",
+            "type": "string"
+          },
+          "record_id": {
+            "title": "Record Id",
+            "type": "string"
+          },
+          "resource_uri": {
+            "title": "Resource Uri",
+            "type": "string"
+          },
+          "row": {
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "title": "Row",
+            "type": "object"
+          },
+          "source_row": {
+            "title": "Source Row",
+            "type": "integer"
+          },
+          "table": {
+            "title": "Table",
+            "type": "string"
+          },
+          "verification_ok": {
+            "title": "Verification Ok",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "dataset_id",
+          "table",
+          "record_id",
+          "row",
+          "resource_uri",
+          "content_hash",
+          "source_row",
+          "location",
+          "evidence",
+          "license",
+          "plan_hash",
+          "plan_origin",
+          "plan",
+          "binding",
+          "verification_ok"
+        ],
+        "title": "ProvenanceTrace",
+        "type": "object"
+      },
+      "QueryResult": {
+        "additionalProperties": false,
+        "properties": {
+          "columns": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Columns",
+            "type": "array"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Note"
+          },
+          "rows": {
+            "items": {
+              "items": {},
+              "type": "array"
+            },
+            "title": "Rows",
+            "type": "array"
+          },
+          "sql_run": {
+            "title": "Sql Run",
+            "type": "string"
+          },
+          "truncated": {
+            "title": "Truncated",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "columns",
+          "rows",
+          "truncated",
+          "sql_run"
+        ],
+        "title": "QueryResult",
+        "type": "object"
+      },
+      "Range": {
+        "additionalProperties": false,
+        "properties": {
+          "col": {
+            "title": "Col",
+            "type": "string"
+          },
+          "hi": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Hi"
+          },
+          "kind": {
+            "const": "range",
+            "default": "range",
+            "title": "Kind",
+            "type": "string"
+          },
+          "lo": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lo"
+          }
+        },
+        "required": [
+          "col"
+        ],
+        "title": "Range",
+        "type": "object"
+      },
+      "ReadinessSummary": {
+        "additionalProperties": false,
+        "properties": {
+          "level": {
+            "title": "Level",
+            "type": "integer"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "open_items": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Open Items",
+            "type": "array"
+          }
+        },
+        "required": [
+          "level",
+          "name",
+          "open_items"
+        ],
+        "title": "ReadinessSummary",
+        "type": "object"
+      },
+      "RecordTables": {
+        "additionalProperties": false,
+        "properties": {
+          "tables": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Tables",
+            "type": "array"
+          }
+        },
+        "required": [
+          "tables"
+        ],
+        "title": "RecordTables",
+        "type": "object"
+      },
+      "Report": {
+        "additionalProperties": false,
+        "properties": {
+          "arl_histogram": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "title": "Arl Histogram",
+            "type": "object"
+          },
+          "datasets": {
+            "title": "Datasets",
+            "type": "integer"
+          },
+          "distinct_plans": {
+            "title": "Distinct Plans",
+            "type": "integer"
+          },
+          "llm_calls_per_dataset": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "title": "Llm Calls Per Dataset",
+            "type": "object"
+          },
+          "llm_calls_total": {
+            "title": "Llm Calls Total",
+            "type": "integer"
+          },
+          "plan_hits": {
+            "title": "Plan Hits",
+            "type": "integer"
+          },
+          "plan_reuse_ratio": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Plan Reuse Ratio"
+          },
+          "plans_new": {
+            "title": "Plans New",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "datasets",
+          "plans_new",
+          "plan_hits",
+          "plan_reuse_ratio",
+          "distinct_plans",
+          "llm_calls_total",
+          "llm_calls_per_dataset",
+          "arl_histogram"
+        ],
+        "title": "Report",
+        "type": "object"
+      },
+      "RetrieveHit": {
+        "additionalProperties": false,
+        "properties": {
+          "dataset_id": {
+            "title": "Dataset Id",
+            "type": "string"
+          },
+          "record_id": {
+            "title": "Record Id",
+            "type": "string"
+          },
+          "score": {
+            "title": "Score",
+            "type": "number"
+          },
+          "table": {
+            "title": "Table",
+            "type": "string"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          }
+        },
+        "required": [
+          "dataset_id",
+          "table",
+          "record_id",
+          "text",
+          "score"
+        ],
+        "title": "RetrieveHit",
+        "type": "object"
+      },
+      "RowCount": {
+        "additionalProperties": false,
+        "properties": {
+          "kind": {
+            "const": "row_count",
+            "default": "row_count",
+            "title": "Kind",
+            "type": "string"
+          },
+          "rule": {
+            "enum": [
+              "preserved",
+              "at_most_input"
+            ],
+            "title": "Rule",
+            "type": "string"
+          }
+        },
+        "required": [
+          "rule"
+        ],
+        "title": "RowCount",
+        "type": "object"
+      },
+      "RowsAccounted": {
+        "additionalProperties": false,
+        "description": "Every physical input row is either in the output or counted as dropped by a filter or by distinct_on.\nThe executor appends it to every output table; a plan cannot omit it.",
+        "properties": {
+          "kind": {
+            "const": "rows_accounted",
+            "default": "rows_accounted",
+            "title": "Kind",
+            "type": "string"
+          }
+        },
+        "title": "RowsAccounted",
+        "type": "object"
+      },
+      "Sem": {
+        "additionalProperties": false,
+        "description": "A field of the dataset's semantic binding for a slot, e.g. Sem(y, endpoint). Resolved at bind time.",
+        "properties": {
+          "attr": {
+            "enum": [
+              "endpoint",
+              "target",
+              "unit",
+              "value_kind",
+              "transform"
+            ],
+            "title": "Attr",
+            "type": "string"
+          },
+          "kind": {
+            "const": "sem",
+            "default": "sem",
+            "title": "Kind",
+            "type": "string"
+          },
+          "slot": {
+            "title": "Slot",
+            "type": "string"
+          }
+        },
+        "required": [
+          "slot",
+          "attr"
+        ],
+        "title": "Sem",
+        "type": "object"
+      },
+      "SemanticBinding": {
+        "additionalProperties": false,
+        "description": "What a column MEANS. TDC's `Y` is an hERG blocker label in one file and a logS value in another; no\namount of structure analysis can tell, so this is a first-class object with provenance, not a comment.",
+        "properties": {
+          "concept": {
+            "title": "Concept",
+            "type": "string"
+          },
+          "endpoint": {
+            "title": "Endpoint",
+            "type": "string"
+          },
+          "evidence": {
+            "default": [],
+            "items": {
+              "type": "string"
+            },
+            "title": "Evidence",
+            "type": "array"
+          },
+          "target": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target"
+          },
+          "transform": {
+            "default": "none",
+            "enum": [
+              "none",
+              "log10",
+              "neglog10"
+            ],
+            "title": "Transform",
+            "type": "string"
+          },
+          "trust": {
+            "$ref": "#/components/schemas/Trust"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "value_kind": {
+            "default": "continuous",
+            "enum": [
+              "continuous",
+              "binary",
+              "categorical"
+            ],
+            "title": "Value Kind",
+            "type": "string"
+          }
+        },
+        "required": [
+          "concept",
+          "endpoint",
+          "trust"
+        ],
+        "title": "SemanticBinding",
+        "type": "object"
+      },
+      "TableDoc": {
+        "additionalProperties": false,
+        "properties": {
+          "caveats": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Caveats",
+            "type": "array"
+          },
+          "columns": {
+            "items": {
+              "$ref": "#/components/schemas/ColumnDoc"
+            },
+            "title": "Columns",
+            "type": "array"
+          },
+          "conforms_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Conforms To"
+          },
+          "doc": {
+            "title": "Doc",
+            "type": "string"
+          },
+          "dropped_by_dedupe": {
+            "title": "Dropped By Dedupe",
+            "type": "integer"
+          },
+          "dropped_by_filter": {
+            "title": "Dropped By Filter",
+            "type": "integer"
+          },
+          "examples": {
+            "items": {
+              "$ref": "#/components/schemas/ExampleQuery"
+            },
+            "title": "Examples",
+            "type": "array"
+          },
+          "filter_drops": {
+            "items": {
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ],
+              "type": "array"
+            },
+            "title": "Filter Drops",
+            "type": "array"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "primary_key": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Primary Key",
+            "type": "array"
+          },
+          "rows": {
+            "title": "Rows",
+            "type": "integer"
+          },
+          "source_rows": {
+            "title": "Source Rows",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "name",
+          "rows",
+          "source_rows",
+          "dropped_by_filter",
+          "dropped_by_dedupe",
+          "filter_drops",
+          "doc",
+          "conforms_to",
+          "primary_key",
+          "caveats",
+          "columns",
+          "examples"
+        ],
+        "title": "TableDoc",
+        "type": "object"
+      },
+      "TableSpec": {
+        "additionalProperties": false,
+        "properties": {
+          "caveats": {
+            "default": [],
+            "items": {
+              "type": "string"
+            },
+            "title": "Caveats",
+            "type": "array"
+          },
+          "columns": {
+            "items": {
+              "$ref": "#/components/schemas/OutCol"
+            },
+            "title": "Columns",
+            "type": "array"
+          },
+          "conforms_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Conforms To"
+          },
+          "distinct_on": {
+            "default": [],
+            "items": {
+              "type": "string"
+            },
+            "title": "Distinct On",
+            "type": "array"
+          },
+          "doc": {
+            "default": "",
+            "title": "Doc",
+            "type": "string"
+          },
+          "examples": {
+            "default": [],
+            "items": {
+              "$ref": "#/components/schemas/ExampleQuery"
+            },
+            "title": "Examples",
+            "type": "array"
+          },
+          "filters": {
+            "default": [],
+            "items": {
+              "discriminator": {
+                "mapping": {
+                  "col": "#/components/schemas/Col",
+                  "ctx": "#/components/schemas/Ctx",
+                  "fn": "#/components/schemas/Fn",
+                  "lit": "#/components/schemas/Lit",
+                  "sem": "#/components/schemas/Sem"
+                },
+                "propertyName": "kind"
+              },
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/Col"
+                },
+                {
+                  "$ref": "#/components/schemas/Lit"
+                },
+                {
+                  "$ref": "#/components/schemas/Sem"
+                },
+                {
+                  "$ref": "#/components/schemas/Ctx"
+                },
+                {
+                  "$ref": "#/components/schemas/Fn"
+                }
+              ]
+            },
+            "title": "Filters",
+            "type": "array"
+          },
+          "invariants": {
+            "default": [],
+            "items": {
+              "discriminator": {
+                "mapping": {
+                  "in_set": "#/components/schemas/InSet",
+                  "lineage_intact": "#/components/schemas/LineageIntact",
+                  "loss_free": "#/components/schemas/LossFree",
+                  "not_null": "#/components/schemas/NotNull",
+                  "range": "#/components/schemas/Range",
+                  "row_count": "#/components/schemas/RowCount",
+                  "rows_accounted": "#/components/schemas/RowsAccounted",
+                  "unique": "#/components/schemas/Unique"
+                },
+                "propertyName": "kind"
+              },
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/NotNull"
+                },
+                {
+                  "$ref": "#/components/schemas/Unique"
+                },
+                {
+                  "$ref": "#/components/schemas/InSet"
+                },
+                {
+                  "$ref": "#/components/schemas/Range"
+                },
+                {
+                  "$ref": "#/components/schemas/RowCount"
+                },
+                {
+                  "$ref": "#/components/schemas/LossFree"
+                },
+                {
+                  "$ref": "#/components/schemas/RowsAccounted"
+                },
+                {
+                  "$ref": "#/components/schemas/LineageIntact"
+                }
+              ]
+            },
+            "title": "Invariants",
+            "type": "array"
+          },
+          "merge": {
+            "default": "append",
+            "enum": [
+              "append",
+              "dedupe"
+            ],
+            "title": "Merge",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "primary_key": {
+            "default": [],
+            "items": {
+              "type": "string"
+            },
+            "title": "Primary Key",
+            "type": "array"
+          }
+        },
+        "required": [
+          "name",
+          "columns"
+        ],
+        "title": "TableSpec",
+        "type": "object"
+      },
+      "TextDelta": {
+        "additionalProperties": false,
+        "properties": {
+          "delta": {
+            "title": "Delta",
+            "type": "string"
+          },
+          "type": {
+            "const": "text",
+            "default": "text",
+            "title": "Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "delta"
+        ],
+        "title": "TextDelta",
+        "type": "object"
+      },
+      "ToolCall": {
+        "additionalProperties": false,
+        "properties": {
+          "args": {
+            "additionalProperties": true,
+            "title": "Args",
+            "type": "object"
+          },
+          "call_id": {
+            "title": "Call Id",
+            "type": "string"
+          },
+          "tool": {
+            "title": "Tool",
+            "type": "string"
+          },
+          "type": {
+            "const": "tool_call",
+            "default": "tool_call",
+            "title": "Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "call_id",
+          "tool",
+          "args"
+        ],
+        "title": "ToolCall",
+        "type": "object"
+      },
+      "ToolResult": {
+        "additionalProperties": false,
+        "properties": {
+          "call_id": {
+            "title": "Call Id",
+            "type": "string"
+          },
+          "content": {
+            "title": "Content"
+          },
+          "ok": {
+            "title": "Ok",
+            "type": "boolean"
+          },
+          "summary": {
+            "title": "Summary",
+            "type": "string"
+          },
+          "tool": {
+            "title": "Tool",
+            "type": "string"
+          },
+          "type": {
+            "const": "tool_result",
+            "default": "tool_result",
+            "title": "Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "call_id",
+          "tool",
+          "ok",
+          "summary",
+          "content"
+        ],
+        "title": "ToolResult",
+        "type": "object"
+      },
+      "Trust": {
+        "enum": [
+          "curated",
+          "inferred"
+        ],
+        "title": "Trust",
+        "type": "string"
+      },
+      "Unique": {
+        "additionalProperties": false,
+        "properties": {
+          "cols": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Cols",
+            "type": "array"
+          },
+          "kind": {
+            "const": "unique",
+            "default": "unique",
+            "title": "Kind",
+            "type": "string"
+          }
+        },
+        "required": [
+          "cols"
+        ],
+        "title": "Unique",
+        "type": "object"
+      },
+      "ValidationError": {
+        "properties": {
+          "ctx": {
+            "title": "Context",
+            "type": "object"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "title": "Location",
+            "type": "array"
+          },
+          "msg": {
+            "title": "Message",
+            "type": "string"
+          },
+          "type": {
+            "title": "Error Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError",
+        "type": "object"
+      },
+      "ValueChange": {
+        "additionalProperties": false,
+        "description": "Value accounting for one output column, the counterpart of row accounting: over the rows that pass the\nfilters, how many values the column's rule turned from something into NULL (`nulled`), from one non-null into\na different non-null (`rewritten`; two spellings of one number do not count, and a derivation such as a key\nfrom a structure is not counted at all), or from NULL into a value (`filled`). `source` is the referenced\ncolumn the output differs from least. A transformation that changes an answer leaves a trace here, where an\nagent and a reviewer can see it.",
+        "properties": {
+          "column": {
+            "title": "Column",
+            "type": "string"
+          },
+          "filled": {
+            "default": 0,
+            "title": "Filled",
+            "type": "integer"
+          },
+          "nulled": {
+            "default": 0,
+            "title": "Nulled",
+            "type": "integer"
+          },
+          "rewritten": {
+            "default": 0,
+            "title": "Rewritten",
+            "type": "integer"
+          },
+          "rule": {
+            "title": "Rule",
+            "type": "string"
+          },
+          "source": {
+            "title": "Source",
+            "type": "string"
+          },
+          "table": {
+            "title": "Table",
+            "type": "string"
+          }
+        },
+        "required": [
+          "table",
+          "column",
+          "source",
+          "rule"
+        ],
+        "title": "ValueChange",
+        "type": "object"
+      },
+      "describe_dataset_args": {
+        "additionalProperties": false,
+        "properties": {
+          "dataset_id": {
+            "title": "Dataset Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "dataset_id"
+        ],
+        "title": "describe_dataset_args",
+        "type": "object"
+      },
+      "get_provenance_args": {
+        "additionalProperties": false,
+        "properties": {
+          "dataset_id": {
+            "title": "Dataset Id",
+            "type": "string"
+          },
+          "record_id": {
+            "title": "Record Id",
+            "type": "string"
+          },
+          "table": {
+            "title": "Table",
+            "type": "string"
+          }
+        },
+        "required": [
+          "dataset_id",
+          "table",
+          "record_id"
+        ],
+        "title": "get_provenance_args",
+        "type": "object"
+      },
+      "query_sql_args": {
+        "additionalProperties": false,
+        "properties": {
+          "max_rows": {
+            "default": 200,
+            "title": "Max Rows",
+            "type": "integer"
+          },
+          "sql": {
+            "title": "Sql",
+            "type": "string"
+          }
+        },
+        "required": [
+          "sql"
+        ],
+        "title": "query_sql_args",
+        "type": "object"
+      },
+      "retrieve_args": {
+        "additionalProperties": false,
+        "properties": {
+          "dataset_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Dataset Id"
+          },
+          "k": {
+            "default": 8,
+            "title": "K",
+            "type": "integer"
+          },
+          "query": {
+            "title": "Query",
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "title": "retrieve_args",
+        "type": "object"
+      },
+      "search_datasets_args": {
+        "additionalProperties": false,
+        "properties": {
+          "limit": {
+            "default": 10,
+            "title": "Limit",
+            "type": "integer"
+          },
+          "query": {
+            "title": "Query",
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "title": "search_datasets_args",
+        "type": "object"
+      }
+    }
+  },
+  "info": {
+    "description": "Agent-ready data products. The tool routes mirror the MCP tools one to one.",
+    "title": "airt",
+    "version": "0.1.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/chat": {
+      "post": {
+        "description": "Ask the catalog agent. The answer streams as server-sent events, one ChatEvent JSON per `data:` line:\ntext deltas, each tool call and its result (the evidence), then done or error.",
+        "operationId": "chat_stream_chat_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ChatRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ChatEventSchema"
+                }
+              },
+              "text/event-stream": {}
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Chat Stream",
+        "tags": [
+          "operator"
+        ]
+      }
+    },
+    "/chat/info": {
+      "get": {
+        "description": "Which model answers in the chat, whether it runs outside this machine, and what it is not shown.",
+        "operationId": "chat_about_chat_info_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ChatInfo"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Bad Request"
+          }
+        },
+        "summary": "Chat About",
+        "tags": [
+          "operator"
+        ]
+      }
+    },
+    "/croissant/{dataset_id}": {
+      "get": {
+        "description": "Croissant 1.1 + RAI JSON-LD of the current build, derived from its manifest.",
+        "operationId": "croissant_doc_croissant__dataset_id__get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "dataset_id",
+            "required": true,
+            "schema": {
+              "title": "Dataset Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              },
+              "application/ld+json": {}
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Croissant Doc",
+        "tags": [
+          "operator"
+        ]
+      }
+    },
+    "/datasets": {
+      "get": {
+        "operationId": "datasets_datasets_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/DatasetSummary"
+                  },
+                  "title": "Response Datasets Datasets Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Datasets",
+        "tags": [
+          "operator"
+        ]
+      }
+    },
+    "/datasets/{dataset_id}": {
+      "get": {
+        "operationId": "dataset_datasets__dataset_id__get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "dataset_id",
+            "required": true,
+            "schema": {
+              "title": "Dataset Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DatasetDetail"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Dataset",
+        "tags": [
+          "operator"
+        ]
+      }
+    },
+    "/eval": {
+      "get": {
+        "operationId": "evaluations_eval_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EvalReport"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Evaluations",
+        "tags": [
+          "operator"
+        ]
+      }
+    },
+    "/healthz": {
+      "get": {
+        "operationId": "healthz_healthz_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Healthz Healthz Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Healthz",
+        "tags": [
+          "operator"
+        ]
+      }
+    },
+    "/intake": {
+      "post": {
+        "description": "Resolve a DOI or repository URL, download its open tabular files and onboard each as a dataset.",
+        "operationId": "add_intake_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IntakeRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IntakeResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Add",
+        "tags": [
+          "operator"
+        ]
+      }
+    },
+    "/invariants": {
+      "get": {
+        "description": "The invariant results recorded when the dataset was built (what get_provenance summarizes as ok).",
+        "operationId": "invariants_invariants_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "dataset_id",
+            "required": true,
+            "schema": {
+              "title": "Dataset Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/InvariantRow"
+                  },
+                  "title": "Response Invariants Invariants Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Invariants",
+        "tags": [
+          "operator"
+        ]
+      }
+    },
+    "/report": {
+      "get": {
+        "operationId": "report_report_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Report"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Report",
+        "tags": [
+          "operator"
+        ]
+      }
+    },
+    "/resolve": {
+      "get": {
+        "description": "Which tables of a dataset hold this record_id, so a UI can open provenance from a query result.",
+        "operationId": "resolve_resolve_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "dataset_id",
+            "required": true,
+            "schema": {
+              "title": "Dataset Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "record_id",
+            "required": true,
+            "schema": {
+              "title": "Record Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecordTables"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Resolve",
+        "tags": [
+          "operator"
+        ]
+      }
+    },
+    "/tools/describe_dataset": {
+      "post": {
+        "description": "Tables, column meanings and units, caveats (what NOT to do), readiness and license of one dataset.",
+        "operationId": "describe_dataset_tools_describe_dataset_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/describe_dataset_args"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DatasetDescription"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "describe_dataset",
+        "tags": [
+          "tools"
+        ]
+      }
+    },
+    "/tools/get_provenance": {
+      "post": {
+        "description": "Where one output row came from: source file, human-checkable location (file:line or page:array index),\nthe source assay/document ids, and the plan and binding that produced it. `record_id` is the row's\n`record_id` (conformed views carry it) or its `_row_id`.",
+        "operationId": "get_provenance_tools_get_provenance_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/get_provenance_args"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProvenanceTrace"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "get_provenance",
+        "tags": [
+          "tools"
+        ]
+      }
+    },
+    "/tools/query_sql": {
+      "post": {
+        "description": "Read-only SQL over the current ADPs (DuckDB dialect). Exactly one SELECT statement; no file, network\nor catalog access. Names visible to SQL: `\"<dataset_id>\".<table>` for every ADP table, plus one conformed\nview per target schema of the domain pack (describe_dataset names the views a dataset joins) = UNION ALL\nBY NAME of the current ADP tables that conform to it. Rows keep `dataset_id` and `record_id` (cite them).\nThe result is capped at `max_rows`.",
+        "operationId": "query_sql_tools_query_sql_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/query_sql_args"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/QueryResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "query_sql",
+        "tags": [
+          "tools"
+        ]
+      }
+    },
+    "/tools/retrieve": {
+      "post": {
+        "description": "Lexical (BM25) retrieval over document-chunk tables: any ADP table with a column whose concept is\n`doc.chunk_text`. Hits carry dataset_id, table, record_id (`_row_id`) and the text. Datasets without chunk\ntables give []. Embedding rerank is a later addition to this body.",
+        "operationId": "retrieve_tools_retrieve_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/retrieve_args"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/RetrieveHit"
+                  },
+                  "title": "Response Retrieve Tools Retrieve Post",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "retrieve",
+        "tags": [
+          "tools"
+        ]
+      }
+    },
+    "/tools/search_datasets": {
+      "post": {
+        "description": "Token-overlap score over title, keywords, column names/descriptions, concepts, the values a low-cardinality\ncolumn takes (endpoints, targets) and the pack's endpoint aliases (the glossary). In-memory scan of the\nmanifests: O(#datasets), fine to ~10^4; replace the body, not the signature.",
+        "operationId": "search_datasets_tools_search_datasets_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/search_datasets_args"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/DatasetHit"
+                  },
+                  "title": "Response Search Datasets Tools Search Datasets Post",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "search_datasets",
+        "tags": [
+          "tools"
+        ]
+      }
+    }
+  }
+}
