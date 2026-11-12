@@ -13,7 +13,7 @@ import json
 import random
 import time
 from calendar import monthrange
-from datetime import date, datetime, timedelta, timezone
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
 import httpx
@@ -105,7 +105,7 @@ def build_frame(client: httpx.Client, seed: int, target: int) -> dict:
     for a, b in months():
         add(a, b)
     return {
-        "created": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "created": datetime.now(UTC).isoformat(timespec="seconds"),
         "repository": "zenodo",
         "definition": {
             "resource_type": "dataset",
@@ -166,11 +166,18 @@ def row(rec: RemoteRecord | None, rid: str, **kw) -> dict:
     }
     if rec:
         doi = next((i[4:] for i in rec.meta.identifiers if i.startswith("doi:")), None)
-        base.update(doi=doi, title=rec.meta.title, keywords=list(rec.meta.keywords), license=rec.license_spdx)
+        base.update(
+            doi=doi,
+            title=rec.meta.title,
+            keywords=list(rec.meta.keywords),
+            license=rec.license_spdx,
+        )
     return {**base, **kw}
 
 
-def process(client, rid: str, root: Path, seed: int, spent: int, budget: int) -> tuple[list[dict], int]:
+def process(
+    client, rid: str, root: Path, seed: int, spent: int, budget: int
+) -> tuple[list[dict], int]:
     try:
         rec = Resolver(client).zenodo_record(rid)
     except (IntakeError, httpx.HTTPError) as e:
@@ -182,8 +189,17 @@ def process(client, rid: str, root: Path, seed: int, spent: int, budget: int) ->
         return [row(rec, rid, status="skipped", reason="no_tabular_file")], 0
     ok = sorted((f for f in tab if f.size is not None and f.size <= MAX_FILE), key=lambda f: f.name)
     if not ok:
-        return [row(rec, rid, file=tab[0].name, extension=ext_of(tab[0].name), size=tab[0].size,
-                    status="skipped", reason="too_big")], 0
+        return [
+            row(
+                rec,
+                rid,
+                file=tab[0].name,
+                extension=ext_of(tab[0].name),
+                size=tab[0].size,
+                status="skipped",
+                reason="too_big",
+            )
+        ], 0
     h = int(hashlib.sha256(f"{seed}:{rid}".encode()).hexdigest(), 16)
     pick = random.Random(h).sample(ok, min(PER_RECORD, len(ok)))
     rows, got = [], 0
@@ -194,11 +210,25 @@ def process(client, rid: str, root: Path, seed: int, spent: int, budget: int) ->
             rows.append(row(rec, rid, **{**kw, "path": None}, status="skipped", reason="budget"))
             continue
         try:
-            if fetch(client, RemoteFile(name=f.name, url=f.url, size=f.size, md5=f.md5), dest, max_bytes=MAX_FILE):
+            if fetch(
+                client,
+                RemoteFile(name=f.name, url=f.url, size=f.size, md5=f.md5),
+                dest,
+                max_bytes=MAX_FILE,
+            ):
                 got += f.size or 0
             rows.append(row(rec, rid, **kw, status="downloaded"))
         except (IntakeError, httpx.HTTPError) as e:
-            rows.append(row(rec, rid, **{**kw, "path": None}, status="skipped", reason="http_error", detail=str(e)[:200]))
+            rows.append(
+                row(
+                    rec,
+                    rid,
+                    **{**kw, "path": None},
+                    status="skipped",
+                    reason="http_error",
+                    detail=str(e)[:200],
+                )
+            )
     return rows, got
 
 
@@ -207,9 +237,13 @@ def main() -> None:
     ap.add_argument("--out", type=Path, default=Path("data/census"))
     ap.add_argument("--seed", type=int, default=20261111)
     ap.add_argument("--records", type=int, default=150)
-    ap.add_argument("--spare", type=int, default=30, help="extra ranks kept in the frame file as replacements")
+    ap.add_argument(
+        "--spare", type=int, default=30, help="extra ranks kept in the frame file as replacements"
+    )
     ap.add_argument("--max-total-bytes", type=int, default=3 * 1024**3)
-    ap.add_argument("--refresh-frame", action="store_true", help="recount slices (changes the draw)")
+    ap.add_argument(
+        "--refresh-frame", action="store_true", help="recount slices (changes the draw)"
+    )
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
     fp = a.out / "frame.json"
@@ -253,7 +287,11 @@ def main() -> None:
         r, got = process(client, rid, a.out, a.seed, spent, a.max_total_bytes)
         spent += got
         rows += r
-        print(f"[{i}/{len(chosen)}] {rid}: " + ", ".join(x.get("status", "") + ":" + (x.get("reason") or "") for x in r), flush=True)
+        print(
+            f"[{i}/{len(chosen)}] {rid}: "
+            + ", ".join(x.get("status", "") + ":" + (x.get("reason") or "") for x in r),
+            flush=True,
+        )
     with (a.out / "sample.jsonl").open("w") as f:
         for r in rows:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")

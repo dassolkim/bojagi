@@ -9,6 +9,7 @@ Reads items.jsonl only, never items_key.jsonl. Idempotent: ids already in --out 
 import argparse
 import asyncio
 import json
+import os
 from pathlib import Path
 from typing import Literal
 
@@ -32,11 +33,25 @@ class Label(BaseModel):
         "real",
         "loses_value",
         "missing_marker",
+        "embedded_header",
         "inconsistent",
         "equivalent",
         "unclear",
     ]
     reason: str
+
+
+def _model(spec: str):
+    """`openrouter:<vendor>/<model>` reaches other model families (the reference panel); the rest go to airt."""
+    if spec.startswith("openrouter:"):
+        from pydantic_ai.models.openai import OpenAIChatModel
+        from pydantic_ai.providers.openrouter import OpenRouterProvider
+
+        return OpenAIChatModel(
+            spec.split(":", 1)[1],
+            provider=OpenRouterProvider(api_key=os.environ["OPENROUTER_API_KEY"]),
+        )
+    return make_model(spec)
 
 
 async def main() -> None:
@@ -47,7 +62,7 @@ async def main() -> None:
     ap.add_argument("--concurrency", type=int, default=4)
     args = ap.parse_args()
     load_env(ROOT / ".env")
-    agent = Agent(make_model(args.model), output_type=Label, instructions=INSTRUCTIONS)
+    agent = Agent(_model(args.model), output_type=Label, instructions=INSTRUCTIONS)
     items = [json.loads(x) for x in args.items.read_text().splitlines() if x.strip()]
     done = (
         {json.loads(x)["id"] for x in args.out.read_text().splitlines() if x.strip()}
@@ -63,7 +78,7 @@ async def main() -> None:
                 {k: v for k, v in item.items() if k != "id"}, ensure_ascii=False, default=str
             )
             r = await agent.run(prompt)
-            u = r.usage()
+            u = r.usage
             async with lock:
                 usage["input_tokens"] += u.input_tokens or 0
                 usage["output_tokens"] += u.output_tokens or 0

@@ -9,7 +9,7 @@ and are left out.
 
 Each item shows a labeller only what a careful person would open the file to see: dataset title, file, column,
 the suspect value(s), stats of the other values and example rows with and without it. It does NOT show which rule
-fired, the rule's detail or the mean shift (anchoring). Output: data/census/items.jsonl (+ items_key.jsonl, the
+fired, the rule's detail or the mean shift (anchoring). Output beside --results: items.jsonl (+ items_key.jsonl, the
 item -> finding map, which labellers must not read).
 """
 
@@ -18,7 +18,7 @@ import json
 import random
 import re
 import statistics
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 import pyarrow as pa
@@ -42,7 +42,8 @@ QUESTION = {
     "a value that was not recorded? Labels: placeholder | real | unclear.",
     "text": "`{column}` is otherwise numeric; the text entries below would become NULL when the column is read "
     "as numbers. Does that lose information (the entry carries a value, a range, a value plus a note) or is the "
-    "entry only a missing-value marker? Labels: loses_value | missing_marker | unclear.",
+    "entry only a missing-value marker, or is the row a header / unit line inside the data? Labels: loses_value | "
+    "missing_marker | embedded_header | unclear.",
     "units": "`{column}` has a per-row unit field with the units below. Is this a real inconsistency (different "
     "units for one quantity, or a wrong unit) or equivalent spellings of one unit? Labels: inconsistent | "
     "equivalent | unclear.",
@@ -103,6 +104,21 @@ def _zero_candidates(rows: list[dict], cols: list[str], flagged: set[str]) -> li
         ):
             out.append(c)
     return out
+
+
+def _draw(cands: list, n: int, cap: int, rng: random.Random) -> list:
+    """Round-robin over files, at most `cap` items per file: one file with many columns must not fill the kind."""
+    by_file: dict[str, list] = defaultdict(list)
+    for c in cands:
+        by_file[c[0]["slug"]].append(c)
+    files = list(by_file)
+    rng.shuffle(files)
+    for f in files:
+        rng.shuffle(by_file[f])
+    out: list = []
+    for r in range(cap):
+        out += [by_file[f][r] for f in files if r < len(by_file[f])]
+    return out[:n]
 
 
 def _item(
@@ -179,10 +195,15 @@ def main() -> None:
     ap.add_argument("--results", type=Path, default=ROOT / "data/census/results.jsonl")
     ap.add_argument("--sample", type=Path, default=ROOT / "data/census/sample.jsonl")
     ap.add_argument("--per-type", type=int, default=25)
+    ap.add_argument("--per-file", type=int, default=3)
     args = ap.parse_args()
     rng = random.Random(SEED)
     sample = [json.loads(x) for x in args.sample.read_text().splitlines() if x.strip()]
-    where = {(str(s["record_id"]), s["file"]): ROOT / s["path"] for s in sample if s.get("path")}
+    where = {
+        (str(s["record_id"]), Path(s["path"]).name): ROOT / s["path"]
+        for s in sample
+        if s.get("path")
+    }
     titles = {str(s["record_id"]): s.get("title", "") for s in sample}
     results = [json.loads(x) for x in args.results.read_text().splitlines() if x.strip()]
     pool: dict[str, list[tuple[dict, str, str | None]]] = defaultdict(list)
@@ -206,7 +227,7 @@ def main() -> None:
                 pool["zero_in_column"].append((u, c, "0"))
     drawn = []
     for kind in sorted(pool):
-        for u, column, value in rng.sample(pool[kind], min(args.per_type, len(pool[kind]))):
+        for u, column, value in _draw(pool[kind], args.per_type, args.per_file, rng):
             paths = [where[(str(u["record_id"]), n)] for n in u["files"]]
             item = _item(kind, u, column, value, _rows(paths, u.get("selector")), rng)
             drawn.append(
@@ -224,14 +245,14 @@ def main() -> None:
     rng.shuffle(
         drawn
     )  # ids are given after the shuffle: neither order nor id reveals which rule fired
-    out = ROOT / "data/census"
+    out = args.results.parent
     with (out / "items.jsonl").open("w") as fi, (out / "items_key.jsonl").open("w") as fk:
         for n, (item, k) in enumerate(drawn, 1):
             iid = f"I{n:03d}"
             fi.write(json.dumps({"id": iid, **item}, ensure_ascii=False, default=str) + "\n")
             fk.write(json.dumps({"id": iid, **k}, ensure_ascii=False) + "\n")
     print(
-        {k: min(args.per_type, len(v)) for k, v in pool.items()},
+        dict(Counter(k["kind"] for _, k in drawn)),
         "pool:",
         {k: len(v) for k, v in pool.items()},
     )
