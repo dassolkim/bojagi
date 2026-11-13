@@ -1,0 +1,57 @@
+{
+ "task_files": {
+  "data/eval-v2/b1/tasks.audited.jsonl": "f2dfeb10111bd7713ea967c26b6f70aa1ef9e040ae9a9f8afe74b5e646942f5e",
+  "data/eval-v2/b2/tasks.audited.jsonl": "cef254e616242398ab656a252a676539d2d7a180c3a06acd0fdef1815ee8aa9a",
+  "data/eval-v2/b3/tasks.jsonl": "7135ebd550d1c4407cfa5c6c35b715cbaf1c590e1d7846f25b2619aa5ab2ae1d"
+ },
+ "raw_files": {
+  "count": 1455,
+  "digest": "025924a7d6fd8e054b35a12dbecf1d80cf0a3dbadd2e23e0de66c67c5792aa2e"
+ },
+ "oracle": "ea422b599fb66b44ee2755b0b23b0266315cebc640f4f02ca1f0b81098f3dbd9",
+ "sol_task_ids": "b552d9aefc02ceab7971421189d54473911a18e863a1ee39c95e0747030413b3",
+ "scripts": {
+  "scripts/eval_v2/__init__.py": "af9c0b6728368a01998d1e8390f7635d905ce21fad85920bcf6d32ca47792819",
+  "scripts/eval_v2/_runner.py": "c30e5e7d4b9f8f249f8b73d682b338e5a585337fb995425afc563deaa52861f0",
+  "scripts/eval_v2/adp_cache.py": "e1161db53c24ab5999624b081df9f0de363600ddfc55eb3647041127830ff139",
+  "scripts/eval_v2/answer.py": "e32aa59163af167b15aeda1afb0debf8d85fcf077ab6775be8126e41bc09be90",
+  "scripts/eval_v2/apply_leak_audit.py": "76d43aa1b24c920736f0ae64d6861c96026c522668a44e3658525ae55f7ccf20",
+  "scripts/eval_v2/assemble.py": "7bc8e112ee0c9daea3fb26be6145143cb16c1ab93287b9ab202421c151d067f8",
+  "scripts/eval_v2/b2_docs.py": "018171186112584fb0e1042c4e5e381b1df0280ee6d838a0d42091e3a15623af",
+  "scripts/eval_v2/b2_holdout.py": "38460e68f96b98d07617b506f302a276a9a8a50c88b80d1c4af70aa8a66fe947",
+  "scripts/eval_v2/b2_tasks.py": "33538915c006770b2e8318ff0a853365ee5e2f0373d5e6f965b9745e2c457b58",
+  "scripts/eval_v2/b2_zenodo.py": "6d29b2695527dea84dedc9cfb85656fb2b67934d4997992a9964a29b6c596243",
+  "scripts/eval_v2/b3_antbench.py": "d0c010b456046fd40be39ec9fc0f146ac9f36f788d9fc5d214a79a6ac8455fa8",
+  "scripts/eval_v2/b3_pilot.py": "01af20c97f63c60b687d482ae9aa359add6fe991c58c67539c08a5e57bdfa721",
+  "scripts/eval_v2/build_adps.py": "1168ad85a8cb64051e63e55cf402408d521de7edeaecd3d346e60b3c93a3e4fc",
+  "scripts/eval_v2/common.py": "ef02180d0fd3134b5b97f0ed6d95aadb8fa5fd0a78514cd3b482c42137d573c6",
+  "scripts/eval_v2/compare.py": "381730d8aa19652d45121fd9fae01ca7c68bf678e034abb32463febddbb57b87",
+  "scripts/eval_v2/conditions.py": "da301c25484d3fc168dc5eda7ec284db0bf59fe9193e5d0f55608185f53cdb30",
+  "scripts/eval_v2/context_audit.py": "9e75068b686c788cf98f069c46c513b3622cbbbc8815f811ea82ad79ad17ee8c",
+  "scripts/eval_v2/csv_sanity.py": "c6d33ad66a29b4b19c8e618ade71209413769232a8c27e76cd976b23feaa4d64",
+  "scripts/eval_v2/databench_fetch.py": "9a02c4e99ff6397a5f323455279f9e329303efe2e26c7e37907417eaf9fe5155",
+  "scripts/eval_v2/freeze.py": "638d53dbc6163c55e914deb41a75f38cd0fc021587623f0f90f24865a1ec0e38",
+  "scripts/eval_v2/inject.py": "7390cc4fcbc509e405310d19bf3cff3833e3397c7457220b5c863f0d67e5ce51",
+  "scripts/eval_v2/make_fixture.py": "9ae1181bf3833e2661dd6c3b06f668a3ec40876858785d8aae89053697146c4e",
+  "scripts/eval_v2/oracle.py": "788c261423bd8de0c8c7149a12ee07adf21e10eb0d9d7727ec6e366cb265dd17",
+  "scripts/eval_v2/pilot_sample.py": "cced07f46f9b3ea86cb88be68d14287e12a39e583b4f7b12abdf5ca75ff208f7",
+  "scripts/eval_v2/profile_block.py": "9e2cfd12d4efa2d53b811615b8d9bd64b6250b7af4cfcadacc67bcbc097223a6",
+  "scripts/eval_v2/report.py": "b4658b73c234135b1d1d0c117d3203c547031180f022e1005eb45125b63550f4",
+  "scripts/eval_v2/run.py": "41f4b995d2fb0d3334eba6f717fcdcdd734a2f603e636c3182c0c4ea390a1c54",
+  "scripts/eval_v2/sandbox.py": "2a0cdf80e5dcef96f1477471c263588df5903d1e43bae8df8ccc73d821b43496",
+  "scripts/eval_v2/spend.py": "a59a967f9537f2437cbcc302c644dfb0cd461e3d8b348d87f16845ecf3b57baa",
+  "scripts/eval_v2/spotcheck.py": "e45c7b472082edf1e4876eff700b714f606e2ba4eac51c9dcfd042b67d4f09c7",
+  "scripts/eval_v2/winnable_check.py": "3e3700ae6fe695cdbf8d3d36a3f0b91ccdd034b497638c39f0f796e936cef3a6",
+  "scripts/eval_baselines.py": "70e916ff8e2a7fa59d8c3f0856962bde206bcbfade521343395791a184574c28"
+ },
+ "adp_builds": {
+  "data/eval-v2/b1/tasks.adp_build.jsonl": "f8a2cc8deb4ba7aa2118b2d8123ad6ace49eadcbc88ad26e6d5c67e3af05fe81",
+  "data/eval-v2/b2/tasks.adp_build.jsonl": "f6f4c8c6f23f35f99aa8b895759d74b8d01ae385494ee4f590933cf3926452dc",
+  "data/eval-v2/b3/tasks.adp_build.jsonl": "5a1d529241b99fd67a3d64c70aac7bff3f81f05c71d35c1f6d860cd762f71e2f"
+ },
+ "packages": "d488bc35a19eac0ea629d6c05f7f410fd7ff1e5d8685b409211efee27745496a",
+ "pydantic_ai": "pydantic-ai==2.64.0",
+ "unwinnable": "926da3929554992696c7ec99717c596081ffef4494990f8cea392e3e3600d25e",
+ "src_tree": "5c2d66c226fba6c4e7223f2f2189033f396c5df3",
+ "src_clean": true
+}

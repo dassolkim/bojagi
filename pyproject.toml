@@ -28,6 +28,7 @@ publish = ["mlcroissant>=1.1.1"]
 chem = ["rdkit>=2026.9"]
 serve = ["mcp>=2.3", "fastapi>=0.162", "uvicorn>=0.54"]
 xlsx = ["openpyxl>=3.1", "xlrd>=2.0"]  # xlrd: legacy .xls (BIFF)
+eval = ["pytz>=2024.1"]  # DuckDB returns TIMESTAMPTZ values through pytz
 dev = [
   "ruff>=0.17",
   "pytest>=9.2",
