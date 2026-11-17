@@ -4,7 +4,7 @@ Does the C2 card flag the injected defect, and does accuracy depend on it?
 
   1. K1 placeholder tasks (group A): is the target column flagged `placeholder_value` on the card / in the manifest;
      accuracy and C2-C0, C2-C0i by flag; for unflagged tasks, which step of the rule in
-     `src/airt/structure/_defects.py` stopped the finding (recomputed on the task's raw files with airt's own reader
+     `src/bojagi/structure/_defects.py` stopped the finding (recomputed on the task's raw files with bojagi's own reader
      and the frozen scanner functions; the recomputed findings are checked against the manifest).
   2. "(est.)" annotation tasks (group U, kind K3): `non_numeric_values` flag on the card, target column type in the
      build, accuracy by flag, share of runs that say they excluded the annotated values, and the card sentence that
@@ -30,17 +30,17 @@ sys.path[:0] = [str(ROOT / "scripts" / "eval_v2"), str(ROOT / "src")]
 import pandas as pd  # noqa: E402
 import pyarrow as pa  # noqa: E402
 import report as R  # noqa: E402
-from airt.formats._registry import read_table  # noqa: E402
-from airt.sources._model import _resource  # noqa: E402
-from airt.structure import scan  # noqa: E402
-from airt.structure._defects import SENTINEL_GAP, SENTINELS, _numbers, _numeric  # noqa: E402
-from airt.workspace import _select  # noqa: E402
+from bojagi.formats._registry import read_table  # noqa: E402
+from bojagi.sources._model import _resource  # noqa: E402
+from bojagi.structure import scan  # noqa: E402
+from bojagi.structure._defects import SENTINEL_GAP, SENTINELS, _numbers, _numeric  # noqa: E402
+from bojagi.workspace import _select  # noqa: E402
 
 OUT = ROOT / "eval" / "v2" / "posthoc"
 PM = list(R.PRIMARY_MODELS)
 CONDS = ("C0", "C0i", "C1", "C1p", "C2", "C3")
 SUSPECT_SENTENCE = "- Suspect source values (reported, not changed; exclude them when an aggregate matters):"
-SKILL_PY = "src/airt/adp/_skill.py"
+SKILL_PY = "src/bojagi/adp/_skill.py"
 
 # Item 2c. A run "says it excluded the annotated values" when one sentence of data_issues or final_text holds both
 # an exclusion cue (not preceded by a negation) and a reference to the annotated / non-numeric values.
@@ -320,7 +320,7 @@ def to_md(res: dict) -> str:
         "",
         f"No finding is in the manifest without being on the card (none was cut by the 12-line limit; "
         f"{i1['cards_with_truncation_line']} of these cards carry a `... N more` line). Recomputing "
-        f"`airt.structure.scan` on each task's raw file(s) with airt's reader reproduces the manifest findings "
+        f"`bojagi.structure.scan` on each task's raw file(s) with airt's reader reproduces the manifest findings "
         f"exactly for {i1['scan_reproduced_manifest_findings']} tasks.",
         "",
         "### 1b. Accuracy and contrasts by card flag",
@@ -336,7 +336,7 @@ def to_md(res: dict) -> str:
         "### 1c. Why the rule did not fire (flagged_card = no)",
         "",
         "Method: for the target column of each unflagged task, the steps of `_placeholders` in "
-        "`src/airt/structure/_defects.py` are walked in this order and the first failing step is the cause: "
+        "`src/bojagi/structure/_defects.py` are walked in this order and the first failing step is the cause: "
         "(1) `not_numeric`: `_numeric` false (fewer than 3 numbers or numbers < 90% of non-empty cells) or nested type; "
         "(2) `frequency_floor`: count of the code < max(3, 0.02 x numeric cells in the column); "
         "(3) `gap_rule`: code not below min - 0.5 x span nor above max + 0.5 x span of the other values; "

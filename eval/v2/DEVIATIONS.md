@@ -1,7 +1,8 @@
 # agent-eval-v2 동결 뒤 이탈 기록
 
-동결: 커밋 2549b36, 태그 `agent-eval-v2-frozen`(11/13). 분석 코드, 과제, 채점기 변경은 없다(`freeze.py --verify` 실행 뒤 "frozen inputs unchanged").
+동결: 커밋 2549b36, 태그 `agent-eval-v2-frozen`(11/13). 분석 코드, 과제, 채점기 변경은 없다(4번의 이름 변경 제외. `freeze.py --verify` 실행 뒤 "frozen inputs unchanged", 이름 변경 뒤로는 태그 `evaluated-airt`에서).
 
 1. **실행 순서.** PREREG §6은 S6a → S6b → S6c → S7a → S7b → S7c 순서였다. 시간을 줄이려고 세 갈래로 나눠 동시에 돌렸다. (1) 1차 B1, (2) DeepSeek, (3) 강한 모델. 1차 B1이 길어서 1차 모델의 B3, B2, 부차 조건은 중간에 별도 프로세스로 시작했다. 실행 단위(과제 × 조건 × 모델 × 반복)와 시드는 같다. 중복 실행 0건, 누락 0건(22,658/22,658)을 확인했다. 결과에 영향이 없다.
 2. **동시 실행 수.** `--concurrency`를 8(1차)과 6(부차)으로 했다. 실행 결과에 영향이 없다. 공급자 일시 오류(infra)는 0건이었다.
 3. **비용.** sol, Sonnet의 실행당 비용이 시범의 약 1.4배였다. 최종 실측은 OpenAI $61.2, OpenRouter $75.9이고, 80% 게이트 아래다. 게이트에 걸린 단계는 없다.
+4. **패키지 이름 변경.** 모든 분석이 끝난 뒤인 2026-11-17에 커밋 75744a5에서 패키지 이름을 `airt`에서 `bojagi`로 바꿨다. 바뀐 것은 import 경로, 배포 이름, CLI 명령, 주석과 docstring이다. 그 직전 커밋에 태그 `evaluated-airt`를 붙였다. 이 커밋 뒤로 `freeze.py --verify`는 변경을 보고한다(`src/`와 평가 스크립트의 해시, 패키지 목록의 editable 설치 줄). 태그 `evaluated-airt`에서는 "frozen inputs unchanged"를 보고한다. `FREEZE.json`은 다시 만들지 않았다. 디스크에 기록되거나 해시에 들어가거나 에이전트에 전달되는 문자열은 그대로 두었다(`ENGINE_VERSION "airt-exec/2"`, Croissant 이름공간 `urn:airt:`와 `airt:` 속성, 기본 작업 폴더 `.airt`, MCP 서버 이름). 이름 변경 뒤 확인 결과는 다음과 같다. 테스트 357개가 변경 전후 모두 통과했다. 평가 과제 70개(B1 40개, B2 10개, B3 20개, 무작위 표본, 시드 20261117)를 새 캐시에 다시 빌드한 결과 빌드 ID와 카드 문구가 평가 때의 빌드와 같았다. 기존 실행 기록에 `report.py`를 돌린 결과 `eval/v2/report.json`과 `report.md`가 바이트 단위로 같게 다시 만들어졌다. 에이전트 실행은 다시 하지 않았다.

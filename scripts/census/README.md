@@ -12,8 +12,8 @@ Queries (`GET https://zenodo.org/api/records`, `type=dataset&access_status=open&
 
 One query per calendar month, halved by date until a slice has at most 9000 hits or is one day (Zenodo's 10 000 hit window). `size=1` gives the slice count.
 A uniform random rank over the summed slices, seed 20261111, maps to (slice, offset) and is fetched as
-`page=offset+1`. The full record then comes from `airt.intake.Resolver.zenodo_record`; files go through
-`airt.intake._download.fetch` (md5 verified). 150 records are drawn, with spare ranks as replacements for failed
+`page=offset+1`. The full record then comes from `bojagi.intake.Resolver.zenodo_record`; files go through
+`bojagi.intake._download.fetch` (md5 verified). 150 records are drawn, with spare ranks as replacements for failed
 lookups. Requests are at most 1 per second with backoff on 429 and a generic `airt-census/0.1` User-Agent.
 
 Outputs (under gitignored `data/census/`): `frame.json` (definition, counts, biases, drawn ids, written before

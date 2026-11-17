@@ -1,4 +1,4 @@
-"""Exploratory (post hoc, after unblinding): per-model cost, tokens, tool calls and latency of C2 (airt) against C0i
+"""Exploratory (post hoc, after unblinding): per-model cost, tokens, tool calls and latency of C2 (bojagi) against C0i
 (one-line instruction) on B1-A, paired by task, with a dataset-cluster bootstrap 95% interval for the C2/C0i ratio.
 Kept outside scripts/eval_v2/ so the frozen manifest is untouched. Doc 26 section 3.7.
 

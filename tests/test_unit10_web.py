@@ -16,11 +16,11 @@ from fastapi import FastAPI
 from playwright.sync_api import Browser, Page, expect, sync_playwright
 from pydantic_ai.models.function import AgentInfo, DeltaToolCall, FunctionModel
 
-from airt.domains.bio import PACK
-from airt.intake import http_intake
-from airt.serve.chat import build_chat
-from airt.serve.http import ChatInfo, build_app
-from airt.workspace import Workspace
+from bojagi.domains.bio import PACK
+from bojagi.intake import http_intake
+from bojagi.serve.chat import build_chat
+from bojagi.serve.http import ChatInfo, build_app
+from bojagi.workspace import Workspace
 
 CH = "chembl/CHEMBL240_IC50"
 

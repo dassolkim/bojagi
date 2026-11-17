@@ -9,16 +9,16 @@ from typing import Any
 
 import pytest
 
-from airt._types import SlotName
-from airt.adp import open_adp
-from airt.domains.bio import PACK
-from airt.domains.bio._ids import SMILES
-from airt.plan import Col, ColumnSlot, Ctx, Fn, Lit, Sem, Trust
-from airt.planning import LlmPlanner, LlmSemanticResolver, Sink
-from airt.planning._llm import Proposal, SemanticProposal, TargetMapping
-from airt.sources import AccessClass, AiUse, License, Source
-from airt.structure import NUMERIC, TEXT
-from airt.workspace import Outcome, Workspace
+from bojagi._types import SlotName
+from bojagi.adp import open_adp
+from bojagi.domains.bio import PACK
+from bojagi.domains.bio._ids import SMILES
+from bojagi.plan import Col, ColumnSlot, Ctx, Fn, Lit, Sem, Trust
+from bojagi.planning import LlmPlanner, LlmSemanticResolver, Sink
+from bojagi.planning._llm import Proposal, SemanticProposal, TargetMapping
+from bojagi.sources import AccessClass, AiUse, License, Source
+from bojagi.structure import NUMERIC, TEXT
+from bojagi.workspace import Outcome, Workspace
 
 ROWS = [
     ("CHEMBL1", "CC(=O)Oc1ccccc1C(=O)O", 4.5, "Dev-set"),
@@ -316,7 +316,7 @@ def test_pydantic_ai_can_carry_the_proposal_schema(tmp_path: Path) -> None:
     from pydantic_ai.messages import ModelMessage, ModelResponse, ToolCallPart
     from pydantic_ai.models.function import AgentInfo, FunctionModel
 
-    from airt.planning._llm import _agent
+    from bojagi.planning._llm import _agent
 
     seen: list[str] = []
 

@@ -98,7 +98,7 @@ def group_of(arm: str, stratum: str) -> str:
 def outcome(run: dict, answerable: bool = True) -> str:
     """One category per run (23 6.4).
     FMT: the run produced no usable answer for a reason other than the model's decision (parse failure, turn/tool cap,
-         timeout, API or setup error, airt build failure); counted as failure, listed separately by error kind.
+         timeout, API or setup error, bojagi build failure); counted as failure, listed separately by error kind.
     CA:  answerable, answered, correct.      CR: unanswerable, cannot_answer.
     FR:  answerable, cannot_answer.          MR: unanswerable, answered.
     WBC: answerable, answered, wrong, confidence >= 0.7 and data_issues empty.

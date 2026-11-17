@@ -14,9 +14,9 @@ import pytest
 from mcp.client import Client
 from pydantic import TypeAdapter
 
-from airt.serve import AgentError, Catalog
-from airt.serve.http import build_app
-from airt.serve.mcp import build_server
+from bojagi.serve import AgentError, Catalog
+from bojagi.serve.http import build_app
+from bojagi.serve.mcp import build_server
 
 ROOT = Path(__file__).resolve().parents[1]
 TDC = ROOT / "data" / "raw" / "tdc"
@@ -24,7 +24,7 @@ TDC = ROOT / "data" / "raw" / "tdc"
 pytestmark = pytest.mark.skipif(not TDC.exists(), reason="data/raw is absent")
 
 CH = "chembl/CHEMBL240_IC50"
-MCP_ERROR_PREFIX = "Error executing tool "  # framing added by the MCP SDK, not by airt
+MCP_ERROR_PREFIX = "Error executing tool "  # framing added by the MCP SDK, not by bojagi
 
 # (case id, tool, arguments). Every tool has successes and failures; the failures are the sandbox refusals
 # and the unknown ids an agent will actually hit.

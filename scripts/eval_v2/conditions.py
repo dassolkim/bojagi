@@ -3,10 +3,10 @@
     C0   raw files in DuckDB (one table per file) + file list
     C0i  C0 + the one-line instruction (C0I_LINE) right after the fixed base prompt
     C1   C0 + deterministic profile block (profile_block.py), same placement as the card
-    C1p  C0 + an airt card of a DIFFERENT dataset, defect vocabulary lines removed, token count within 10% of the
+    C1p  C0 + a bojagi card of a DIFFERENT dataset, defect vocabulary lines removed, token count within 10% of the
          task's real C2 context (C2 system prompt minus C0 system prompt, design 23 5.2)
-    C2   airt ADP, eager SKILL.md card in the system prompt, all airt catalog tools
-    C3   airt Parquet tables only (same SQL names as C2), no card, plain list_tables/query_sql
+    C2   bojagi ADP, eager SKILL.md card in the system prompt, all bojagi catalog tools
+    C3   bojagi Parquet tables only (same SQL names as C2), no card, plain list_tables/query_sql
 
 System prompt = BASE (byte-identical in every condition) [+ C0I_LINE] + tool notes + context block. `render_system`
 returns the parts so a check can diff the base across conditions.
@@ -20,7 +20,7 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
-# Oracle golds were computed on UTC pandas data; every DuckDB session in a run (raw C0 tables and the airt catalog)
+# Oracle golds were computed on UTC pandas data; every DuckDB session in a run (raw C0 tables and the bojagi catalog)
 # must read timestamps in the same zone, whatever the host is set to.
 os.environ["TZ"] = "UTC"
 time.tzset()
@@ -183,7 +183,7 @@ class TaskMaterial:
     files: list[Path]
     adp: AdpInfo | None = None
     donors: list[tuple[str, str]] = field(default_factory=list)  # other datasets' cards, for C1p
-    adp_error: str | None = None  # airt could not build these files: C2, C3 and C1p are then missing
+    adp_error: str | None = None  # bojagi could not build these files: C2, C3 and C1p are then missing
 
 
 @dataclass
@@ -240,8 +240,8 @@ def render_system(cond: str, mat: TaskMaterial, catalog=None) -> Rendered:
         notes, ctx = baselines.INSTRUCTIONS, ""
     elif cond == "C2":
         if catalog is None:
-            from airt.domains.bio import PACK
-            from airt.workspace import Workspace
+            from bojagi.domains.bio import PACK
+            from bojagi.workspace import Workspace
 
             assert mat.adp
             catalog = Workspace(mat.adp.root, PACK).catalog()

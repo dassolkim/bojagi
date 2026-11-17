@@ -1,7 +1,7 @@
 """C1: the deterministic generic profile block (design 23 5.2). Computed over the same DuckDB tables the C0 agent
 queries: per table the row count; per column the inferred type, non-null count, distinct count, min/max/mean/median,
 the numeric-cast failures of a text column (count and up to 5 examples), the top 5 values with frequency and a
-header-unit warning. No airt rule (no sentinel detection, no unit parser) and no LLM.
+header-unit warning. No bojagi rule (no sentinel detection, no unit parser) and no LLM.
 
 ydata-profiling (minimal mode) is used only when installed and `prefer_ydata`; any failure falls back to this
 implementation. It is not installed in this repo's venv, so the own implementation is what runs.

@@ -11,13 +11,13 @@ import pytest
 from pydantic import ValidationError
 from rdkit import Chem
 
-from airt._types import ContentHash, DatasetId, SlotName
-from airt.domains.bio import PACK
-from airt.domains.bio._chem import canonical_smiles, inchikey
-from airt.domains.bio._recipes import CHEMBL_PLAN, TDC_PLAN, TDC_SEMANTICS
-from airt.formats import open_tables, read_table
-from airt.plan import ExecContext, Mismatch, Origin, Trust, execute, match_slots
-from airt.planning import (
+from bojagi._types import ContentHash, DatasetId, SlotName
+from bojagi.domains.bio import PACK
+from bojagi.domains.bio._chem import canonical_smiles, inchikey
+from bojagi.domains.bio._recipes import CHEMBL_PLAN, TDC_PLAN, TDC_SEMANTICS
+from bojagi.formats import open_tables, read_table
+from bojagi.plan import ExecContext, Mismatch, Origin, Trust, execute, match_slots
+from bojagi.planning import (
     Compiled,
     Compiler,
     Disclosed,
@@ -29,10 +29,10 @@ from airt.planning import (
     Sink,
     Tier,
 )
-from airt.sources import AccessClass, Dataset, Resource, Source, resolve_local
-from airt.store import Store
-from airt.structure import Fingerprint, Profile, profile
-from airt.workspace import Workspace
+from bojagi.sources import AccessClass, Dataset, Resource, Source, resolve_local
+from bojagi.store import Store
+from bojagi.structure import Fingerprint, Profile, profile
+from bojagi.workspace import Workspace
 
 ROOT = Path(__file__).resolve().parents[1]
 TDC = ROOT / "data" / "raw" / "tdc"

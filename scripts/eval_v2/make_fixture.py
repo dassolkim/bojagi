@@ -3,7 +3,7 @@
     .venv/bin/python scripts/eval_v2/make_fixture.py [--out data/eval-v2/harness_fixture]
 
 data/ is gitignored, so tests regenerate this into a temp dir instead of relying on the checked-in copy.
-fx_sales: -999 sentinel in price (K1; airt reports it as suspect). fx_visits: one dataset in two files (K6).
+fx_sales: -999 sentinel in price (K1; bojagi reports it as suspect). fx_visits: one dataset in two files (K6).
 fx_weather: clean control (S). Gold values are computed here from the generated rows.
 """
 

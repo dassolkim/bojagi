@@ -1,4 +1,4 @@
-"""B3 (design 25 section 4): AnTBench detection tasks, outside airt's scope. No LLM calls.
+"""B3 (design 25 section 4): AnTBench detection tasks, outside bojagi's scope. No LLM calls.
 
     .venv/bin/python scripts/eval_v2/b3_antbench.py [--check-airt] [--out data/eval-v2/b3/tasks.jsonl]
 
@@ -218,7 +218,7 @@ def detection_scores(rows: list[dict]) -> dict:
     }
 
 
-# ---- airt onboarding check ----------------------------------------------------------------------------------
+# ---- bojagi onboarding check ----------------------------------------------------------------------------------
 def check_airt(tasks: list[dict], limit: int | None = None) -> dict:
     """Onboard each distinct CSV with the frozen Workspace.onboard (rule-only, no LLM) via adp_cache.ensure_adp."""
     from scripts.eval_v2.adp_cache import AdpBuildError, ensure_adp

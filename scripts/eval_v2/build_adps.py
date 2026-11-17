@@ -1,4 +1,4 @@
-"""Build the airt ADP of every task's raw files (frozen airt, rule-only onboarding, no LLM, no network).
+"""Build the bojagi ADP of every task's raw files (frozen bojagi, rule-only onboarding, no LLM, no network).
 
     .venv/bin/python scripts/eval_v2/build_adps.py --tasks data/eval-v2/b1/tasks.jsonl [--workers 8]
 

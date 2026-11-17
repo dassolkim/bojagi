@@ -4,7 +4,7 @@
             unnested, nothing else (no units, compound identity, dedupe or conformed views)
     tables  the ADP's tables and conformed views under the same SQL names as the full catalog, but no
             descriptions, units, caveats, examples, skill cards, domain instructions, query repair or provenance
-    full    the airt catalog as served (not here: `airt serve`)
+    full    the bojagi catalog as served (not here: `bojagi serve`)
 
 raw -> tables isolates the transformation; tables -> full isolates the semantic layer and agent interface.
 Both baselines expose the same two tools from the same code, over an in-memory DuckDB whose file system is
@@ -21,8 +21,8 @@ from urllib.parse import unquote, urlparse
 import duckdb
 import pandas as pd
 
-from airt._types import Frozen
-from airt.serve._catalog import Catalog, QueryRejected, QueryResult
+from bojagi._types import Frozen
+from bojagi.serve._catalog import Catalog, QueryRejected, QueryResult
 
 CONDITIONS = ("raw", "tables", "full")
 MAX_ROWS = 200
@@ -83,7 +83,7 @@ class PlainSql:
 
     def query_sql(self, sql: str, *, max_rows: int = MAX_ROWS) -> QueryResult:
         """One read-only SELECT (DuckDB dialect). The result is capped at `max_rows`."""
-        max_rows = max(1, min(max_rows, 10_000))  # the same clamp as airt's query_sql (serve/_catalog.py)
+        max_rows = max(1, min(max_rows, 10_000))  # the same clamp as bojagi's query_sql (serve/_catalog.py)
         cur = self.con.cursor()
         try:
             stmts = cur.extract_statements(sql)
@@ -174,10 +174,10 @@ def backend(condition: str, catalog: Catalog) -> PlainSql | Catalog:
 def main() -> None:
     from mcp.server.mcpserver import MCPServer
 
-    from airt.domains.bio import PACK
-    from airt.serve.mcp import _expose
-    from airt.serve.models import ModelSpec
-    from airt.workspace import Workspace
+    from bojagi.domains.bio import PACK
+    from bojagi.serve.mcp import _expose
+    from bojagi.serve.models import ModelSpec
+    from bojagi.workspace import Workspace
 
     ap = argparse.ArgumentParser()
     ap.add_argument("condition", choices=("raw", "tables"))

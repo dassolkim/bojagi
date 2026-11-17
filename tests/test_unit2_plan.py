@@ -7,10 +7,10 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 import pytest
 
-from airt._types import ConceptId, SlotName
-from airt.domains.bio import PACK
-from airt.formats import open_tables, read_table
-from airt.plan import (
+from bojagi._types import ConceptId, SlotName
+from bojagi.domains.bio import PACK
+from bojagi.formats import open_tables, read_table
+from bojagi.plan import (
     Binding,
     BoundPlan,
     Col,
@@ -38,8 +38,8 @@ from airt.plan import (
     execute,
     match_slots,
 )
-from airt.sources import AccessClass, Source, resolve_local
-from airt.structure import profile
+from bojagi.sources import AccessClass, Source, resolve_local
+from bojagi.structure import profile
 
 ROOT = Path(__file__).resolve().parents[1]
 TDC = ROOT / "data" / "raw" / "tdc"
@@ -75,7 +75,7 @@ def _bound(plan: Plan, cols: dict[str, str]) -> BoundPlan:
 
 # ---- check_plan ------------------------------------------------------------------------------------------
 def test_check_plan_accepts_the_bio_recipes() -> None:
-    from airt.domains.bio._recipes import CHEMBL_PLAN, TDC_PLAN
+    from bojagi.domains.bio._recipes import CHEMBL_PLAN, TDC_PLAN
 
     assert check_plan(TDC_PLAN, VOCAB) == []
     assert check_plan(CHEMBL_PLAN, VOCAB) == []
@@ -134,7 +134,7 @@ def _table_of(path: Path):
 
 @needs_raw
 def test_match_slots_binds_every_tdc_file_with_its_own_column_names() -> None:
-    from airt.domains.bio._recipes import TDC_PLAN
+    from bojagi.domains.bio._recipes import TDC_PLAN
 
     got = {}
     for p in sorted(TDC.glob("*.tab")):
@@ -200,7 +200,7 @@ def test_rows_accounted_catches_a_reader_that_lost_rows(tmp_path: Path) -> None:
 
 
 def test_filters_and_dedupe_are_accounted_as_drops(tmp_path: Path) -> None:
-    from airt.plan import RowCount
+    from bojagi.plan import RowCount
 
     plan = _plan(
         (
@@ -326,7 +326,7 @@ def test_a_plan_that_fails_check_never_reaches_sql(tmp_path: Path) -> None:
 # ---- the real TDC files ----------------------------------------------------------------------------------
 @needs_raw
 def test_one_tdc_plan_executes_on_all_five_files(tmp_path: Path) -> None:
-    from airt.domains.bio._recipes import TDC_PLAN, TDC_SEMANTICS
+    from bojagi.domains.bio._recipes import TDC_PLAN, TDC_SEMANTICS
 
     expected = {
         "ames": 7278,

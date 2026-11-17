@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pytest
 
-from airt.serve.models import load_env
+from bojagi.serve.models import load_env
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = os.environ.get("AIRT_LIVE_MODEL", "openai:gpt-4o")

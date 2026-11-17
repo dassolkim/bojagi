@@ -16,7 +16,7 @@ from typing import Literal
 from pydantic import BaseModel
 from pydantic_ai import Agent
 
-from airt.planning import load_env, make_model
+from bojagi.planning import load_env, make_model
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -42,7 +42,7 @@ class Label(BaseModel):
 
 
 def _model(spec: str):
-    """`openrouter:<vendor>/<model>` reaches other model families (the reference panel); the rest go to airt."""
+    """`openrouter:<vendor>/<model>` reaches other model families (the reference panel); the rest go to bojagi."""
     if spec.startswith("openrouter:"):
         from pydantic_ai.models.openai import OpenAIChatModel
         from pydantic_ai.providers.openrouter import OpenRouterProvider

@@ -10,7 +10,7 @@ import httpx
 import pytest
 from typer.testing import CliRunner
 
-from airt.adp import croissant, croissant_bytes, open_adp
+from bojagi.adp import croissant, croissant_bytes, open_adp
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -64,8 +64,8 @@ def test_reference_validator_accepts_it_and_reads_the_rows_back(onboarded) -> No
 
 
 def test_cli_export_and_http_route_serve_the_same_document(onboarded) -> None:
-    from airt.cli import app
-    from airt.serve.http import build_app
+    from bojagi.cli import app
+    from bojagi.serve.http import build_app
 
     ws, _ = onboarded
     out = CliRunner().invoke(app, ["export", "tdc/herg", "--root", str(ws.store.root)])

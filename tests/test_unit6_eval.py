@@ -33,7 +33,7 @@ def test_eval_v0_status_does_not_regress(onboarded) -> None:
 
 
 def test_expected_json_is_what_the_oracle_computes_from_raw() -> None:
-    """The oracle (independent of airt) and the committed key must agree, else a re-run would silently move keys."""
+    """The oracle (independent of bojagi) and the committed key must agree, else a re-run would silently move keys."""
     if not (ROOT / "data" / "raw" / "tdc").exists():
         pytest.skip("data/raw is absent")
     spec = importlib.util.spec_from_file_location(

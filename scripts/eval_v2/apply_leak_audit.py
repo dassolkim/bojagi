@@ -80,7 +80,7 @@ def _init(pool: list[dict], cards: dict) -> None:
 
 
 def _adp_or_none(t: dict):
-    """A task airt cannot build has no C2/C1p/C3 context to leak through; the run records it as adp_build."""
+    """A task bojagi cannot build has no C2/C1p/C3 context to leak through; the run records it as adp_build."""
     from adp_cache import AdpBuildError, ensure_adp
 
     try:

@@ -9,13 +9,13 @@ import duckdb
 import pytest
 from typer.testing import CliRunner
 
-from airt._types import BuildId, DatasetId
-from airt.adp import ARL, assess
-from airt.cli import app
-from airt.domains.bio import inchikey
-from airt.serve import Catalog, QueryRejected, build_report
-from airt.serve.mcp import build_server
-from airt.store import Store
+from bojagi._types import BuildId, DatasetId
+from bojagi.adp import ARL, assess
+from bojagi.cli import app
+from bojagi.domains.bio import inchikey
+from bojagi.serve import Catalog, QueryRejected, build_report
+from bojagi.serve.mcp import build_server
+from bojagi.store import Store
 
 ROOT = Path(__file__).resolve().parents[1]
 TDC = ROOT / "data" / "raw" / "tdc"
@@ -232,7 +232,7 @@ def test_retrieve_is_empty_without_document_chunks_and_ranks_chunks_when_present
 
 def _chunk_store(root: Path) -> Store:
     """A hand-built document-chunk ADP: the contract retrieve reads (a column with concept doc.chunk_text)."""
-    from airt.adp import (
+    from bojagi.adp import (
         AccessPolicy,
         Adp,
         ColumnEntry,
@@ -241,9 +241,9 @@ def _chunk_store(root: Path) -> Store:
         ResourceRef,
         TableEntry,
     )
-    from airt.domains.bio import PACK
-    from airt.formats import Layout, TableRef
-    from airt.plan import (
+    from bojagi.domains.bio import PACK
+    from bojagi.formats import Layout, TableRef
+    from bojagi.plan import (
         Binding,
         Col,
         ColumnSlot,
@@ -254,7 +254,7 @@ def _chunk_store(root: Path) -> Store:
         Plan,
         TableSpec,
     )
-    from airt.sources import AccessClass, License, Resource
+    from bojagi.sources import AccessClass, License, Resource
 
     store = Store(root / ".airt")
     bid = BuildId("chunks")

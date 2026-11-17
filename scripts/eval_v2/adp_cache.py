@@ -1,4 +1,4 @@
-"""Build the airt ADP of a task's raw files with the frozen airt code, once per file content.
+"""Build the bojagi ADP of a task's raw files with the frozen bojagi code, once per file content.
 
     ensure_adp(files, dataset, cache_root) -> AdpInfo
 
@@ -14,13 +14,13 @@ import shutil
 from dataclasses import dataclass
 from pathlib import Path
 
-from airt.adp import open_adp
-from airt.domains.bio import PACK
-from airt.formats import UnsupportedFormat, open_tables
-from airt.intake import source_for
-from airt.sources import DatasetMeta, resolve_local
-from airt.store import Store
-from airt.workspace import Workspace
+from bojagi.adp import open_adp
+from bojagi.domains.bio import PACK
+from bojagi.formats import UnsupportedFormat, open_tables
+from bojagi.intake import source_for
+from bojagi.sources import DatasetMeta, resolve_local
+from bojagi.store import Store
+from bojagi.workspace import Workspace
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_CACHE = ROOT / "data" / "eval-v2" / "ws"

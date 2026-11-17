@@ -1,9 +1,9 @@
 """A pack's content and its version move together (the 9dcc346 class of bug: output changed, build id did not)."""
 
-from airt.domains.bio import PACK
+from bojagi.domains.bio import PACK
 
 # version -> content digest. Changing units, null markers, targets, endpoints or functions? Bump the version in
-# src/airt/domains/bio/_recipes.py and add a row here.
+# src/bojagi/domains/bio/_recipes.py and add a row here.
 BIO_CONTENT = {
     "7": "d41e669e893a4dfb",
     "8": "5bbef8aada102344",

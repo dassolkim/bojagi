@@ -6,7 +6,7 @@ bootstrap, cluster sign-flip permutation p) as the confirmatory report `scripts/
 
 Computes
   1. B3 (AnTBench) label metrics per condition x model and pooled primary models; accuracy split by gold label
-     (Wrong vs Correct twins) with C2-C0 contrasts; B3 tasks with an airt build failure.
+     (Wrong vs Correct twins) with C2-C0 contrasts; B3 tasks with a bojagi build failure.
   2. Out-of-scope stratum O split by kind (K7 duplicated rows, K8 values x10): accuracy per condition, C2-C0 and
      C2-C0i with 95%/90% CI and permutation p, post hoc equivalence check of C2-C0 against +-0.05.
   3. Confidently wrong (WBC) answers: reproduction of the published run-level rates, task-level WBC contrasts per
@@ -46,7 +46,7 @@ DEFECT_RE = {
 }
 # Broad K8 rule: strict rule or a generic plausibility flag
 K8_BROAD_RE = DEFECT_RE["K8"] + r"|implausib|impossible|outlier|anomal|suspicious|corrupt|unrealistic|data[- ]entry error|recording error"
-# Vocabulary that the airt card itself supplies (license, semantic layer, passthrough, units unknown, ...)
+# Vocabulary that the bojagi card itself supplies (license, semantic layer, passthrough, units unknown, ...)
 CARD_RE = (r"licen[cs]e|ai_use|training[- ]set|export|semantic layer|passthrough|conform|target schema|card"
            r"|column meanings?|meanings? (?:are |is )?(?:unknown|not (?:known|documented|verified))|undocumented|not documented"
            r"|units? (?:are |is )?(?:unknown|not (?:known|documented|specified))|no documented")

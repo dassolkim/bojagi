@@ -87,8 +87,8 @@ def contexts(mat, dataset_donors) -> dict[str, dict[str, str]]:
     """condition -> {surface name: text}."""
     import conditions as C
 
-    from airt.domains.bio import PACK
-    from airt.workspace import Workspace
+    from bojagi.domains.bio import PACK
+    from bojagi.workspace import Workspace
 
     out: dict[str, dict[str, str]] = {}
     mat.donors = dataset_donors

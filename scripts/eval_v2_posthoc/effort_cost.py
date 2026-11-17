@@ -6,7 +6,7 @@ Item 1: per model on group A, task-paired means of SQL queries, all tool calls, 
 Item 2: B2 analysed tasks classified by what the C2 card said about the documented missing-value code in the target
         column (visible / truncated / undetected / build_failed), with accuracy by class and the naive-answer share.
 Item 3: absolute cost per model x condition, totals against data/eval-v2/spend.json, build time and planner of the
-        airt builds, census build seconds, and the per-question USD difference C2 - C0i (break-even arithmetic).
+        bojagi builds, census build seconds, and the per-question USD difference C2 - C0i (break-even arithmetic).
 
     .venv/bin/python scripts/eval_v2_posthoc/effort_cost.py
 
@@ -31,7 +31,7 @@ SEED, BOOT = 20261119, 4000  # as in scripts/eval_v2_explore/cost_vs_instruction
 PRIMARY = list(R.PRIMARY_MODELS)
 TOOLS = ("search_datasets", "describe_dataset", "list_tables", "query_sql", "get_provenance", "retrieve")
 METRICS = ("query_sql", "tool_calls", "tokens_in", "tokens_out", "usd", "latency_s", "turns")
-CARD_FINDINGS = 12  # src/airt/adp/_skill.py
+CARD_FINDINGS = 12  # src/bojagi/adp/_skill.py
 TURN_CAP, TOOL_CAP, TIMEOUT_S = 10, 40, 300  # scripts/eval_v2/run.py
 
 

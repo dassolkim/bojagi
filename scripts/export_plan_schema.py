@@ -8,7 +8,7 @@ tests/test_plan_schema.py fails when the committed file differs from `render()`.
 import json
 from pathlib import Path
 
-from airt.plan import Plan
+from bojagi.plan import Plan
 
 OUT = Path(__file__).resolve().parents[1] / "docs" / "design" / "plan.schema.json"
 

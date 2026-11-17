@@ -1,4 +1,4 @@
-"""L5 harness without Ollama: a pydantic-ai FunctionModel plays the LLM, the airt MCP server runs for real over stdio.
+"""L5 harness without Ollama: a pydantic-ai FunctionModel plays the LLM, the bojagi MCP server runs for real over stdio.
 It proves the plumbing (MCP toolset, tool-call cap, answer parsing, shared grading, failure classes), not model quality."""
 
 import asyncio
@@ -144,7 +144,7 @@ def test_budget_stops_new_runs_and_parallel_runs_keep_question_order(onboarded) 
 
 
 def test_price_override_and_local_models_cost_nothing() -> None:
-    from airt.serve.models import ModelSpec
+    from bojagi.serve.models import ModelSpec
 
     ev = _harness()
     assert ev.price_of(ModelSpec.parse("openai:gpt-sol"), "1.25,10") == (1.25, 10.0, 1.25)
@@ -154,7 +154,7 @@ def test_price_override_and_local_models_cost_nothing() -> None:
 
 
 def test_attach_run_scores_each_dataset_on_its_own_questions(onboarded) -> None:
-    from airt.adp import open_adp
+    from bojagi.adp import open_adp
 
     ev = _harness()
     ws, _ = onboarded

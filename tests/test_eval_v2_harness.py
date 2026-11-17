@@ -55,11 +55,11 @@ def test_every_condition_shares_the_base_and_differs_in_context(fx) -> None:
     # C0: the file list, no profile, no card
     assert "sales.csv -> table `sales`" in r["C0"].system
     assert "Data profile" not in r["C0"].system and "SKILL.md" not in r["C0"].system
-    # C1: the profile is deterministic, shows the sentinel as a plain minimum, and names no airt finding
+    # C1: the profile is deterministic, shows the sentinel as a plain minimum, and names no bojagi finding
     assert "min -999" in r["C1"].context and "mean -74.7623" in r["C1"].context
     assert "suspect" not in r["C1"].context.lower()
     assert r["C1"].system == C.render_system("C1", m).system
-    # C2: the card and the airt tools note; the card reports the suspect values
+    # C2: the card and the bojagi tools note; the card reports the suspect values
     assert "## Dataset card (SKILL.md)" in r["C2"].system and "Suspect source values" in r["C2"].system
     assert "query_sql" in r["C2"].tools_note and "describe_dataset" in r["C2"].tools_note
     # C3: no card, no file list, plain two-tool note
@@ -277,7 +277,7 @@ def test_caps_and_failed_adp_build(fx, patched, monkeypatch, tmp_path) -> None:
     asyncio.run(R.run_batch(_args(fx, patched, conditions="C0", task_ids="fx-sales-mean")))
     r = json.loads((patched / "runs" / "t1.jsonl").read_text().splitlines()[0])
     assert (r["status"], r["error_kind"], r["correct"]) == ("error", "cap", False)
-    # a file airt cannot read: C0 still runs, C2 is recorded as an adp_build error without calling the model
+    # a file bojagi cannot read: C0 still runs, C2 is recorded as an adp_build error without calling the model
     bad = tmp_path / "empty.csv"
     bad.write_text("")
     t = dict(fx["pool"][0], task_id="bad", files=[str(bad)], dataset="bad")

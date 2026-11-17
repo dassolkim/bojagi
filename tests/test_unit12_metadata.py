@@ -7,10 +7,10 @@ from pathlib import Path
 import pytest
 from typer.testing import CliRunner
 
-from airt.cli import app
-from airt.domains.bio import PACK
-from airt.sources import DatasetMeta, sidecar_path
-from airt.workspace import Outcome, Workspace
+from bojagi.cli import app
+from bojagi.domains.bio import PACK
+from bojagi.sources import DatasetMeta, sidecar_path
+from bojagi.workspace import Outcome, Workspace
 
 HERG = Path(__file__).resolve().parents[1] / "data" / "raw" / "tdc" / "herg.tab"
 META = {

@@ -23,9 +23,9 @@ from pathlib import Path
 
 import pyarrow as pa
 
-from airt.formats import open_tables, read_table
-from airt.intake import source_for
-from airt.sources import resolve_local
+from bojagi.formats import open_tables, read_table
+from bojagi.intake import source_for
+from bojagi.sources import resolve_local
 
 ROOT = Path(__file__).resolve().parents[2]
 SEED = 20261111

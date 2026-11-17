@@ -1,11 +1,11 @@
 import duckdb
 import polars as pl
 
-import airt
+import bojagi
 
 
 def test_version() -> None:
-    assert airt.__version__
+    assert bojagi.__version__
 
 
 def test_engines_available() -> None:

@@ -52,7 +52,7 @@ def _model(spec: str):
         return OpenAIChatModel(
             spec.split(":", 1)[1], provider=OpenRouterProvider(api_key=os.environ["OPENROUTER_API_KEY"])
         )
-    from airt.planning import make_model
+    from bojagi.planning import make_model
 
     return make_model(spec)
 
@@ -152,7 +152,7 @@ async def main() -> None:
     ap.add_argument("--concurrency", type=int, default=6)
     ap.add_argument("--limit", type=int, default=0, help="debug: at most N questions")
     args = ap.parse_args()
-    from airt.planning import load_env
+    from bojagi.planning import load_env
 
     load_env(ROOT / ".env")
     if "OPENROUTER_API_KEY" not in os.environ:

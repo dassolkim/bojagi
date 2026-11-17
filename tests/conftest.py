@@ -26,8 +26,8 @@ def onboarded(tmp_path_factory: pytest.TempPathFactory):
     """All five TDC files and the ChEMBL directory, onboarded once per test session (RDKit makes it ~30 s)."""
     if not TDC.exists():
         pytest.skip("data/raw is absent")
-    from airt.domains.bio import PACK
-    from airt.workspace import Workspace
+    from bojagi.domains.bio import PACK
+    from bojagi.workspace import Workspace
 
     ws = Workspace(tmp_path_factory.mktemp("ws") / ".airt", pack=PACK)
     results = ws.onboard_many(sorted(TDC.glob("*.tab")), source="tdc")

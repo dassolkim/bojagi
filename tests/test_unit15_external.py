@@ -6,8 +6,8 @@ from pathlib import Path
 
 import pytest
 
-from airt.serve._catalog import AgentError
-from airt.serve.models import MissingKey, ModelSpec, load_env, make_model
+from bojagi.serve._catalog import AgentError
+from bojagi.serve.models import MissingKey, ModelSpec, load_env, make_model
 
 ROOT = Path(__file__).resolve().parents[1]
 HERG = ROOT / "data" / "raw" / "tdc" / "herg.tab"
@@ -63,8 +63,8 @@ def mixed(tmp_path_factory: pytest.TempPathFactory):
     """The same hERG file twice: as public TDC data and declared as restricted K-BDS data."""
     if not HERG.exists():
         pytest.skip("data/raw is absent")
-    from airt.domains.bio import PACK
-    from airt.workspace import Workspace
+    from bojagi.domains.bio import PACK
+    from bojagi.workspace import Workspace
 
     ws = Workspace(tmp_path_factory.mktemp("ext") / ".airt", pack=PACK)
     ws.onboard(HERG, source="tdc")
@@ -110,7 +110,7 @@ def test_external_tool_calls_are_logged_without_rows(mixed) -> None:
 
 @needs_raw
 def test_chat_refuses_an_external_model_on_a_full_catalog(mixed) -> None:
-    from airt.serve.chat import build_chat
+    from bojagi.serve.chat import build_chat
 
     ws, _ = mixed
     with pytest.raises(ValueError, match="external"):

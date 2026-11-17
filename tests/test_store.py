@@ -2,8 +2,8 @@ from pathlib import Path
 
 import pytest
 
-from airt._types import BuildId, DatasetId
-from airt.store import Store
+from bojagi._types import BuildId, DatasetId
+from bojagi.store import Store
 
 
 def test_stage_commits_atomically(tmp_path: Path) -> None:

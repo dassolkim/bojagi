@@ -7,9 +7,9 @@ Tasks JSONL fields: task_id, arm (B1|B2|B3), stratum, kind, dataset, question, a
 (number|boolean|category|list[number]|list[category]|label), gold, files (raw paths, repo-relative or absolute),
 optional adp (a ready workspace root or build dir). One record per (task, condition, model, rep); an invocation
 skips records already in the run file (an `infra` error is retried). Tools run in-process (pydantic-ai tools over the
-same objects `airt serve` / eval_baselines expose), which lets the harness count `query_sql` auto-repairs exactly.
+same objects `bojagi serve` / eval_baselines expose), which lets the harness count `query_sql` auto-repairs exactly.
 
-Keys: OPENAI_API_KEY from .env (airt's load_env); OPENROUTER_API_KEY only from the environment, never printed.
+Keys: OPENAI_API_KEY from .env (bojagi's load_env); OPENROUTER_API_KEY only from the environment, never printed.
 Spend: --max-usd stops starting runs past that estimate; data/eval-v2/spend.json gates the whole batch (spend.py).
 """
 
@@ -41,10 +41,10 @@ from pydantic_ai import Agent, Tool  # noqa: E402
 from pydantic_ai.exceptions import UsageLimitExceeded  # noqa: E402
 from pydantic_ai.messages import ModelResponse, ToolCallPart  # noqa: E402
 
-from airt.domains.bio import PACK  # noqa: E402
-from airt.serve._catalog import AgentError  # noqa: E402
-from airt.serve.models import MissingKey, ModelSpec, load_env, make_model  # noqa: E402
-from airt.workspace import Workspace  # noqa: E402
+from bojagi.domains.bio import PACK  # noqa: E402
+from bojagi.serve._catalog import AgentError  # noqa: E402
+from bojagi.serve.models import MissingKey, ModelSpec, load_env, make_model  # noqa: E402
+from bojagi.workspace import Workspace  # noqa: E402
 
 RUNS = ROOT / "data" / "eval-v2" / "runs"
 TURN_CAP, TOOL_CAP, TIMEOUT_S = 10, 40, 300.0
@@ -334,7 +334,7 @@ def _failed(error: str, kind: str) -> dict:
 
 # ---- batch ----------------------------------------------------------------------------------------------------
 def prepare(tasks: list[dict], need_adp: bool, cache: Path) -> dict[str, TaskMaterial]:
-    """task_id -> TaskMaterial; `adp_error` is set when airt could not build the files."""
+    """task_id -> TaskMaterial; `adp_error` is set when bojagi could not build the files."""
     mats: dict[str, TaskMaterial] = {}
     for t in tasks:
         m = TaskMaterial(task=t, files=task_files(t))
@@ -424,7 +424,7 @@ async def run_batch(args) -> int:
             base = {"run_id": args.run_id, "task_id": t["task_id"], "arm": t["arm"], "stratum": t["stratum"],
                     "kind": t["kind"], "dataset": t["dataset"], "answer_type": t["answer_type"],
                     "condition": c, "model": m, "rep": r, "seed": seed}  # fmt: skip
-            if mat.adp_error and (c in ADP_CONDITIONS or c == "C1p"):  # airt could not build these files
+            if mat.adp_error and (c in ADP_CONDITIONS or c == "C1p"):  # bojagi could not build these files
                 rec = base | _failed(f"adp_build: {mat.adp_error}", "adp_build")
             else:
                 state["started"] += 1

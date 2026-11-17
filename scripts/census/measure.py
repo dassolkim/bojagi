@@ -20,12 +20,12 @@ import traceback
 from collections import defaultdict
 from pathlib import Path
 
-from airt.adp import open_adp
-from airt.domains.bio import PACK
-from airt.formats import UnsupportedFormat, open_tables, read_table
-from airt.intake import source_for
-from airt.sources import DatasetMeta, resolve_local
-from airt.workspace import Workspace
+from bojagi.adp import open_adp
+from bojagi.domains.bio import PACK
+from bojagi.formats import UnsupportedFormat, open_tables, read_table
+from bojagi.intake import source_for
+from bojagi.sources import DatasetMeta, resolve_local
+from bojagi.workspace import Workspace
 
 ROOT = Path(__file__).resolve().parents[2]
 OUTCOMES = ("built", "unsupported_format", "needs_selector", "empty", "error")

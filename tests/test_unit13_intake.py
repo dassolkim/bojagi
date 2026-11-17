@@ -8,11 +8,11 @@ from pathlib import Path
 import httpx
 import pytest
 
-from airt.domains.bio import PACK
-from airt.intake import IntakeError, NeedsCredentials, http_intake, intake
-from airt.serve.http import build_app
-from airt.sources import AiUse
-from airt.workspace import Outcome, Workspace
+from bojagi.domains.bio import PACK
+from bojagi.intake import IntakeError, NeedsCredentials, http_intake, intake
+from bojagi.serve.http import build_app
+from bojagi.sources import AiUse
+from bojagi.workspace import Outcome, Workspace
 
 CSV = b"SMILES,PIC50,USED_AS\nCCO,6.1,Dev\nCCN,5.2,Dev\nc1ccccc1,7.0,Test\n"
 MD5 = hashlib.md5(CSV, usedforsecurity=False).hexdigest()

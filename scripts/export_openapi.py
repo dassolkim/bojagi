@@ -10,9 +10,9 @@ import json
 import tempfile
 from pathlib import Path
 
-from airt.domains.bio import PACK
-from airt.serve.http import build_app
-from airt.workspace import Workspace
+from bojagi.domains.bio import PACK
+from bojagi.serve.http import build_app
+from bojagi.workspace import Workspace
 
 OUT = Path(__file__).resolve().parents[1] / "ui" / "openapi.json"
 

@@ -9,8 +9,8 @@ import pytest
 from pydantic_ai.messages import ModelMessage
 from pydantic_ai.models.function import AgentInfo, DeltaToolCall, FunctionModel
 
-from airt.serve.chat import build_chat
-from airt.serve.http import build_app
+from bojagi.serve.chat import build_chat
+from bojagi.serve.http import build_app
 
 SQL = "SELECT dataset_id, count(*) AS n FROM measurement GROUP BY 1 ORDER BY 1"
 
@@ -99,7 +99,7 @@ def test_a_server_without_a_chat_model_says_how_to_enable_it(onboarded) -> None:
 def test_an_external_model_needs_a_catalog_opened_for_it(
     onboarded, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    from airt.serve.models import ModelSpec
+    from bojagi.serve.models import ModelSpec
 
     ws = onboarded[0]
     monkeypatch.setenv("OPENAI_API_KEY", "test-key-not-used")
@@ -109,7 +109,7 @@ def test_an_external_model_needs_a_catalog_opened_for_it(
 
 
 def test_chat_info_names_the_model_and_what_it_cannot_see(onboarded) -> None:
-    from airt.serve.http import ChatInfo
+    from bojagi.serve.http import ChatInfo
 
     cat = onboarded[0].catalog()
 

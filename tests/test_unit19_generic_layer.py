@@ -7,11 +7,11 @@ from pathlib import Path
 import duckdb
 import pyarrow as pa
 
-from airt.domains.bio import PACK
-from airt.intake import source_for
-from airt.sources import DatasetMeta
-from airt.structure import header_unit, scan
-from airt.workspace import Workspace
+from bojagi.domains.bio import PACK
+from bojagi.intake import source_for
+from bojagi.sources import DatasetMeta
+from bojagi.structure import header_unit, scan
+from bojagi.workspace import Workspace
 
 
 def _csv(path: Path, header: str, rows: list[str]) -> None:

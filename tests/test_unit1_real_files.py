@@ -6,10 +6,10 @@ from pathlib import Path
 import pyarrow as pa
 import pytest
 
-from airt.domains.bio import PACK
-from airt.formats import RowCountMismatch, open_tables, read_table
-from airt.sources import AccessClass, Source, resolve_local
-from airt.structure import Fingerprint, profile
+from bojagi.domains.bio import PACK
+from bojagi.formats import RowCountMismatch, open_tables, read_table
+from bojagi.sources import AccessClass, Source, resolve_local
+from bojagi.structure import Fingerprint, profile
 
 ROOT = Path(__file__).resolve().parents[1]
 pytestmark = pytest.mark.skipif(not (ROOT / "data/raw").exists(), reason="data/raw is absent")

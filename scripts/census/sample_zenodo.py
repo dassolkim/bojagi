@@ -4,7 +4,7 @@ Frame: Zenodo records, resource type dataset, open access, publication_date 2019
 least one file whose extension is in EXTS. The frame is written to data/census/frame.json before any download.
 Draw: month slices (each < 10 000 hits, the search window limit); one uniform random rank over the whole frame
 per sample, mapped to (slice, offset) and fetched as page=offset+1 with size=1. Seeded, so rerunning reproduces
-the draw from the saved frame. Reuses airt.intake.Resolver / RemoteFile / fetch (md5-checked, idempotent).
+the draw from the saved frame. Reuses bojagi.intake.Resolver / RemoteFile / fetch (md5-checked, idempotent).
 """
 
 import argparse
@@ -18,8 +18,8 @@ from pathlib import Path
 
 import httpx
 
-from airt.intake._download import fetch
-from airt.intake._resolve import ZENODO, IntakeError, RemoteFile, RemoteRecord, Resolver
+from bojagi.intake._download import fetch
+from bojagi.intake._resolve import ZENODO, IntakeError, RemoteFile, RemoteRecord, Resolver
 
 UA = "airt-census/0.1"
 EXTS = ("csv", "tsv", "tab", "xlsx", "xls", "json")  # .txt deliberately excluded, see BIASES

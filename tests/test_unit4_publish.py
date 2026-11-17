@@ -9,9 +9,9 @@ from pathlib import Path
 import pyarrow.parquet as pq
 import pytest
 
-from airt.adp import ARL, GateStatus, assess, open_adp
-from airt.domains.bio import PACK
-from airt.workspace import Outcome, Workspace
+from bojagi.adp import ARL, GateStatus, assess, open_adp
+from bojagi.domains.bio import PACK
+from bojagi.workspace import Outcome, Workspace
 
 ROOT = Path(__file__).resolve().parents[1]
 TDC = ROOT / "data" / "raw" / "tdc"
@@ -101,7 +101,7 @@ def test_second_onboard_is_reused_and_writes_nothing(onboarded) -> None:
 def test_crash_after_staging_keeps_previous_current_and_retry_converges(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    import airt.workspace as wsmod
+    import bojagi.workspace as wsmod
 
     src = tmp_path / "herg.tab"
     shutil.copy(TDC / "herg.tab", src)
@@ -148,9 +148,9 @@ def test_open_adp_refuses_a_manifest_whose_readiness_was_edited(onboarded, tmp_p
 
 @needs_raw
 def test_stale_example_fails_the_build(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    from airt.adp._publish import StaleExample
-    from airt.domains.bio import _recipes
-    from airt.plan import ExampleQuery
+    from bojagi.adp._publish import StaleExample
+    from bojagi.domains.bio import _recipes
+    from bojagi.plan import ExampleQuery
 
     stale = ExampleQuery(question="stale", sql="SELECT no_such_col FROM measurement")
     measurement = _recipes.TDC_PLAN.outputs[1].model_copy(update={"examples": (stale,)})
@@ -205,7 +205,7 @@ def test_value_accounting_reaches_the_manifest_and_the_card(onboarded) -> None:
 def test_an_attached_evaluation_is_the_only_way_to_l4_and_a_rebuild_starts_without_it(
     onboarded,
 ) -> None:
-    from airt.adp import Evaluation, attach_evaluation
+    from bojagi.adp import Evaluation, attach_evaluation
 
     ws, results = onboarded
     r = next(x for x in results if x.dataset_id == "chembl/CHEMBL240_IC50")

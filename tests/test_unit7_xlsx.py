@@ -5,9 +5,9 @@ from pathlib import Path
 import pytest
 from openpyxl import Workbook
 
-from airt.domains.bio import PACK
-from airt.formats import locate, open_tables, read_table
-from airt.sources import resolve_local
+from bojagi.domains.bio import PACK
+from bojagi.formats import locate, open_tables, read_table
+from bojagi.sources import resolve_local
 
 ROOT = Path(__file__).resolve().parents[1]
 SYNTH = ROOT / "data" / "synthetic" / "kcode"
