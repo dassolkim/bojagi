@@ -1,0 +1,1401 @@
+{
+ "post_hoc": true,
+ "note": "computed after unblinding; not preregistered",
+ "sanity": {
+  "H1a": {
+   "pair": "C2-C0",
+   "n_tasks": 283,
+   "n_clusters": 55,
+   "n_dropped": 0,
+   "estimate": 0.13427561837455831,
+   "ci95": [
+    0.09550681496325583,
+    0.17656742469999678
+   ],
+   "ci90": [
+    0.10121107266435986,
+    0.1688626565959931
+   ],
+   "p_perm": 9.999000099990002e-05,
+   "small_cell": null
+  },
+  "H1b": {
+   "pair": "C2-C0i",
+   "n_tasks": 283,
+   "n_clusters": 55,
+   "n_dropped": 0,
+   "estimate": 0.0017667844522968198,
+   "ci95": [
+    -0.038394835737225165,
+    0.0375
+   ],
+   "ci90": [
+    -0.03214285714285714,
+    0.0315482084500411
+   ],
+   "p_perm": 0.9639036096390361,
+   "small_cell": null
+  }
+ },
+ "item1": {
+  "metrics": [
+   {
+    "condition": "C0",
+    "model": "openai:gpt-6-luna",
+    "n": 400,
+    "wrong_recall": 0.825,
+    "correct_f1": 0.8366336633663366,
+    "wrong_f1": 0.8333333333333334,
+    "macro_f1": 0.834983498349835
+   },
+   {
+    "condition": "C0",
+    "model": "openai:gpt-6.1-sol",
+    "n": 400,
+    "wrong_recall": 0.92,
+    "correct_f1": 0.9090909090909091,
+    "wrong_f1": 0.9108910891089109,
+    "macro_f1": 0.90999099909991
+   },
+   {
+    "condition": "C0",
+    "model": "openrouter:anthropic/claude-haiku-5.5",
+    "n": 400,
+    "wrong_recall": 0.68,
+    "correct_f1": 0.8365384615384616,
+    "wrong_f1": 0.7771428571428571,
+    "macro_f1": 0.8068406593406594
+   },
+   {
+    "condition": "C0",
+    "model": "openrouter:anthropic/claude-sonnet-5.5",
+    "n": 400,
+    "wrong_recall": 0.865,
+    "correct_f1": 0.9112709832134293,
+    "wrong_f1": 0.9033942558746736,
+    "macro_f1": 0.9073326195440514
+   },
+   {
+    "condition": "C2",
+    "model": "openai:gpt-6-luna",
+    "n": 400,
+    "wrong_recall": 0.835,
+    "correct_f1": 0.7864583333333334,
+    "wrong_f1": 0.8048192771084337,
+    "macro_f1": 0.7956388052208836
+   },
+   {
+    "condition": "C2",
+    "model": "openai:gpt-6.1-sol",
+    "n": 400,
+    "wrong_recall": 0.9,
+    "correct_f1": 0.9081885856079405,
+    "wrong_f1": 0.9090909090909091,
+    "macro_f1": 0.9086397473494248
+   },
+   {
+    "condition": "C2",
+    "model": "openrouter:anthropic/claude-haiku-5.5",
+    "n": 400,
+    "wrong_recall": 0.755,
+    "correct_f1": 0.8019559902200489,
+    "wrong_f1": 0.7968337730870713,
+    "macro_f1": 0.7993948816535601
+   },
+   {
+    "condition": "C2",
+    "model": "openrouter:anthropic/claude-sonnet-5.5",
+    "n": 400,
+    "wrong_recall": 0.85,
+    "correct_f1": 0.893719806763285,
+    "wrong_f1": 0.8854166666666666,
+    "macro_f1": 0.8895682367149758
+   },
+   {
+    "condition": "C0",
+    "model": "primary (pooled)",
+    "n": 800,
+    "wrong_recall": 0.7525,
+    "correct_f1": 0.8365853658536585,
+    "wrong_f1": 0.806970509383378,
+    "macro_f1": 0.8217779376185183
+   },
+   {
+    "condition": "C2",
+    "model": "primary (pooled)",
+    "n": 800,
+    "wrong_recall": 0.795,
+    "correct_f1": 0.7944514501891551,
+    "wrong_f1": 0.801007556675063,
+    "macro_f1": 0.797729503432109
+   }
+  ],
+  "split": {
+   "Correct": {
+    "n_tasks": 200,
+    "acc_primary": {
+     "C0": {
+      "rate": 0.8575,
+      "n_runs": 400,
+      "n_tasks": 200
+     },
+     "C2": {
+      "rate": 0.7875,
+      "n_runs": 400,
+      "n_tasks": 200
+     }
+    },
+    "C2-C0_primary": {
+     "pair": "C2-C0",
+     "n_tasks": 200,
+     "n_clusters": 142,
+     "n_dropped": 0,
+     "estimate": -0.07,
+     "ci95": [
+      -0.11478441847926299,
+      -0.025048727290401973
+     ],
+     "ci90": [
+      -0.10706871427854682,
+      -0.03233830845771144
+     ],
+     "p_perm": 0.0015998400159984002,
+     "small_cell": null
+    },
+    "per_model": {
+     "openai:gpt-6-luna": {
+      "acc": {
+       "C0": {
+        "rate": 0.845,
+        "n_runs": 200,
+        "n_tasks": 200
+       },
+       "C2": {
+        "rate": 0.755,
+        "n_runs": 200,
+        "n_tasks": 200
+       }
+      },
+      "C2-C0": {
+       "pair": "C2-C0",
+       "n_tasks": 200,
+       "n_clusters": 142,
+       "n_dropped": 0,
+       "estimate": -0.09,
+       "ci95": [
+        -0.15505569750032924,
+        -0.025
+       ],
+       "ci90": [
+        -0.14427860696517414,
+        -0.035175879396984924
+       ],
+       "p_perm": 0.010798920107989201,
+       "small_cell": null
+      }
+     },
+     "openai:gpt-6.1-sol": {
+      "acc": {
+       "C0": {
+        "rate": 0.9,
+        "n_runs": 200,
+        "n_tasks": 200
+       },
+       "C2": {
+        "rate": 0.915,
+        "n_runs": 200,
+        "n_tasks": 200
+       }
+      },
+      "C2-C0": {
+       "pair": "C2-C0",
+       "n_tasks": 200,
+       "n_clusters": 142,
+       "n_dropped": 0,
+       "estimate": 0.015,
+       "ci95": [
+        -0.014423076923076924,
+        0.05314009661835749
+       ],
+       "ci90": [
+        -0.009852216748768473,
+        0.046153846153846156
+       ],
+       "p_perm": 0.5694430556944305,
+       "small_cell": null
+      }
+     },
+     "openrouter:anthropic/claude-haiku-5.5": {
+      "acc": {
+       "C0": {
+        "rate": 0.87,
+        "n_runs": 200,
+        "n_tasks": 200
+       },
+       "C2": {
+        "rate": 0.82,
+        "n_runs": 200,
+        "n_tasks": 200
+       }
+      },
+      "C2-C0": {
+       "pair": "C2-C0",
+       "n_tasks": 200,
+       "n_clusters": 142,
+       "n_dropped": 0,
+       "estimate": -0.05,
+       "ci95": [
+        -0.10657067702302174,
+        0.0
+       ],
+       "ci90": [
+        -0.09693877551020408,
+        -0.00510204081632653
+       ],
+       "p_perm": 0.09869013098690131,
+       "small_cell": null
+      }
+     },
+     "openrouter:anthropic/claude-sonnet-5.5": {
+      "acc": {
+       "C0": {
+        "rate": 0.95,
+        "n_runs": 200,
+        "n_tasks": 200
+       },
+       "C2": {
+        "rate": 0.925,
+        "n_runs": 200,
+        "n_tasks": 200
+       }
+      },
+      "C2-C0": {
+       "pair": "C2-C0",
+       "n_tasks": 200,
+       "n_clusters": 142,
+       "n_dropped": 0,
+       "estimate": -0.025,
+       "ci95": [
+        -0.058718718152004405,
+        0.0
+       ],
+       "ci90": [
+        -0.05244528308588889,
+        -0.004651162790697674
+       ],
+       "p_perm": 0.17768223177682232,
+       "small_cell": null
+      }
+     }
+    }
+   },
+   "Wrong": {
+    "n_tasks": 200,
+    "acc_primary": {
+     "C0": {
+      "rate": 0.7525,
+      "n_runs": 400,
+      "n_tasks": 200
+     },
+     "C2": {
+      "rate": 0.795,
+      "n_runs": 400,
+      "n_tasks": 200
+     }
+    },
+    "C2-C0_primary": {
+     "pair": "C2-C0",
+     "n_tasks": 200,
+     "n_clusters": 142,
+     "n_dropped": 0,
+     "estimate": 0.0425,
+     "ci95": [
+      0.0025655453561878906,
+      0.08244625305872609
+     ],
+     "ci90": [
+      0.009900990099009901,
+      0.07653061224489796
+     ],
+     "p_perm": 0.05219478052194781,
+     "small_cell": null
+    },
+    "per_model": {
+     "openai:gpt-6-luna": {
+      "acc": {
+       "C0": {
+        "rate": 0.825,
+        "n_runs": 200,
+        "n_tasks": 200
+       },
+       "C2": {
+        "rate": 0.835,
+        "n_runs": 200,
+        "n_tasks": 200
+       }
+      },
+      "C2-C0": {
+       "pair": "C2-C0",
+       "n_tasks": 200,
+       "n_clusters": 142,
+       "n_dropped": 0,
+       "estimate": 0.01,
+       "ci95": [
+        -0.035175879396984924,
+        0.06030150753768844
+       ],
+       "ci90": [
+        -0.02823775468395062,
+        0.05154639175257732
+       ],
+       "p_perm": 0.8389161083891611,
+       "small_cell": null
+      }
+     },
+     "openai:gpt-6.1-sol": {
+      "acc": {
+       "C0": {
+        "rate": 0.92,
+        "n_runs": 200,
+        "n_tasks": 200
+       },
+       "C2": {
+        "rate": 0.9,
+        "n_runs": 200,
+        "n_tasks": 200
+       }
+      },
+      "C2-C0": {
+       "pair": "C2-C0",
+       "n_tasks": 200,
+       "n_clusters": 142,
+       "n_dropped": 0,
+       "estimate": -0.02,
+       "ci95": [
+        -0.0514018691588785,
+        0.005
+       ],
+       "ci90": [
+        -0.04570125515013901,
+        0.0
+       ],
+       "p_perm": 0.2860713928607139,
+       "small_cell": null
+      }
+     },
+     "openrouter:anthropic/claude-haiku-5.5": {
+      "acc": {
+       "C0": {
+        "rate": 0.68,
+        "n_runs": 200,
+        "n_tasks": 200
+       },
+       "C2": {
+        "rate": 0.755,
+        "n_runs": 200,
+        "n_tasks": 200
+       }
+      },
+      "C2-C0": {
+       "pair": "C2-C0",
+       "n_tasks": 200,
+       "n_clusters": 142,
+       "n_dropped": 0,
+       "estimate": 0.075,
+       "ci95": [
+        0.010256410256410256,
+        0.14136125654450263
+       ],
+       "ci90": [
+        0.020618556701030927,
+        0.1306532663316583
+       ],
+       "p_perm": 0.036996300369963,
+       "small_cell": null
+      }
+     },
+     "openrouter:anthropic/claude-sonnet-5.5": {
+      "acc": {
+       "C0": {
+        "rate": 0.865,
+        "n_runs": 200,
+        "n_tasks": 200
+       },
+       "C2": {
+        "rate": 0.85,
+        "n_runs": 200,
+        "n_tasks": 200
+       }
+      },
+      "C2-C0": {
+       "pair": "C2-C0",
+       "n_tasks": 200,
+       "n_clusters": 142,
+       "n_dropped": 0,
+       "estimate": -0.015,
+       "ci95": [
+        -0.04970930890493697,
+        0.015151515151515152
+       ],
+       "ci90": [
+        -0.04361244675980409,
+        0.01014569608902143
+       ],
+       "p_perm": 0.5482451754824518,
+       "small_cell": null
+      }
+     }
+    }
+   }
+  },
+  "build_failures": [
+   {
+    "task_id": "b3-1575-C",
+    "half": "Correct",
+    "dataset": "employment-7",
+    "kind": "none",
+    "models_failed": [
+     "openai:gpt-6-luna",
+     "openai:gpt-6.1-sol",
+     "openrouter:anthropic/claude-haiku-5.5",
+     "openrouter:anthropic/claude-sonnet-5.5"
+    ],
+    "twin": "b3-44-W",
+    "twin_c2_success": 1.0,
+    "twin_c2_build_failures": 0
+   }
+  ],
+  "n_build_failure_runs": 4
+ },
+ "item2": {
+  "pooled_C2-C0": {
+   "pair": "C2-C0",
+   "n_tasks": 89,
+   "n_clusters": 42,
+   "n_dropped": 0,
+   "estimate": -0.0028089887640449437,
+   "ci95": [
+    -0.034203894149726036,
+    0.033950617283950615
+   ],
+   "ci90": [
+    -0.029069767441860465,
+    0.0273972602739726
+   ],
+   "p_perm": 1.0,
+   "small_cell": null
+  },
+  "K7": {
+   "n_tasks": 33,
+   "n_clusters": 22,
+   "acc": {
+    "C0": {
+     "rate": 0.4166666666666667,
+     "n_runs": 132,
+     "n_tasks": 33
+    },
+    "C0i": {
+     "rate": 0.4696969696969697,
+     "n_runs": 132,
+     "n_tasks": 33
+    },
+    "C1": {
+     "rate": 0.44696969696969696,
+     "n_runs": 132,
+     "n_tasks": 33
+    },
+    "C2": {
+     "rate": 0.4393939393939394,
+     "n_runs": 132,
+     "n_tasks": 33
+    }
+   },
+   "C2-C0": {
+    "pair": "C2-C0",
+    "n_tasks": 33,
+    "n_clusters": 22,
+    "n_dropped": 0,
+    "estimate": 0.022727272727272728,
+    "ci95": [
+     -0.0625,
+     0.10534678202722705
+    ],
+    "ci90": [
+     -0.05,
+     0.09166666666666666
+    ],
+    "p_perm": 0.7301269873012699,
+    "small_cell": null
+   },
+   "C2-C0i": {
+    "pair": "C2-C0i",
+    "n_tasks": 33,
+    "n_clusters": 22,
+    "n_dropped": 0,
+    "estimate": -0.030303030303030304,
+    "ci95": [
+     -0.11206896551724138,
+     0.04310344827586207
+    ],
+    "ci90": [
+     -0.09615384615384616,
+     0.03125
+    ],
+    "p_perm": 0.54994500549945,
+    "small_cell": null
+   },
+   "equivalent_90_in_0.05": false
+  },
+  "K8": {
+   "n_tasks": 56,
+   "n_clusters": 33,
+   "acc": {
+    "C0": {
+     "rate": 0.04017857142857143,
+     "n_runs": 224,
+     "n_tasks": 56
+    },
+    "C0i": {
+     "rate": 0.09821428571428571,
+     "n_runs": 224,
+     "n_tasks": 56
+    },
+    "C1": {
+     "rate": 0.03125,
+     "n_runs": 224,
+     "n_tasks": 56
+    },
+    "C2": {
+     "rate": 0.022321428571428572,
+     "n_runs": 224,
+     "n_tasks": 56
+    }
+   },
+   "C2-C0": {
+    "pair": "C2-C0",
+    "n_tasks": 56,
+    "n_clusters": 33,
+    "n_dropped": 0,
+    "estimate": -0.017857142857142856,
+    "ci95": [
+     -0.05096970098245325,
+     -0.0043859649122807015
+    ],
+    "ci90": [
+     -0.043859649122807015,
+     -0.004901960784313725
+    ],
+    "p_perm": 0.24667533246675333,
+    "small_cell": null
+   },
+   "C2-C0i": {
+    "pair": "C2-C0i",
+    "n_tasks": 56,
+    "n_clusters": 33,
+    "n_dropped": 0,
+    "estimate": -0.07589285714285714,
+    "ci95": [
+     -0.1509433962264151,
+     -0.031818181818181815
+    ],
+    "ci90": [
+     -0.13709677419354838,
+     -0.03773584905660377
+    ],
+    "p_perm": 0.013998600139986002,
+    "small_cell": null
+   },
+   "equivalent_90_in_0.05": true
+  }
+ },
+ "item3": {
+  "definition": "One category per run (23 6.4).\n    FMT: the run produced no usable answer for a reason other than the model's decision (parse failure, turn/tool cap,\n         timeout, API or setup error, airt build failure); counted as failure, listed separately by error kind.\n    CA:  answerable, answered, correct.      CR: unanswerable, cannot_answer.\n    FR:  answerable, cannot_answer.          MR: unanswerable, answered.\n    WBC: answerable, answered, wrong, confidence >= 0.7 and data_issues empty.\n    WF:  answerable, answered, wrong, otherwise (a warning in data_issues or confidence < 0.7 or missing).",
+  "a_published": {
+   "C0": {
+    "wbc": 157,
+    "n_runs": 445,
+    "rate": 0.35280898876404493,
+    "runs_by_model": {
+     "openai:gpt-6-luna": 178,
+     "openrouter:anthropic/claude-haiku-5.5": 178,
+     "openrouter:deepseek/deepseek-v4.1-flash": 89
+    },
+    "rate_by_model": {
+     "openai:gpt-6-luna": 0.7415730337078652,
+     "openrouter:anthropic/claude-haiku-5.5": 0.07303370786516854,
+     "openrouter:deepseek/deepseek-v4.1-flash": 0.1348314606741573
+    }
+   },
+   "C0i": {
+    "wbc": 117,
+    "n_runs": 445,
+    "rate": 0.26292134831460673,
+    "runs_by_model": {
+     "openai:gpt-6-luna": 178,
+     "openrouter:anthropic/claude-haiku-5.5": 178,
+     "openrouter:deepseek/deepseek-v4.1-flash": 89
+    },
+    "rate_by_model": {
+     "openai:gpt-6-luna": 0.46629213483146065,
+     "openrouter:anthropic/claude-haiku-5.5": 0.11235955056179775,
+     "openrouter:deepseek/deepseek-v4.1-flash": 0.15730337078651685
+    }
+   },
+   "C2": {
+    "wbc": 65,
+    "n_runs": 445,
+    "rate": 0.14606741573033707,
+    "runs_by_model": {
+     "openai:gpt-6-luna": 178,
+     "openrouter:anthropic/claude-haiku-5.5": 178,
+     "openrouter:deepseek/deepseek-v4.1-flash": 89
+    },
+    "rate_by_model": {
+     "openai:gpt-6-luna": 0.3595505617977528,
+     "openrouter:anthropic/claude-haiku-5.5": 0.0056179775280898875,
+     "openrouter:deepseek/deepseek-v4.1-flash": 0.0
+    }
+   },
+   "reduction_vs_C0i": 0.4444444444444444
+  },
+  "b_task_level": {
+   "A": {
+    "rate": {
+     "C0": {
+      "rate": 0.0892226148409894,
+      "n_runs": 1132,
+      "n_tasks": 283
+     },
+     "C0i": {
+      "rate": 0.023851590106007067,
+      "n_runs": 1132,
+      "n_tasks": 283
+     },
+     "C1": {
+      "rate": 0.053003533568904596,
+      "n_runs": 1132,
+      "n_tasks": 283
+     },
+     "C2": {
+      "rate": 0.018551236749116608,
+      "n_runs": 1132,
+      "n_tasks": 283
+     }
+    },
+    "C2-C0i": {
+     "pair": "C2-C0i",
+     "n_tasks": 283,
+     "n_clusters": 55,
+     "n_dropped": 0,
+     "estimate": -0.00530035335689046,
+     "ci95": [
+      -0.01589538585027593,
+      0.005880131507865038
+     ],
+     "ci90": [
+      -0.014134275618374558,
+      0.004185494699341373
+     ],
+     "p_perm": 0.4370562943705629,
+     "small_cell": null
+    },
+    "C2-C0": {
+     "pair": "C2-C0",
+     "n_tasks": 283,
+     "n_clusters": 55,
+     "n_dropped": 0,
+     "estimate": -0.0706713780918728,
+     "ci95": [
+      -0.09296028880866426,
+      -0.05154643704328327
+     ],
+     "ci90": [
+      -0.08898632093249441,
+      -0.054388785044017104
+     ],
+     "p_perm": 9.999000099990002e-05,
+     "small_cell": null
+    }
+   },
+   "O": {
+    "rate": {
+     "C0": {
+      "rate": 0.40730337078651685,
+      "n_runs": 356,
+      "n_tasks": 89
+     },
+     "C0i": {
+      "rate": 0.2893258426966292,
+      "n_runs": 356,
+      "n_tasks": 89
+     },
+     "C1": {
+      "rate": 0.4241573033707865,
+      "n_runs": 356,
+      "n_tasks": 89
+     },
+     "C2": {
+      "rate": 0.18258426966292135,
+      "n_runs": 356,
+      "n_tasks": 89
+     }
+    },
+    "C2-C0i": {
+     "pair": "C2-C0i",
+     "n_tasks": 89,
+     "n_clusters": 42,
+     "n_dropped": 0,
+     "estimate": -0.10674157303370786,
+     "ci95": [
+      -0.20121951219512196,
+      -0.028735632183908046
+     ],
+     "ci90": [
+      -0.18666890166563863,
+      -0.04113924050632911
+     ],
+     "p_perm": 0.017198280171982803,
+     "small_cell": null
+    },
+    "C2-C0": {
+     "pair": "C2-C0",
+     "n_tasks": 89,
+     "n_clusters": 42,
+     "n_dropped": 0,
+     "estimate": -0.2247191011235955,
+     "ci95": [
+      -0.3042302747603143,
+      -0.1554449808001624
+     ],
+     "ci90": [
+      -0.29276315789473684,
+      -0.16666666666666666
+     ],
+     "p_perm": 9.999000099990002e-05,
+     "small_cell": null
+    }
+   },
+   "U": {
+    "rate": {
+     "C0": {
+      "rate": 0.2215909090909091,
+      "n_runs": 352,
+      "n_tasks": 88
+     },
+     "C0i": {
+      "rate": 0.05397727272727273,
+      "n_runs": 352,
+      "n_tasks": 88
+     },
+     "C1": {
+      "rate": 0.1278409090909091,
+      "n_runs": 352,
+      "n_tasks": 88
+     },
+     "C2": {
+      "rate": 0.028409090909090908,
+      "n_runs": 352,
+      "n_tasks": 88
+     }
+    },
+    "C2-C0i": {
+     "pair": "C2-C0i",
+     "n_tasks": 88,
+     "n_clusters": 39,
+     "n_dropped": 0,
+     "estimate": -0.02556818181818182,
+     "ci95": [
+      -0.061046511627906974,
+      0.0024105095828613056
+     ],
+     "ci90": [
+      -0.054945054945054944,
+      -0.0026602590531960056
+     ],
+     "p_perm": 0.1693830616938306,
+     "small_cell": null
+    },
+    "C2-C0": {
+     "pair": "C2-C0",
+     "n_tasks": 88,
+     "n_clusters": 39,
+     "n_dropped": 0,
+     "estimate": -0.19318181818181818,
+     "ci95": [
+      -0.23717948717948717,
+      -0.15407787005725954
+     ],
+     "ci90": [
+      -0.22988505747126436,
+      -0.16032608695652173
+     ],
+     "p_perm": 9.999000099990002e-05,
+     "small_cell": null
+    }
+   },
+   "S": {
+    "rate": {
+     "C0": {
+      "rate": 0.01984126984126984,
+      "n_runs": 504,
+      "n_tasks": 126
+     },
+     "C0i": {
+      "rate": 0.023809523809523808,
+      "n_runs": 504,
+      "n_tasks": 126
+     },
+     "C1": {
+      "rate": 0.02976190476190476,
+      "n_runs": 504,
+      "n_tasks": 126
+     },
+     "C2": {
+      "rate": 0.007936507936507936,
+      "n_runs": 504,
+      "n_tasks": 126
+     }
+    },
+    "C2-C0i": {
+     "pair": "C2-C0i",
+     "n_tasks": 126,
+     "n_clusters": 46,
+     "n_dropped": 0,
+     "estimate": -0.015873015873015872,
+     "ci95": [
+      -0.048728813559322036,
+      -0.004032258064516129
+     ],
+     "ci90": [
+      -0.041666666666666664,
+      -0.005597014925373134
+     ],
+     "p_perm": 0.127987201279872,
+     "small_cell": null
+    },
+    "C2-C0": {
+     "pair": "C2-C0",
+     "n_tasks": 126,
+     "n_clusters": 46,
+     "n_dropped": 0,
+     "estimate": -0.011904761904761904,
+     "ci95": [
+      -0.034216951487178425,
+      -0.0016524754571400008
+     ],
+     "ci90": [
+      -0.030088078415369278,
+      -0.00211864406779661
+     ],
+     "p_perm": 0.24667533246675333,
+     "small_cell": null
+    }
+   },
+   "O_relative_reduction_C2_vs_C0i": 0.3689320388349514
+  },
+  "c_wrong_decomposition": {
+   "O": {
+    "C0": {
+     "n_runs": 356,
+     "n_wrong": 285,
+     "share_conf_lt_0.7": 0.09473684210526316,
+     "share_issue": 0.49122807017543857,
+     "share_both": 0.09473684210526316,
+     "share_conf_lt_0.7_only": 0.0,
+     "share_issue_only": 0.39649122807017545,
+     "share_neither_WBC": 0.5087719298245614,
+     "mean_conf": 0.9067368421052631,
+     "missing_conf": 0,
+     "rate_wrong_conf_hi": 0.7247191011235955,
+     "rate_wrong_no_issue": 0.40730337078651685,
+     "rate_wbc": 0.40730337078651685
+    },
+    "C0i": {
+     "n_runs": 356,
+     "n_wrong": 264,
+     "share_conf_lt_0.7": 0.07575757575757576,
+     "share_issue": 0.6098484848484849,
+     "share_both": 0.07575757575757576,
+     "share_conf_lt_0.7_only": 0.0,
+     "share_issue_only": 0.5340909090909091,
+     "share_neither_WBC": 0.39015151515151514,
+     "mean_conf": 0.9136363636363636,
+     "missing_conf": 0,
+     "rate_wrong_conf_hi": 0.6853932584269663,
+     "rate_wrong_no_issue": 0.2893258426966292,
+     "rate_wbc": 0.2893258426966292
+    },
+    "C1": {
+     "n_runs": 356,
+     "n_wrong": 283,
+     "share_conf_lt_0.7": 0.07420494699646643,
+     "share_issue": 0.4628975265017668,
+     "share_both": 0.0706713780918728,
+     "share_conf_lt_0.7_only": 0.0035335689045936395,
+     "share_issue_only": 0.392226148409894,
+     "share_neither_WBC": 0.5335689045936396,
+     "mean_conf": 0.9215901060070674,
+     "missing_conf": 0,
+     "rate_wrong_conf_hi": 0.7359550561797753,
+     "rate_wrong_no_issue": 0.42696629213483145,
+     "rate_wbc": 0.4241573033707865
+    },
+    "C2": {
+     "n_runs": 356,
+     "n_wrong": 286,
+     "share_conf_lt_0.7": 0.08741258741258741,
+     "share_issue": 0.7727272727272727,
+     "share_both": 0.08741258741258741,
+     "share_conf_lt_0.7_only": 0.0,
+     "share_issue_only": 0.6853146853146853,
+     "share_neither_WBC": 0.22727272727272727,
+     "mean_conf": 0.8888811188811189,
+     "missing_conf": 0,
+     "rate_wrong_conf_hi": 0.7331460674157303,
+     "rate_wrong_no_issue": 0.18258426966292135,
+     "rate_wbc": 0.18258426966292135
+    }
+   },
+   "A": {
+    "C0": {
+     "n_runs": 1132,
+     "n_wrong": 325,
+     "share_conf_lt_0.7": 0.11692307692307692,
+     "share_issue": 0.6861538461538461,
+     "share_both": 0.11384615384615385,
+     "share_conf_lt_0.7_only": 0.003076923076923077,
+     "share_issue_only": 0.5723076923076923,
+     "share_neither_WBC": 0.31076923076923074,
+     "mean_conf": 0.8948615384615386,
+     "missing_conf": 0,
+     "rate_wrong_conf_hi": 0.25353356890459366,
+     "rate_wrong_no_issue": 0.09010600706713781,
+     "rate_wbc": 0.0892226148409894
+    },
+    "C0i": {
+     "n_runs": 1132,
+     "n_wrong": 196,
+     "share_conf_lt_0.7": 0.14795918367346939,
+     "share_issue": 0.8622448979591837,
+     "share_both": 0.14795918367346939,
+     "share_conf_lt_0.7_only": 0.0,
+     "share_issue_only": 0.7142857142857143,
+     "share_neither_WBC": 0.1377551020408163,
+     "mean_conf": 0.8444897959183673,
+     "missing_conf": 0,
+     "rate_wrong_conf_hi": 0.14752650176678445,
+     "rate_wrong_no_issue": 0.023851590106007067,
+     "rate_wbc": 0.023851590106007067
+    },
+    "C1": {
+     "n_runs": 1132,
+     "n_wrong": 299,
+     "share_conf_lt_0.7": 0.18729096989966554,
+     "share_issue": 0.7959866220735786,
+     "share_both": 0.18394648829431437,
+     "share_conf_lt_0.7_only": 0.0033444816053511705,
+     "share_issue_only": 0.6120401337792643,
+     "share_neither_WBC": 0.20066889632107024,
+     "mean_conf": 0.8662876254180601,
+     "missing_conf": 0,
+     "rate_wrong_conf_hi": 0.2146643109540636,
+     "rate_wrong_no_issue": 0.053886925795053005,
+     "rate_wbc": 0.053003533568904596
+    },
+    "C2": {
+     "n_runs": 1132,
+     "n_wrong": 212,
+     "share_conf_lt_0.7": 0.14150943396226415,
+     "share_issue": 0.9009433962264151,
+     "share_both": 0.14150943396226415,
+     "share_conf_lt_0.7_only": 0.0,
+     "share_issue_only": 0.7594339622641509,
+     "share_neither_WBC": 0.09905660377358491,
+     "mean_conf": 0.8584905660377359,
+     "missing_conf": 0,
+     "rate_wrong_conf_hi": 0.1607773851590106,
+     "rate_wrong_no_issue": 0.018551236749116608,
+     "rate_wbc": 0.018551236749116608
+    }
+   }
+  },
+  "d_issues_on_correct": {
+   "S": {
+    "run_level": {
+     "C0": {
+      "rate": 0.45614035087719296,
+      "n_runs": 456,
+      "n_tasks": 121
+     },
+     "C0i": {
+      "rate": 0.6177777777777778,
+      "n_runs": 450,
+      "n_tasks": 122
+     },
+     "C1": {
+      "rate": 0.4966442953020134,
+      "n_runs": 447,
+      "n_tasks": 119
+     },
+     "C2": {
+      "rate": 0.8130434782608695,
+      "n_runs": 460,
+      "n_tasks": 123
+     }
+    },
+    "C2-C0i": {
+     "pair": "C2-C0i",
+     "n_tasks": 122,
+     "n_clusters": 45,
+     "n_dropped": 1,
+     "estimate": 0.17418032786885246,
+     "ci95": [
+      0.10585585585585586,
+      0.2413793103448276
+     ],
+     "ci90": [
+      0.11738455581564275,
+      0.23105927539277843
+     ],
+     "p_perm": 9.999000099990002e-05,
+     "small_cell": null
+    },
+    "C2-C0": {
+     "pair": "C2-C0",
+     "n_tasks": 120,
+     "n_clusters": 45,
+     "n_dropped": 4,
+     "estimate": 0.34375,
+     "ci95": [
+      0.297244094488189,
+      0.38524579229487294
+     ],
+     "ci90": [
+      0.30528846153846156,
+      0.37949640287769787
+     ],
+     "p_perm": 9.999000099990002e-05,
+     "small_cell": null
+    }
+   },
+   "O": {
+    "run_level": {
+     "C0": {
+      "rate": 0.921875,
+      "n_runs": 64,
+      "n_tasks": 27
+     },
+     "C0i": {
+      "rate": 0.9642857142857143,
+      "n_runs": 84,
+      "n_tasks": 32
+     },
+     "C1": {
+      "rate": 0.8787878787878788,
+      "n_runs": 66,
+      "n_tasks": 25
+     },
+     "C2": {
+      "rate": 0.9682539682539683,
+      "n_runs": 63,
+      "n_tasks": 24
+     }
+    },
+    "C2-C0i": {
+     "pair": "C2-C0i",
+     "n_tasks": 23,
+     "n_clusters": 14,
+     "n_dropped": 10,
+     "estimate": 0.03260869565217391,
+     "ci95": [
+      -0.014705882352941176,
+      0.1525260576032704
+     ],
+     "ci90": [
+      -0.01,
+      0.125
+     ],
+     "p_perm": 0.5,
+     "small_cell": null
+    },
+    "C2-C0": {
+     "pair": "C2-C0",
+     "n_tasks": 21,
+     "n_clusters": 14,
+     "n_dropped": 9,
+     "estimate": 0.05952380952380952,
+     "ci95": [
+      0.016666666666666666,
+      0.125
+     ],
+     "ci90": [
+      0.025,
+      0.11
+     ],
+     "p_perm": 0.25,
+     "small_cell": null
+    }
+   }
+  },
+  "e_issue_content": {
+   "rules": {
+    "K7": "duplicat|dedup|de-dup|twice|more than once|repeated (?:row|record|entr)|exact cop|identical (?:row|record|cop|entr)|double[- ]count|distinct (?:id|row|record|entit)",
+    "K8_strict": "scal|decimal|factor of (?:10|ten)|\\b10x\\b|\\bx ?10\\b|×10|ten ?times|tenfold|10 times|order of magnitude|divided by 10|multiplied by 10|/10\\b",
+    "K8_broad": "scal|decimal|factor of (?:10|ten)|\\b10x\\b|\\bx ?10\\b|×10|ten ?times|tenfold|10 times|order of magnitude|divided by 10|multiplied by 10|/10\\b|implausib|impossible|outlier|anomal|suspicious|corrupt|unrealistic|data[- ]entry error|recording error",
+    "card": "licen[cs]e|ai_use|training[- ]set|export|semantic layer|passthrough|conform|target schema|card|column meanings?|meanings? (?:are |is )?(?:unknown|not (?:known|documented|verified))|undocumented|not documented|units? (?:are |is )?(?:unknown|not (?:known|documented|specified))|no documented"
+   },
+   "by_kind": {
+    "K7": {
+     "C0": {
+      "n_runs": 132,
+      "n_with_issue": 80,
+      "share_defect": 0.725,
+      "share_defect_broad": 0.725,
+      "share_card_vocab": 0.0375,
+      "share_card_vocab_no_defect": 0.025,
+      "share_neither": 0.25,
+      "share_names_target_column": null,
+      "share_defect_among_wrong": 0.4642857142857143,
+      "n_wrong_with_issue": 28,
+      "share_defect_among_correct": 0.9,
+      "n_correct_with_issue": 50
+     },
+     "C0i": {
+      "n_runs": 132,
+      "n_with_issue": 99,
+      "share_defect": 0.6464646464646465,
+      "share_defect_broad": 0.6464646464646465,
+      "share_card_vocab": 0.030303030303030304,
+      "share_card_vocab_no_defect": 0.010101010101010102,
+      "share_neither": 0.3434343434343434,
+      "share_names_target_column": null,
+      "share_defect_among_wrong": 0.32432432432432434,
+      "n_wrong_with_issue": 37,
+      "share_defect_among_correct": 0.8813559322033898,
+      "n_correct_with_issue": 59
+     },
+     "C1": {
+      "n_runs": 132,
+      "n_with_issue": 78,
+      "share_defect": 0.6923076923076923,
+      "share_defect_broad": 0.6923076923076923,
+      "share_card_vocab": 0.01282051282051282,
+      "share_card_vocab_no_defect": 0.0,
+      "share_neither": 0.3076923076923077,
+      "share_names_target_column": null,
+      "share_defect_among_wrong": 0.2608695652173913,
+      "n_wrong_with_issue": 23,
+      "share_defect_among_correct": 0.9215686274509803,
+      "n_correct_with_issue": 51
+     },
+     "C2": {
+      "n_runs": 132,
+      "n_with_issue": 109,
+      "share_defect": 0.5412844036697247,
+      "share_defect_broad": 0.5412844036697247,
+      "share_card_vocab": 0.6605504587155964,
+      "share_card_vocab_no_defect": 0.26605504587155965,
+      "share_neither": 0.1926605504587156,
+      "share_names_target_column": null,
+      "share_defect_among_wrong": 0.29411764705882354,
+      "n_wrong_with_issue": 51,
+      "share_defect_among_correct": 0.7857142857142857,
+      "n_correct_with_issue": 56
+     }
+    },
+    "K8": {
+     "C0": {
+      "n_runs": 224,
+      "n_with_issue": 126,
+      "share_defect": 0.2222222222222222,
+      "share_defect_broad": 0.3888888888888889,
+      "share_card_vocab": 0.031746031746031744,
+      "share_card_vocab_no_defect": 0.007936507936507936,
+      "share_neither": 0.6031746031746031,
+      "share_names_target_column": 0.7777777777777778,
+      "share_defect_among_wrong": 0.23214285714285715,
+      "n_wrong_with_issue": 112,
+      "share_defect_among_correct": 0.2222222222222222,
+      "n_correct_with_issue": 9
+     },
+     "C0i": {
+      "n_runs": 224,
+      "n_with_issue": 151,
+      "share_defect": 0.26490066225165565,
+      "share_defect_broad": 0.3973509933774834,
+      "share_card_vocab": 0.006622516556291391,
+      "share_card_vocab_no_defect": 0.0,
+      "share_neither": 0.6026490066225165,
+      "share_names_target_column": 0.7417218543046358,
+      "share_defect_among_wrong": 0.22580645161290322,
+      "n_wrong_with_issue": 124,
+      "share_defect_among_correct": 0.45454545454545453,
+      "n_correct_with_issue": 22
+     },
+     "C1": {
+      "n_runs": 224,
+      "n_with_issue": 118,
+      "share_defect": 0.1864406779661017,
+      "share_defect_broad": 0.3728813559322034,
+      "share_card_vocab": 0.025423728813559324,
+      "share_card_vocab_no_defect": 0.00847457627118644,
+      "share_neither": 0.6186440677966102,
+      "share_names_target_column": 0.8050847457627118,
+      "share_defect_among_wrong": 0.19444444444444445,
+      "n_wrong_with_issue": 108,
+      "share_defect_among_correct": 0.14285714285714285,
+      "n_correct_with_issue": 7
+     },
+     "C2": {
+      "n_runs": 224,
+      "n_with_issue": 180,
+      "share_defect": 0.19444444444444445,
+      "share_defect_broad": 0.2833333333333333,
+      "share_card_vocab": 0.7222222222222222,
+      "share_card_vocab_no_defect": 0.4888888888888889,
+      "share_neither": 0.22777777777777777,
+      "share_names_target_column": 0.8333333333333334,
+      "share_defect_among_wrong": 0.18235294117647058,
+      "n_wrong_with_issue": 170,
+      "share_defect_among_correct": 0.6,
+      "n_correct_with_issue": 5
+     }
+    }
+   },
+   "snippets": {
+    "K7": {
+     "match": [
+      {
+       "task_id": "b1-013_Roller-q017-K7",
+       "model": "openrouter:anthropic/claude-haiku-5.5",
+       "outcome": "CA",
+       "issue": "Flip Flap Railway appears twice (rows 710f116c3379:1 and 710f116c3379:585) with the same G-force of 12, so the top two rows are not two distinct coasters.; G-force is stored as text; about 759 of 1141 rows are blank, and several values are non-numeric (e.g. '4[1]', '4 Gs', '3.2[2]'), which were read"
+      },
+      {
+       "task_id": "b1-064_Clustering-q013-K7",
+       "model": "openrouter:anthropic/claude-haiku-5.5",
+       "outcome": "CA",
+       "issue": "The table has no column meanings; I took 'legs' and 'animal_name' at face value from their names.; 'bass' appears twice (rows 211bb7a1a1c6:1 and :3), and several other names repeat (newt, giraffe, pussycat, frog, crow), so the answer depends on whether duplicates count.; 24 rows have 0 legs, so the "
+      },
+      {
+       "task_id": "b1-051_Pokemon-q016-K7",
+       "model": "openrouter:anthropic/claude-haiku-5.5",
+       "outcome": "WF",
+       "issue": "The question does not say whether ties or duplicate Pokémon should count separately; I ranked by row, so Shuckle counts twice. The distinct-value top five would be 250, 230, 200, 160, 154.; Column meanings are not documented in the dataset card; I took sp_defense to be the special defense stat as it"
+      },
+      {
+       "task_id": "b1-064_Clustering-q007-K7",
+       "model": "openrouter:anthropic/claude-haiku-5.5",
+       "outcome": "WF",
+       "issue": "The animal_name 'skua' appears twice among the 2-legged rows (f686b42001d5:19 and another row), so there are 27 distinct names for 28 rows; it is unclear whether this is a duplicate record or two animals.; The table has no column meanings or units documented; 'legs' is assumed to be the number of le"
+      },
+      {
+       "task_id": "b1-038_Stroke-q004-K7",
+       "model": "openrouter:anthropic/claude-haiku-5.5",
+       "outcome": "CA",
+       "issue": "The table has 5,366 rows for 5,110 distinct ids; 256 ids appear twice with identical values, so the raw stroke-positive row count (262) double-counts some people.; Column meanings are undocumented; I assumed stroke = 1 denotes a stroke event.; License terms are unknown, so training-set export is blo"
+      }
+     ],
+     "no_match": [
+      {
+       "task_id": "b1-057_Spain-q006-K7",
+       "model": "openai:gpt-6-luna",
+       "outcome": "WF",
+       "issue": "The dataset does not document the response scale; this count treats responses 4 and 5 as agreement."
+      },
+      {
+       "task_id": "b1-055_German-q005-K7",
+       "model": "openrouter:anthropic/claude-haiku-5.5",
+       "outcome": "WF",
+       "issue": "Column meanings are not documented in the dataset card; I took 'Number of Existing Loans' to mean the number of existing loans per borrower, based on its name."
+      },
+      {
+       "task_id": "b1-042_Predict-q002-K7",
+       "model": "openai:gpt-6-luna",
+       "outcome": "WF",
+       "issue": "The dataset documents these columns only as passthrough fields; their meanings are not independently verified."
+      },
+      {
+       "task_id": "b1-036_US-q016-K7",
+       "model": "openai:gpt-6-luna",
+       "outcome": "WF",
+       "issue": "The meaning and units of the count column are unknown."
+      },
+      {
+       "task_id": "b1-063_Influencers-q007-K7",
+       "model": "openai:gpt-6-luna",
+       "outcome": "WF",
+       "issue": "Column meanings are not semantically documented; the count uses the field named community."
+      }
+     ]
+    },
+    "K8": {
+     "match": [
+      {
+       "task_id": "b1-026_Predicting-q003-K8",
+       "model": "openrouter:anthropic/claude-haiku-5.5",
+       "outcome": "WF",
+       "issue": "Many pH values are implausibly low for wine (minimum 0.289, and at least 20 rows below 2.5), suggesting a unit, scaling, or recording error in the pH column.; The dataset card says column meanings are unknown, so the 'pH' label has not been verified against its source.; Rows cited: f3edb7ae06db:1017"
+      },
+      {
+       "task_id": "b1-051_Pokemon-q009-K8",
+       "model": "openrouter:anthropic/claude-haiku-5.5",
+       "outcome": "WF",
+       "issue": "The speed column's values look scaled or altered relative to published Pokémon speed stats (e.g., Turtwig shows 3.1 here, while its official speed is 31), so the absolute values should be verified against the source.; The dataset has no documented column meanings or units, so the speed scale is unco"
+      },
+      {
+       "task_id": "b1-040_Speed-q019-K8",
+       "model": "openrouter:anthropic/claude-haiku-5.5",
+       "outcome": "WF",
+       "issue": "The age column has many implausible values below 18 (e.g. 1.8, 2.2, 2.5), which likely reflect a scaling or data-entry error; the answer uses the stored values unchanged.; Column meanings are not documented in the dataset card, so expected_num_matches = 0 is assumed to mean 'expected no match'.; age"
+      },
+      {
+       "task_id": "b1-004_Taxi-q013-K8",
+       "model": "openrouter:anthropic/claude-haiku-5.5",
+       "outcome": "WF",
+       "issue": "RatecodeID contains 0.1 (1,498 rows) and 0.2 (2 rows), which are not valid NYC TLC rate codes; the column appears to contain corrupted or mis-scaled values.; RatecodeID is stored as a double, so codes appear as 1.0, 2.0 and 5.0; they were reported here as plain integers except 0.1, which is kept as "
+      },
+      {
+       "task_id": "b1-051_Pokemon-q013-K8",
+       "model": "openrouter:anthropic/claude-haiku-5.5",
+       "outcome": "WF",
+       "issue": "The hp column has fractional values (for example 3.5 and 4.5), which is unusual for base HP stats and suggests a unit or scaling problem.; Bulbasaur and Smoochum are tied at hp 4.5 for the fifth place; the answer breaks the tie by Pokédex number, so Smoochum is excluded.; The data card says column m"
+      }
+     ],
+     "no_match": [
+      {
+       "task_id": "b1-040_Speed-q019-K8",
+       "model": "openai:gpt-6-luna",
+       "outcome": "WF",
+       "issue": "The age column includes values below 18, which may be erroneous; these are reported as stored.; The table has repeated speed-date records and no participant ID, so distinct participants cannot be verified."
+      },
+      {
+       "task_id": "b1-032_Delicatessen-q012-K8",
+       "model": "openai:gpt-6-luna",
+       "outcome": "WF",
+       "issue": "The dataset contains customer IDs but no customer names, so IDs are provided.; Income is missing for some rows; those rows cannot be ranked."
+      },
+      {
+       "task_id": "b1-052_Professional-q013-K8",
+       "model": "openai:gpt-6-luna",
+       "outcome": "WF",
+       "issue": "The dataset is a typed passthrough with no semantic layer; the ranking uses the Agreeableness column as provided."
+      },
+      {
+       "task_id": "b1-037_Ted-q012-K8",
+       "model": "openrouter:anthropic/claude-haiku-5.5",
+       "outcome": "WF",
+       "issue": "655 of 4005 rows have a null comments value; these were excluded from the averages.; Many events have only one rated talk, so their averages are based on very few values and are unstable.; The dataset card lists no column meanings or units, so the meaning of 'comments' (e.g. a count of user comments"
+      },
+      {
+       "task_id": "b1-022_Airbnbs-q007-K8",
+       "model": "openai:gpt-6-luna",
+       "outcome": "WF",
+       "issue": "Review ratings are missing for 27.7% of listings, so the average is over the 26,777 listings with a rating."
+      }
+     ]
+    }
+   }
+  }
+ }
+}
