@@ -1,0 +1,63 @@
+{
+  "file": {
+    "units": 245,
+    "outcomes": {
+      "unsupported_format": 12,
+      "needs_selector": 50,
+      "built": 182,
+      "error": 1
+    },
+    "arl": {
+      "1": 232
+    },
+    "any_suspect": 39,
+    "header_units": 26,
+    "kinds": {
+      "non_numeric_values": {
+        "findings": 255,
+        "units_with": 37,
+        "prevalence": 0.159,
+        "median_rows": 2,
+        "units_mean_shift_ge_5pct": 0
+      },
+      "placeholder_value": {
+        "findings": 39,
+        "units_with": 3,
+        "prevalence": 0.013,
+        "median_rows": 12,
+        "units_mean_shift_ge_5pct": 3
+      }
+    },
+    "errors": {
+      "RowCountMismatch": 1
+    }
+  },
+  "record": {
+    "units": 7,
+    "outcomes": {
+      "built": 7
+    },
+    "arl": {
+      "1": 7
+    },
+    "any_suspect": 1,
+    "header_units": 2,
+    "kinds": {
+      "absent_in_resource": {
+        "findings": 23,
+        "units_with": 3,
+        "prevalence": 0.429,
+        "median_rows": 612,
+        "units_mean_shift_ge_5pct": 0
+      },
+      "non_numeric_values": {
+        "findings": 30,
+        "units_with": 1,
+        "prevalence": 0.143,
+        "median_rows": 17.0,
+        "units_mean_shift_ge_5pct": 0
+      }
+    },
+    "errors": {}
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "panel": [
+    "claude",
+    "gemini",
+    "grok",
+    "qwen"
+  ],
+  "min": 3,
+  "split": 2,
+  "audit": {
+    "checked": 10,
+    "wrong": 1
+  },
+  "non_numeric_values": {
+    "items": 25,
+    "files": 25,
+    "files_with_a_defect": 11,
+    "majority_only": {
+      "defect": 10,
+      "not_defect": 14,
+      "unclear": 0,
+      "precision": 0.417
+    },
+    "with_user": {
+      "defect": 11,
+      "not_defect": 14,
+      "unclear": 0,
+      "precision": 0.44
+    },
+    "conservative": {
+      "defect": 10,
+      "not_defect": 15,
+      "unclear": 0,
+      "precision": 0.4
+    }
+  },
+  "placeholder_value": {
+    "items": 7,
+    "files": 3,
+    "files_with_a_defect": 3,
+    "majority_only": {
+      "defect": 7,
+      "not_defect": 0,
+      "unclear": 0,
+      "precision": 1.0
+    },
+    "with_user": {
+      "defect": 7,
+      "not_defect": 0,
+      "unclear": 0,
+      "precision": 1.0
+    },
+    "conservative": {
+      "defect": 7,
+      "not_defect": 0,
+      "unclear": 0,
+      "precision": 1.0
+    }
+  },
+  "zero_in_column": {
+    "items": 25,
+    "files": 25,
+    "files_with_a_defect": 2,
+    "majority_only": {
+      "defect": 2,
+      "not_defect": 19,
+      "unclear": 3,
+      "precision": 0.095
+    },
+    "with_user": {
+      "defect": 2,
+      "not_defect": 20,
+      "unclear": 3,
+      "precision": 0.091
+    },
+    "conservative": {
+      "defect": 2,
+      "not_defect": 20,
+      "unclear": 3,
+      "precision": 0.091
+    }
+  },
+  "arms": {
+    "rules": {
+      "tp": 18,
+      "fp": 14,
+      "fn": 2,
+      "precision": 0.562,
+      "recall": 0.9
+    },
+    "rules+luna": {
+      "tp": 18,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.9
+    },
+    "luna_all_candidates": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "rules+sol": {
+      "tp": 18,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.9
+    },
+    "sol_all_candidates": {
+      "tp": 19,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.95
+    }
+  }
+}

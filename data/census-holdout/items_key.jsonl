@@ -1,0 +1,57 @@
+{"id": "I001", "kind": "non_numeric_values", "slug": "4116548-f202", "unit": "file", "column": "mass", "value": "'NA' x16"}
+{"id": "I002", "kind": "zero_in_column", "slug": "8292863-f3", "unit": "file", "column": "agressiveness", "value": "0"}
+{"id": "I003", "kind": "non_numeric_values", "slug": "13948292-f205", "unit": "file", "column": "Five-year Impact Factor", "value": "'x' x2, 'NA' x2, '0.47 (?)' x1, '0.155 (?)' x1, '0.06 (?)' x1"}
+{"id": "I004", "kind": "zero_in_column", "slug": "5035429-f227", "unit": "file", "column": "pvalue", "value": "0"}
+{"id": "I005", "kind": "placeholder_value", "slug": "15751464-f22", "unit": "file", "column": "integ_upsec", "value": "999"}
+{"id": "I006", "kind": "non_numeric_values", "slug": "11110437-f65", "unit": "file", "column": "766.2735414808208", "value": "'area modulus' x1"}
+{"id": "I007", "kind": "non_numeric_values", "slug": "15560499-f184", "unit": "file", "column": "BP (kW)", "value": "'BP (kW)' x3"}
+{"id": "I008", "kind": "non_numeric_values", "slug": "17879445-f129", "unit": "file", "column": "MC", "value": "'-' x1"}
+{"id": "I009", "kind": "non_numeric_values", "slug": "11110437-f63", "unit": "file", "column": "350.6235519816262", "value": "'area modulus' x1"}
+{"id": "I010", "kind": "non_numeric_values", "slug": "10148655-f135", "unit": "file", "column": "0.188", "value": "'DC20 + L' x2"}
+{"id": "I011", "kind": "non_numeric_values", "slug": "7023276-f117", "unit": "file", "column": "_g", "value": "'_' x6, '% total' x1"}
+{"id": "I012", "kind": "non_numeric_values", "slug": "4009418-f221", "unit": "file", "column": "HTN", "value": "'NA' x3"}
+{"id": "I013", "kind": "zero_in_column", "slug": "4945399-f174", "unit": "file", "column": "time in zone 2 (s)", "value": "0"}
+{"id": "I014", "kind": "non_numeric_values", "slug": "15560499-f183", "unit": "file", "column": "26.29", "value": "'BThEff \\n(%)' x3"}
+{"id": "I015", "kind": "non_numeric_values", "slug": "5548191-f111", "unit": "file", "column": "W7d_abstmaxhbnest", "value": "'NA' x17"}
+{"id": "I016", "kind": "zero_in_column", "slug": "15560499-f184", "unit": "file", "column": "Fuel", "value": "0"}
+{"id": "I017", "kind": "non_numeric_values", "slug": "12735408-f42", "unit": "file", "column": "1.30", "value": "'2-T4H1' x1"}
+{"id": "I018", "kind": "non_numeric_values", "slug": "3243012-f244", "unit": "file", "column": "500", "value": "'-' x7"}
+{"id": "I019", "kind": "placeholder_value", "slug": "4671187-f112", "unit": "file", "column": "column_5", "value": "-999"}
+{"id": "I020", "kind": "zero_in_column", "slug": "17879445-f130", "unit": "file", "column": "NC.8", "value": "0"}
+{"id": "I021", "kind": "non_numeric_values", "slug": "15694848-f82", "unit": "file", "column": "Glucose(mg/dl)", "value": "'No Record' x23"}
+{"id": "I022", "kind": "non_numeric_values", "slug": "5548191-r249", "unit": "record", "column": "W19d_abspptnest", "value": "'NA' x17"}
+{"id": "I023", "kind": "non_numeric_values", "slug": "5769106-f208", "unit": "file", "column": "M Move", "value": "'NA' x1"}
+{"id": "I024", "kind": "zero_in_column", "slug": "15894691-f212", "unit": "file", "column": "98", "value": "0"}
+{"id": "I025", "kind": "non_numeric_values", "slug": "13710305-f162", "unit": "file", "column": "table_in_paper", "value": "'A1' x42, 'A3' x29, 'A5' x28, 'A6' x21, '5(b)' x20"}
+{"id": "I026", "kind": "placeholder_value", "slug": "4671187-f112", "unit": "file", "column": "M7a", "value": "-999"}
+{"id": "I027", "kind": "non_numeric_values", "slug": "5007669-f72", "unit": "file", "column": "antYN", "value": "'NA' x50"}
+{"id": "I028", "kind": "placeholder_value", "slug": "15751464-f22", "unit": "file", "column": "sh_edu_def", "value": "999"}
+{"id": "I029", "kind": "non_numeric_values", "slug": "6502181-f96", "unit": "file", "column": "TreatmentSD", "value": "'N/A' x2"}
+{"id": "I030", "kind": "non_numeric_values", "slug": "5005833-f128", "unit": "file", "column": "id", "value": "'NA' x4"}
+{"id": "I031", "kind": "zero_in_column", "slug": "8006793-f44", "unit": "file", "column": "Bathyarca cf. pectunculoides", "value": "0"}
+{"id": "I032", "kind": "placeholder_value", "slug": "4671187-f112", "unit": "file", "column": "PMS3", "value": "-999"}
+{"id": "I033", "kind": "non_numeric_values", "slug": "4945399-f172", "unit": "file", "column": "caudal blocking", "value": "'N/A' x1"}
+{"id": "I034", "kind": "zero_in_column", "slug": "13710305-f162", "unit": "file", "column": "min_age_kid", "value": "0"}
+{"id": "I035", "kind": "zero_in_column", "slug": "6562629-f231", "unit": "file", "column": "EMMPEN", "value": "0"}
+{"id": "I036", "kind": "non_numeric_values", "slug": "6941420-f153", "unit": "file", "column": "Mesh size of root decomposition litter bag (mm)", "value": "'NA' x2"}
+{"id": "I037", "kind": "zero_in_column", "slug": "6959350-f109", "unit": "file", "column": "Amount (mg)", "value": "0"}
+{"id": "I038", "kind": "zero_in_column", "slug": "4945399-f172", "unit": "file", "column": "light margin", "value": "0"}
+{"id": "I039", "kind": "zero_in_column", "slug": "6260225-f30", "unit": "file", "column": "Dose_9MeV", "value": "0"}
+{"id": "I040", "kind": "zero_in_column", "slug": "5769106-f208", "unit": "file", "column": "Ct Time", "value": "0"}
+{"id": "I041", "kind": "zero_in_column", "slug": "5653221-f215", "unit": "file", "column": "Dsub_K_C3_M", "value": "0"}
+{"id": "I042", "kind": "zero_in_column", "slug": "16451809-f144", "unit": "file", "column": "3.42424070957009", "value": "0"}
+{"id": "I043", "kind": "non_numeric_values", "slug": "15783056-f13", "unit": "file", "column": "DSI.40", "value": "'μΜ' x1"}
+{"id": "I044", "kind": "placeholder_value", "slug": "15751464-f22", "unit": "file", "column": "integ_lowsec", "value": "999"}
+{"id": "I045", "kind": "zero_in_column", "slug": "6513817-f102", "unit": "file", "column": "LH-LSP(%)", "value": "0"}
+{"id": "I046", "kind": "zero_in_column", "slug": "7023276-f116", "unit": "file", "column": "integerMISS", "value": "0"}
+{"id": "I047", "kind": "placeholder_value", "slug": "13710305-f162", "unit": "file", "column": "max_age_kid", "value": "99"}
+{"id": "I048", "kind": "zero_in_column", "slug": "3841762-f136", "unit": "file", "column": "AI", "value": "0"}
+{"id": "I049", "kind": "zero_in_column", "slug": "8116913-f179", "unit": "file", "column": "Intensity", "value": "0"}
+{"id": "I050", "kind": "non_numeric_values", "slug": "5548191-f110", "unit": "file", "column": "pb_loss", "value": "'NA' x1"}
+{"id": "I051", "kind": "zero_in_column", "slug": "6941420-f153", "unit": "file", "column": "Root phrosphorus standard error", "value": "0"}
+{"id": "I052", "kind": "zero_in_column", "slug": "10939162-f119", "unit": "file", "column": "Device number", "value": "0"}
+{"id": "I053", "kind": "zero_in_column", "slug": "8006793-f45", "unit": "file", "column": "Astarte", "value": "0"}
+{"id": "I054", "kind": "zero_in_column", "slug": "3841762-f137", "unit": "file", "column": "S/C", "value": "0"}
+{"id": "I055", "kind": "zero_in_column", "slug": "5548191-f111", "unit": "file", "column": "eggs_hatched", "value": "0"}
+{"id": "I056", "kind": "zero_in_column", "slug": "10970893-f6", "unit": "file", "column": "570", "value": "0"}
+{"id": "I057", "kind": "non_numeric_values", "slug": "17402026-f75", "unit": "file", "column": "dateIdentified", "value": "'2011-01' x4"}
