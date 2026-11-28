@@ -1,0 +1,400 @@
+{"task_id": "b3-17-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "employment-2", "ok": true, "arl": 1, "build_id": "77f24c588391825189fb57a3", "error": null, "s": 0.0}
+{"task_id": "b3-1548-C", "kind": "none", "stratum": "Calculation", "dataset": "employment-2", "ok": true, "arl": 1, "build_id": "7f2d59517665c576e3f9894b", "error": null, "s": 0.0}
+{"task_id": "b3-21-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "employment-3", "ok": true, "arl": 1, "build_id": "7c47902d5b1ec4275022dba3", "error": null, "s": 0.0}
+{"task_id": "b3-1552-C", "kind": "none", "stratum": "Calculation", "dataset": "employment-3", "ok": true, "arl": 1, "build_id": "c7ab39f173c797b812a6cd12", "error": null, "s": 0.0}
+{"task_id": "b3-33-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "employment-5", "ok": true, "arl": 1, "build_id": "011093aa471574ab877720f1", "error": null, "s": 0.0}
+{"task_id": "b3-1564-C", "kind": "none", "stratum": "Calculation", "dataset": "employment-5", "ok": true, "arl": 1, "build_id": "1189c7e8f5ec1098e21f8f8f", "error": null, "s": 0.0}
+{"task_id": "b3-34-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "employment-5", "ok": true, "arl": 1, "build_id": "53ac2ee8848daa48ce166e0b", "error": null, "s": 0.0}
+{"task_id": "b3-1565-C", "kind": "none", "stratum": "Calculation", "dataset": "employment-5", "ok": true, "arl": 1, "build_id": "1189c7e8f5ec1098e21f8f8f", "error": null, "s": 0.0}
+{"task_id": "b3-41-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "employment-6", "ok": true, "arl": 1, "build_id": "b9ef9fe802b2c4c22591c3eb", "error": null, "s": 0.0}
+{"task_id": "b3-1572-C", "kind": "none", "stratum": "Calculation", "dataset": "employment-6", "ok": true, "arl": 1, "build_id": "3eeb3c6b8c88c451986546ca", "error": null, "s": 0.0}
+{"task_id": "b3-44-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "employment-7", "ok": true, "arl": 1, "build_id": "4f286a49e929bf1752bd6074", "error": null, "s": 0.0}
+{"task_id": "b3-1575-C", "kind": "none", "stratum": "Calculation", "dataset": "employment-7", "ok": false, "error": "UnsupportedFormat: file:///Users/solgit/workspaces/ai-ready-transformation/data/eval-v2/b3/files/t_704e02a987.csv: [(0.0, 'delimited'), (0.0, 'json_records'), (0.0, 'xlsx')]", "s": 0.0}
+{"task_id": "b3-50-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "employment-10", "ok": true, "arl": 1, "build_id": "9b934ce39b01086821b404bb", "error": null, "s": 0.0}
+{"task_id": "b3-1581-C", "kind": "none", "stratum": "Calculation", "dataset": "employment-10", "ok": true, "arl": 1, "build_id": "aba40c874ed4d6bd6757823b", "error": null, "s": 0.0}
+{"task_id": "b3-69-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "employment-12", "ok": true, "arl": 1, "build_id": "0e882ab3abbf2d4c23197bd5", "error": null, "s": 0.0}
+{"task_id": "b3-1600-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "employment-12", "ok": true, "arl": 1, "build_id": "2ef4710069970a86a1dddd93", "error": null, "s": 0.0}
+{"task_id": "b3-85-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "employment-15", "ok": true, "arl": 1, "build_id": "2050f85e10946e5e7776a7cc", "error": null, "s": 0.0}
+{"task_id": "b3-1616-C", "kind": "none", "stratum": "Calculation", "dataset": "employment-15", "ok": true, "arl": 1, "build_id": "ad6aea39dabc51f720b81edd", "error": null, "s": 0.0}
+{"task_id": "b3-94-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "employment-16", "ok": true, "arl": 1, "build_id": "6799adf222fdd2b3f8f5fee1", "error": null, "s": 0.0}
+{"task_id": "b3-1625-C", "kind": "none", "stratum": "Calculation", "dataset": "employment-16", "ok": true, "arl": 1, "build_id": "ed23da3257a3ea83fd488959", "error": null, "s": 0.0}
+{"task_id": "b3-112-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "employment-21", "ok": true, "arl": 1, "build_id": "382cc0936ff2e835bee0ffb5", "error": null, "s": 0.0}
+{"task_id": "b3-1643-C", "kind": "none", "stratum": "Calculation", "dataset": "employment-21", "ok": true, "arl": 1, "build_id": "e02fb30a5d6aaa1a3ce8ebfd", "error": null, "s": 0.0}
+{"task_id": "b3-115-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "employment-21", "ok": true, "arl": 1, "build_id": "ae7bde3c1609a8548652ff6f", "error": null, "s": 0.0}
+{"task_id": "b3-1646-C", "kind": "none", "stratum": "Calculation", "dataset": "employment-21", "ok": true, "arl": 1, "build_id": "e02fb30a5d6aaa1a3ce8ebfd", "error": null, "s": 0.0}
+{"task_id": "b3-120-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "employment-23", "ok": true, "arl": 1, "build_id": "d249e4bbd386a3f57907b4c6", "error": null, "s": 0.0}
+{"task_id": "b3-1651-C", "kind": "none", "stratum": "Calculation", "dataset": "employment-23", "ok": true, "arl": 1, "build_id": "77cbd08f14dcb203a6e39f75", "error": null, "s": 0.0}
+{"task_id": "b3-126-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "employment-24", "ok": true, "arl": 1, "build_id": "f92b54b9d9f102a077bf95c5", "error": null, "s": 0.0}
+{"task_id": "b3-1657-C", "kind": "none", "stratum": "Statistics", "dataset": "employment-24", "ok": true, "arl": 1, "build_id": "a0fe513526917231c907db8a", "error": null, "s": 0.0}
+{"task_id": "b3-128-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "employment-24", "ok": true, "arl": 1, "build_id": "b0014da7ca728df5a72608fb", "error": null, "s": 0.0}
+{"task_id": "b3-1659-C", "kind": "none", "stratum": "Statistics", "dataset": "employment-24", "ok": true, "arl": 1, "build_id": "a0fe513526917231c907db8a", "error": null, "s": 0.0}
+{"task_id": "b3-129-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-62", "ok": true, "arl": 1, "build_id": "424019c4e7cd5ad27ac61ba0", "error": null, "s": 0.0}
+{"task_id": "b3-1660-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-62", "ok": true, "arl": 1, "build_id": "0c143d1c5cdae3f371402037", "error": null, "s": 0.0}
+{"task_id": "b3-133-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-62", "ok": true, "arl": 1, "build_id": "daff88d3ce336360f3f36063", "error": null, "s": 0.0}
+{"task_id": "b3-1664-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-62", "ok": true, "arl": 1, "build_id": "0c143d1c5cdae3f371402037", "error": null, "s": 0.0}
+{"task_id": "b3-138-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-64", "ok": true, "arl": 1, "build_id": "94773974b2346e7f9ce81bf2", "error": null, "s": 0.0}
+{"task_id": "b3-1669-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-64", "ok": true, "arl": 1, "build_id": "6d8ce58e2811687b436afde6", "error": null, "s": 0.0}
+{"task_id": "b3-144-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-63", "ok": true, "arl": 1, "build_id": "7b60d42ebfd188e348b14970", "error": null, "s": 0.0}
+{"task_id": "b3-1675-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-63", "ok": true, "arl": 1, "build_id": "31770c7958aed60c115282f1", "error": null, "s": 0.0}
+{"task_id": "b3-146-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "injuries-2", "ok": true, "arl": 1, "build_id": "a99e97b87b261729e3a364d6", "error": null, "s": 0.0}
+{"task_id": "b3-1677-C", "kind": "none", "stratum": "Statistics", "dataset": "injuries-2", "ok": true, "arl": 1, "build_id": "40f814484c3b648a40069aa8", "error": null, "s": 0.0}
+{"task_id": "b3-147-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "injuries-2", "ok": true, "arl": 1, "build_id": "14c3f5b78095da5589379d6d", "error": null, "s": 0.0}
+{"task_id": "b3-1678-C", "kind": "none", "stratum": "Statistics", "dataset": "injuries-2", "ok": true, "arl": 1, "build_id": "40f814484c3b648a40069aa8", "error": null, "s": 0.0}
+{"task_id": "b3-161-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "injuries-4", "ok": true, "arl": 1, "build_id": "29ac71de28ec3a52b40ebeec", "error": null, "s": 0.0}
+{"task_id": "b3-1692-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "injuries-4", "ok": true, "arl": 1, "build_id": "5f17c163527cbae9af730d82", "error": null, "s": 0.0}
+{"task_id": "b3-163-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "injuries-4", "ok": true, "arl": 1, "build_id": "6d33907e6d88b2d7b1037c1a", "error": null, "s": 0.0}
+{"task_id": "b3-1694-C", "kind": "none", "stratum": "Statistics", "dataset": "injuries-4", "ok": true, "arl": 1, "build_id": "5f17c163527cbae9af730d82", "error": null, "s": 0.0}
+{"task_id": "b3-179-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "activitytime-2", "ok": true, "arl": 1, "build_id": "a320a19a75e0ff22fef21e1d", "error": null, "s": 0.0}
+{"task_id": "b3-1710-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "activitytime-2", "ok": true, "arl": 1, "build_id": "2d92027917947e39d8b69195", "error": null, "s": 0.0}
+{"task_id": "b3-184-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "activitytime-3", "ok": true, "arl": 1, "build_id": "67b569ffc54ccc10fb4e2258", "error": null, "s": 0.0}
+{"task_id": "b3-1715-C", "kind": "none", "stratum": "Statistics", "dataset": "activitytime-3", "ok": true, "arl": 1, "build_id": "7639bd5e09055a77fec7b78e", "error": null, "s": 0.0}
+{"task_id": "b3-211-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "welfare-4", "ok": true, "arl": 1, "build_id": "7c509245c68790d744ab68e3", "error": null, "s": 0.0}
+{"task_id": "b3-1742-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "welfare-4", "ok": true, "arl": 1, "build_id": "eae865328612c786131d2c1c", "error": null, "s": 0.0}
+{"task_id": "b3-212-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "welfare-4", "ok": true, "arl": 1, "build_id": "d6de01bdc35dccafbd630885", "error": null, "s": 0.0}
+{"task_id": "b3-1743-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "welfare-4", "ok": true, "arl": 1, "build_id": "eae865328612c786131d2c1c", "error": null, "s": 0.0}
+{"task_id": "b3-245-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "science-1", "ok": true, "arl": 1, "build_id": "f6b4fdf04803bec380289d76", "error": null, "s": 0.0}
+{"task_id": "b3-1776-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "science-1", "ok": true, "arl": 1, "build_id": "5061b615ef6d89d1f932f5ba", "error": null, "s": 0.0}
+{"task_id": "b3-248-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "science-1", "ok": true, "arl": 1, "build_id": "03996fd15a603d512a66aea9", "error": null, "s": 0.0}
+{"task_id": "b3-1779-C", "kind": "none", "stratum": "Statistics", "dataset": "science-1", "ok": true, "arl": 1, "build_id": "5061b615ef6d89d1f932f5ba", "error": null, "s": 0.0}
+{"task_id": "b3-255-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "economy-3", "ok": true, "arl": 1, "build_id": "8be7888e48ab69e0700df7e1", "error": null, "s": 0.0}
+{"task_id": "b3-1786-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "economy-3", "ok": true, "arl": 1, "build_id": "68f73cde1abdf19809fa7b32", "error": null, "s": 0.0}
+{"task_id": "b3-267-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "biology-3", "ok": true, "arl": 1, "build_id": "a00ce28f9e56af66b68569c8", "error": null, "s": 0.0}
+{"task_id": "b3-1798-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "biology-3", "ok": true, "arl": 1, "build_id": "020ff6f86258b5ab4a13e7fb", "error": null, "s": 0.0}
+{"task_id": "b3-268-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "biology-3", "ok": true, "arl": 1, "build_id": "c8e0f670fc834eb9fd78e3a2", "error": null, "s": 0.0}
+{"task_id": "b3-1799-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "biology-3", "ok": true, "arl": 1, "build_id": "020ff6f86258b5ab4a13e7fb", "error": null, "s": 0.0}
+{"task_id": "b3-287-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "education-2", "ok": true, "arl": 1, "build_id": "bf57b2083dd9b450b21cb528", "error": null, "s": 0.0}
+{"task_id": "b3-1818-C", "kind": "none", "stratum": "Calculation", "dataset": "education-2", "ok": true, "arl": 1, "build_id": "a6bf13206fc780b4c530c2e5", "error": null, "s": 0.0}
+{"task_id": "b3-310-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-7", "ok": true, "arl": 1, "build_id": "e716b0e81708a044553581b8", "error": null, "s": 0.0}
+{"task_id": "b3-1841-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-7", "ok": true, "arl": 1, "build_id": "e1bd0329b5a0d012fdbd326a", "error": null, "s": 0.0}
+{"task_id": "b3-313-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-8", "ok": true, "arl": 1, "build_id": "6ff119b632dc0f6701928f4d", "error": null, "s": 0.0}
+{"task_id": "b3-1844-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-8", "ok": true, "arl": 1, "build_id": "d02b0cee183db449e856c487", "error": null, "s": 0.0}
+{"task_id": "b3-314-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-8", "ok": true, "arl": 1, "build_id": "cba1367a09e441d1a29ccd87", "error": null, "s": 0.0}
+{"task_id": "b3-1845-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-8", "ok": true, "arl": 1, "build_id": "d02b0cee183db449e856c487", "error": null, "s": 0.0}
+{"task_id": "b3-318-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-9", "ok": true, "arl": 1, "build_id": "6c6805eb4abd82dbaad13d82", "error": null, "s": 0.0}
+{"task_id": "b3-1849-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-9", "ok": true, "arl": 1, "build_id": "4b760290a007e0c20fdda83c", "error": null, "s": 0.11}
+{"task_id": "b3-319-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-9", "ok": true, "arl": 1, "build_id": "cd3ef265204700858edbc6ed", "error": null, "s": 0.0}
+{"task_id": "b3-1850-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-9", "ok": true, "arl": 1, "build_id": "4b760290a007e0c20fdda83c", "error": null, "s": 0.0}
+{"task_id": "b3-333-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-11", "ok": true, "arl": 1, "build_id": "e0e268bf7077231723d5920a", "error": null, "s": 0.0}
+{"task_id": "b3-1864-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-11", "ok": true, "arl": 1, "build_id": "7d48bff26c1bcecc4a7029e7", "error": null, "s": 0.0}
+{"task_id": "b3-338-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-1", "ok": true, "arl": 1, "build_id": "fcb390e87018e2c76283df47", "error": null, "s": 0.0}
+{"task_id": "b3-1869-C", "kind": "none", "stratum": "Calculation", "dataset": "society-1", "ok": true, "arl": 1, "build_id": "e24b85d6b009d1dc738efb33", "error": null, "s": 0.0}
+{"task_id": "b3-340-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "environment-2", "ok": true, "arl": 1, "build_id": "97253bb7cd6198ca987095b2", "error": null, "s": 0.0}
+{"task_id": "b3-1871-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "environment-2", "ok": true, "arl": 1, "build_id": "64e210e0b2ad0b120a81b651", "error": null, "s": 0.0}
+{"task_id": "b3-354-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "employment-25", "ok": true, "arl": 1, "build_id": "b6f3eb28393df0e753e4e175", "error": null, "s": 0.0}
+{"task_id": "b3-1885-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "employment-25", "ok": true, "arl": 1, "build_id": "bafe826fa420982f8b3799c8", "error": null, "s": 0.0}
+{"task_id": "b3-360-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "health-1", "ok": true, "arl": 1, "build_id": "ee6d91c55260a25f14892a07", "error": null, "s": 0.0}
+{"task_id": "b3-1891-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "health-1", "ok": true, "arl": 1, "build_id": "5438bafc1911ef41fd38a1a2", "error": null, "s": 0.0}
+{"task_id": "b3-361-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "health-1", "ok": true, "arl": 1, "build_id": "466729afff44a4bd2dc74676", "error": null, "s": 0.0}
+{"task_id": "b3-1892-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "health-1", "ok": true, "arl": 1, "build_id": "5438bafc1911ef41fd38a1a2", "error": null, "s": 0.0}
+{"task_id": "b3-367-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "health-2", "ok": true, "arl": 1, "build_id": "334930ce41d91d64fa14dad5", "error": null, "s": 0.0}
+{"task_id": "b3-1898-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "health-2", "ok": true, "arl": 1, "build_id": "d5548e575ab83ba737e5e094", "error": null, "s": 0.0}
+{"task_id": "b3-368-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "health-2", "ok": true, "arl": 1, "build_id": "6ae4ae21bce7142ba14f46ba", "error": null, "s": 0.0}
+{"task_id": "b3-1899-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "health-2", "ok": true, "arl": 1, "build_id": "d5548e575ab83ba737e5e094", "error": null, "s": 0.0}
+{"task_id": "b3-372-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "health-3", "ok": true, "arl": 1, "build_id": "ec69df82595c1ada3b9e8ed4", "error": null, "s": 0.0}
+{"task_id": "b3-1903-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "health-3", "ok": true, "arl": 1, "build_id": "0b1f3e924877651267cff245", "error": null, "s": 0.0}
+{"task_id": "b3-383-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "employment-26", "ok": true, "arl": 1, "build_id": "27c35e63b1a8f368807cddf9", "error": null, "s": 0.0}
+{"task_id": "b3-1914-C", "kind": "none", "stratum": "Calculation", "dataset": "employment-26", "ok": true, "arl": 1, "build_id": "36a3c204cfcf035ae557d312", "error": null, "s": 0.0}
+{"task_id": "b3-394-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "environment-4", "ok": true, "arl": 1, "build_id": "31e39f8b6beb3f0e8324443c", "error": null, "s": 0.0}
+{"task_id": "b3-1925-C", "kind": "none", "stratum": "Calculation", "dataset": "environment-4", "ok": true, "arl": 1, "build_id": "cdc016ee53cbcfb98f89c1f6", "error": null, "s": 0.0}
+{"task_id": "b3-395-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "environment-4", "ok": true, "arl": 1, "build_id": "ca3963d662c608d8c25c27ff", "error": null, "s": 0.0}
+{"task_id": "b3-1926-C", "kind": "none", "stratum": "Calculation", "dataset": "environment-4", "ok": true, "arl": 1, "build_id": "cdc016ee53cbcfb98f89c1f6", "error": null, "s": 0.0}
+{"task_id": "b3-419-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "environment-7", "ok": true, "arl": 1, "build_id": "a40fef1b9f8abf76565825bf", "error": null, "s": 0.0}
+{"task_id": "b3-1950-C", "kind": "none", "stratum": "Calculation", "dataset": "environment-7", "ok": true, "arl": 1, "build_id": "6d1d8ac478d6d1f640964b80", "error": null, "s": 0.0}
+{"task_id": "b3-423-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "transport-1", "ok": true, "arl": 1, "build_id": "489dd903fcab610c73998b44", "error": null, "s": 0.0}
+{"task_id": "b3-1954-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "transport-1", "ok": true, "arl": 1, "build_id": "ef3e368865043cffdce943eb", "error": null, "s": 0.0}
+{"task_id": "b3-424-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "transport-1", "ok": true, "arl": 1, "build_id": "9a5e0d9baf6235794594b8e4", "error": null, "s": 0.0}
+{"task_id": "b3-1955-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "transport-1", "ok": true, "arl": 1, "build_id": "ef3e368865043cffdce943eb", "error": null, "s": 0.0}
+{"task_id": "b3-426-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "transport-1", "ok": true, "arl": 1, "build_id": "cde1c6fca16fd10a55ce5332", "error": null, "s": 0.0}
+{"task_id": "b3-1957-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "transport-1", "ok": true, "arl": 1, "build_id": "ef3e368865043cffdce943eb", "error": null, "s": 0.0}
+{"task_id": "b3-435-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "economy-24", "ok": true, "arl": 1, "build_id": "9f3e9ad756036dc8549e87d1", "error": null, "s": 0.0}
+{"task_id": "b3-1966-C", "kind": "none", "stratum": "Statistics", "dataset": "economy-24", "ok": true, "arl": 1, "build_id": "62cabd9c3835926e64a8fa6d", "error": null, "s": 0.0}
+{"task_id": "b3-439-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "sport-1", "ok": true, "arl": 1, "build_id": "b692631d45a8e0711a8003b7", "error": null, "s": 0.0}
+{"task_id": "b3-1970-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "sport-1", "ok": true, "arl": 1, "build_id": "e0ab9c55557e92ac5140018d", "error": null, "s": 0.0}
+{"task_id": "b3-453-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-26", "ok": true, "arl": 1, "build_id": "852217f833c048f65e4d0966", "error": null, "s": 0.0}
+{"task_id": "b3-1984-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-26", "ok": true, "arl": 1, "build_id": "5e2e2a00444df7fe3bad7d99", "error": null, "s": 0.0}
+{"task_id": "b3-455-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "labor-15", "ok": true, "arl": 1, "build_id": "c87a0370c2a7b9a6d6de03fa", "error": null, "s": 0.0}
+{"task_id": "b3-1986-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "labor-15", "ok": true, "arl": 1, "build_id": "a3ddd9de55e922b7d21d2a55", "error": null, "s": 0.0}
+{"task_id": "b3-456-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "labor-15", "ok": true, "arl": 1, "build_id": "3abe2dad7f4ddc44ce40d518", "error": null, "s": 0.0}
+{"task_id": "b3-1987-C", "kind": "none", "stratum": "Statistics", "dataset": "labor-15", "ok": true, "arl": 1, "build_id": "a3ddd9de55e922b7d21d2a55", "error": null, "s": 0.0}
+{"task_id": "b3-459-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "economy-27", "ok": true, "arl": 1, "build_id": "b1deb3a9c4d60b4f6521c273", "error": null, "s": 0.0}
+{"task_id": "b3-1990-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "economy-27", "ok": true, "arl": 1, "build_id": "5930f46639c9ffae53eb889c", "error": null, "s": 0.0}
+{"task_id": "b3-474-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "economy-30", "ok": true, "arl": 1, "build_id": "95c2f74f215d142646678711", "error": null, "s": 0.0}
+{"task_id": "b3-2005-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "economy-30", "ok": true, "arl": 1, "build_id": "107740cb159d7f9a5236c325", "error": null, "s": 0.0}
+{"task_id": "b3-479-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "sport-2", "ok": true, "arl": 1, "build_id": "11c37ba62b01c58a5392a184", "error": null, "s": 0.0}
+{"task_id": "b3-2010-C", "kind": "none", "stratum": "Statistics", "dataset": "sport-2", "ok": true, "arl": 1, "build_id": "917ab541847a315434db2939", "error": null, "s": 0.0}
+{"task_id": "b3-486-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "sport-3", "ok": true, "arl": 1, "build_id": "b9216f7896d855f52a2f2e0f", "error": null, "s": 0.0}
+{"task_id": "b3-2017-C", "kind": "none", "stratum": "Calculation", "dataset": "sport-3", "ok": true, "arl": 1, "build_id": "5d901ba035de20b518adf2b6", "error": null, "s": 0.0}
+{"task_id": "b3-498-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-17", "ok": true, "arl": 1, "build_id": "570fc01d185fc63b9f61c971", "error": null, "s": 0.0}
+{"task_id": "b3-2029-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-17", "ok": true, "arl": 1, "build_id": "9159532c557f10eaa60ddeea", "error": null, "s": 0.0}
+{"task_id": "b3-509-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "labor-5", "ok": true, "arl": 1, "build_id": "f932351849a2bbb4cd438676", "error": null, "s": 0.0}
+{"task_id": "b3-2040-C", "kind": "none", "stratum": "Calculation", "dataset": "labor-5", "ok": true, "arl": 1, "build_id": "b21a513717949ea8bc993615", "error": null, "s": 0.0}
+{"task_id": "b3-512-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "labor-5", "ok": true, "arl": 1, "build_id": "bd81d95ee956772da689bdfc", "error": null, "s": 0.0}
+{"task_id": "b3-2043-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "labor-5", "ok": true, "arl": 1, "build_id": "b21a513717949ea8bc993615", "error": null, "s": 0.0}
+{"task_id": "b3-518-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "economy-20", "ok": true, "arl": 1, "build_id": "8b9d84113626ba10533f824d", "error": null, "s": 0.0}
+{"task_id": "b3-2049-C", "kind": "none", "stratum": "Statistics", "dataset": "economy-20", "ok": true, "arl": 1, "build_id": "ad5df650a71627306e68a08a", "error": null, "s": 0.0}
+{"task_id": "b3-528-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "manufacture-2", "ok": true, "arl": 1, "build_id": "23acce2fe0af05499d5935e4", "error": null, "s": 0.0}
+{"task_id": "b3-2059-C", "kind": "none", "stratum": "Calculation", "dataset": "manufacture-2", "ok": true, "arl": 1, "build_id": "903beadd51b2d3e5374d2bd2", "error": null, "s": 0.0}
+{"task_id": "b3-531-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "manufacture-2", "ok": true, "arl": 1, "build_id": "a8bceea9ee1726f5735a71c6", "error": null, "s": 0.0}
+{"task_id": "b3-2062-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "manufacture-2", "ok": true, "arl": 1, "build_id": "903beadd51b2d3e5374d2bd2", "error": null, "s": 0.0}
+{"task_id": "b3-533-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "labor-6", "ok": true, "arl": 1, "build_id": "b510b1fb717472b61c67107b", "error": null, "s": 0.0}
+{"task_id": "b3-2064-C", "kind": "none", "stratum": "Calculation", "dataset": "labor-6", "ok": true, "arl": 1, "build_id": "0427fd0c43232cf1bd657c6b", "error": null, "s": 0.0}
+{"task_id": "b3-535-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "labor-6", "ok": true, "arl": 1, "build_id": "2666f5dfffaf2009b6b24fa7", "error": null, "s": 0.0}
+{"task_id": "b3-2066-C", "kind": "none", "stratum": "Calculation", "dataset": "labor-6", "ok": true, "arl": 1, "build_id": "0427fd0c43232cf1bd657c6b", "error": null, "s": 0.0}
+{"task_id": "b3-541-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "labor-7", "ok": true, "arl": 1, "build_id": "1a91205d2a1d6b74f31b4c64", "error": null, "s": 0.0}
+{"task_id": "b3-2072-C", "kind": "none", "stratum": "Calculation", "dataset": "labor-7", "ok": true, "arl": 1, "build_id": "6ef41ea28a042c808302530e", "error": null, "s": 0.0}
+{"task_id": "b3-542-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "labor-7", "ok": true, "arl": 1, "build_id": "bc627e797ccd6e14b0594c9b", "error": null, "s": 0.0}
+{"task_id": "b3-2073-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "labor-7", "ok": true, "arl": 1, "build_id": "6ef41ea28a042c808302530e", "error": null, "s": 0.0}
+{"task_id": "b3-556-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "manufacture-3", "ok": true, "arl": 1, "build_id": "341de43a708b755d79836f57", "error": null, "s": 0.0}
+{"task_id": "b3-2087-C", "kind": "none", "stratum": "Calculation", "dataset": "manufacture-3", "ok": true, "arl": 1, "build_id": "e08d21691fe161c8bd126515", "error": null, "s": 0.0}
+{"task_id": "b3-563-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "economy-23", "ok": true, "arl": 1, "build_id": "d775400f38ad07f2a94e0a43", "error": null, "s": 0.0}
+{"task_id": "b3-2094-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "economy-23", "ok": true, "arl": 1, "build_id": "1c484941c9ca40ca1ba525dc", "error": null, "s": 0.0}
+{"task_id": "b3-568-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "labor-9", "ok": true, "arl": 1, "build_id": "b11e6d1d5255ee162f689c26", "error": null, "s": 0.0}
+{"task_id": "b3-2099-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "labor-9", "ok": true, "arl": 1, "build_id": "739753c6d2269bc9ca2a5c41", "error": null, "s": 0.0}
+{"task_id": "b3-569-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "labor-10", "ok": true, "arl": 1, "build_id": "77a1c880bba3e8283a45e73a", "error": null, "s": 0.0}
+{"task_id": "b3-2100-C", "kind": "none", "stratum": "Calculation", "dataset": "labor-10", "ok": true, "arl": 1, "build_id": "87e2432d4ff26e542b6fb43c", "error": null, "s": 0.0}
+{"task_id": "b3-587-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-31", "ok": true, "arl": 1, "build_id": "facf3f685a8b50e1c6f67827", "error": null, "s": 0.0}
+{"task_id": "b3-2118-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-31", "ok": true, "arl": 1, "build_id": "93b5df2597acf438c592fdd5", "error": null, "s": 0.0}
+{"task_id": "b3-593-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "economy-15", "ok": true, "arl": 1, "build_id": "b1fbf93b95886d0a641fe0ff", "error": null, "s": 0.0}
+{"task_id": "b3-2124-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "economy-15", "ok": true, "arl": 1, "build_id": "a8f31b17abb0bd54e21cc678", "error": null, "s": 0.0}
+{"task_id": "b3-594-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "economy-32", "ok": true, "arl": 1, "build_id": "e18fecf8fbdbf8b764b46604", "error": null, "s": 0.0}
+{"task_id": "b3-2125-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "economy-32", "ok": true, "arl": 1, "build_id": "673776acbcfe864ae4042bd6", "error": null, "s": 0.0}
+{"task_id": "b3-599-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-33", "ok": true, "arl": 1, "build_id": "6c26971bce04b612b314d093", "error": null, "s": 0.0}
+{"task_id": "b3-2130-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-33", "ok": true, "arl": 1, "build_id": "e88a089f5944609c6bd6ae41", "error": null, "s": 0.0}
+{"task_id": "b3-600-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "economy-33", "ok": true, "arl": 1, "build_id": "9be472b2ee2bc694befdc938", "error": null, "s": 0.0}
+{"task_id": "b3-2131-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "economy-33", "ok": true, "arl": 1, "build_id": "e88a089f5944609c6bd6ae41", "error": null, "s": 0.0}
+{"task_id": "b3-603-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-34", "ok": true, "arl": 1, "build_id": "d75494964bdf367bd0a39252", "error": null, "s": 0.0}
+{"task_id": "b3-2134-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-34", "ok": true, "arl": 1, "build_id": "ca7738f1158a16348dd1ab5c", "error": null, "s": 0.0}
+{"task_id": "b3-606-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-35", "ok": true, "arl": 1, "build_id": "2b2bc0583172aec4daf400da", "error": null, "s": 0.0}
+{"task_id": "b3-2137-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-35", "ok": true, "arl": 1, "build_id": "f834c86dcb4795b2d3107ed1", "error": null, "s": 0.0}
+{"task_id": "b3-610-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "economy-35", "ok": true, "arl": 1, "build_id": "c13444c5ef1a8e10ee88daec", "error": null, "s": 0.0}
+{"task_id": "b3-2141-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "economy-35", "ok": true, "arl": 1, "build_id": "f834c86dcb4795b2d3107ed1", "error": null, "s": 0.0}
+{"task_id": "b3-618-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "manufacture-4", "ok": true, "arl": 1, "build_id": "df7c9174793176a92c8101eb", "error": null, "s": 0.0}
+{"task_id": "b3-2149-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "manufacture-4", "ok": true, "arl": 1, "build_id": "51b2e0cf833234cd0e19155e", "error": null, "s": 0.0}
+{"task_id": "b3-620-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "manufacture-4", "ok": true, "arl": 1, "build_id": "7e3b3bb0987308d6fb9a1fee", "error": null, "s": 0.0}
+{"task_id": "b3-2151-C", "kind": "none", "stratum": "Calculation", "dataset": "manufacture-4", "ok": true, "arl": 1, "build_id": "51b2e0cf833234cd0e19155e", "error": null, "s": 0.0}
+{"task_id": "b3-633-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-38", "ok": true, "arl": 1, "build_id": "fdbf30ac881e84cf75b1706d", "error": null, "s": 0.0}
+{"task_id": "b3-2164-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-38", "ok": true, "arl": 1, "build_id": "91506f11f5bbbbc8a28f9e2b", "error": null, "s": 0.0}
+{"task_id": "b3-655-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "biology-5", "ok": true, "arl": 1, "build_id": "cae257d03eabee83d5a6ee9a", "error": null, "s": 0.0}
+{"task_id": "b3-2186-C", "kind": "none", "stratum": "Calculation", "dataset": "biology-5", "ok": true, "arl": 1, "build_id": "2471f8f5a162c0ba7431365e", "error": null, "s": 0.0}
+{"task_id": "b3-657-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "biology-5", "ok": true, "arl": 1, "build_id": "6902f66d16d645a2b6a80314", "error": null, "s": 0.0}
+{"task_id": "b3-2188-C", "kind": "none", "stratum": "Calculation", "dataset": "biology-5", "ok": true, "arl": 1, "build_id": "2471f8f5a162c0ba7431365e", "error": null, "s": 0.0}
+{"task_id": "b3-661-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "biology-7", "ok": true, "arl": 1, "build_id": "30d55025bc64394f49153e35", "error": null, "s": 0.0}
+{"task_id": "b3-2192-C", "kind": "none", "stratum": "Calculation", "dataset": "biology-7", "ok": true, "arl": 1, "build_id": "73fec707ed8e11587ed90e74", "error": null, "s": 0.0}
+{"task_id": "b3-682-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-2", "ok": true, "arl": 1, "build_id": "1d958de891a8048ab56156b5", "error": null, "s": 0.0}
+{"task_id": "b3-2213-C", "kind": "none", "stratum": "Calculation", "dataset": "society-2", "ok": true, "arl": 1, "build_id": "d3a3c59c09759a6e543bfa29", "error": null, "s": 0.0}
+{"task_id": "b3-697-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-27", "ok": true, "arl": 1, "build_id": "e1e55d0d79a7a65df5aadb20", "error": null, "s": 0.0}
+{"task_id": "b3-2228-C", "kind": "none", "stratum": "Calculation", "dataset": "society-27", "ok": true, "arl": 1, "build_id": "e3da185aa05a4e5e43ac939c", "error": null, "s": 0.0}
+{"task_id": "b3-706-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-29", "ok": true, "arl": 1, "build_id": "d351df4a30bb43b129cf5a8e", "error": null, "s": 0.0}
+{"task_id": "b3-2237-C", "kind": "none", "stratum": "Calculation", "dataset": "society-29", "ok": true, "arl": 1, "build_id": "df71f45f27a3189c2125b3b2", "error": null, "s": 0.0}
+{"task_id": "b3-711-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-30", "ok": true, "arl": 1, "build_id": "a999cf6d6480bd099e2a4d1c", "error": null, "s": 0.0}
+{"task_id": "b3-2242-C", "kind": "none", "stratum": "Calculation", "dataset": "society-30", "ok": true, "arl": 1, "build_id": "ad0fce6d5e9674a5fcc0adca", "error": null, "s": 0.0}
+{"task_id": "b3-731-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-34", "ok": true, "arl": 1, "build_id": "b81c55446a6145963e8afa84", "error": null, "s": 0.0}
+{"task_id": "b3-2262-C", "kind": "none", "stratum": "Calculation", "dataset": "society-34", "ok": true, "arl": 1, "build_id": "5fc3d9ca5231d4dbfa98829c", "error": null, "s": 0.0}
+{"task_id": "b3-748-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-37", "ok": true, "arl": 1, "build_id": "9b135540747bbb8dd03dd6a7", "error": null, "s": 0.0}
+{"task_id": "b3-2279-C", "kind": "none", "stratum": "Calculation", "dataset": "society-37", "ok": true, "arl": 1, "build_id": "57745a901699aebddfbb6fec", "error": null, "s": 0.0}
+{"task_id": "b3-771-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-42", "ok": true, "arl": 1, "build_id": "0f73813f4d5e9ddff76e20ed", "error": null, "s": 0.0}
+{"task_id": "b3-2302-C", "kind": "none", "stratum": "Calculation", "dataset": "society-42", "ok": true, "arl": 1, "build_id": "bf482e9fd316fe9be9fe4425", "error": null, "s": 0.0}
+{"task_id": "b3-772-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-42", "ok": true, "arl": 1, "build_id": "9806db5da45172e68797805e", "error": null, "s": 0.0}
+{"task_id": "b3-2303-C", "kind": "none", "stratum": "Calculation", "dataset": "society-42", "ok": true, "arl": 1, "build_id": "bf482e9fd316fe9be9fe4425", "error": null, "s": 0.0}
+{"task_id": "b3-794-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-46", "ok": true, "arl": 1, "build_id": "b14f7a5572753708d967c5b7", "error": null, "s": 0.0}
+{"task_id": "b3-2325-C", "kind": "none", "stratum": "Calculation", "dataset": "society-46", "ok": true, "arl": 1, "build_id": "1c3b3ac655f2f225d4c43c72", "error": null, "s": 0.0}
+{"task_id": "b3-798-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-47", "ok": true, "arl": 1, "build_id": "4fec3de78ebcfad5fff88d24", "error": null, "s": 0.0}
+{"task_id": "b3-2329-C", "kind": "none", "stratum": "Calculation", "dataset": "society-47", "ok": true, "arl": 1, "build_id": "967a0e6576b4a625f9191cc2", "error": null, "s": 0.0}
+{"task_id": "b3-812-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-50", "ok": true, "arl": 1, "build_id": "63a49bc4b10040dcfd524c48", "error": null, "s": 0.0}
+{"task_id": "b3-2343-C", "kind": "none", "stratum": "Calculation", "dataset": "society-50", "ok": true, "arl": 1, "build_id": "d4ac88ac97dbd017f82d108b", "error": null, "s": 0.0}
+{"task_id": "b3-824-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-52", "ok": true, "arl": 1, "build_id": "44985a00f4b55a3e34bacb8c", "error": null, "s": 0.0}
+{"task_id": "b3-2355-C", "kind": "none", "stratum": "Calculation", "dataset": "society-52", "ok": true, "arl": 1, "build_id": "d8367e100a9b94666459c4fe", "error": null, "s": 0.0}
+{"task_id": "b3-839-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-55", "ok": true, "arl": 1, "build_id": "0b2e4befb38bbf18de420abc", "error": null, "s": 0.0}
+{"task_id": "b3-2370-C", "kind": "none", "stratum": "Calculation", "dataset": "society-55", "ok": true, "arl": 1, "build_id": "494bbce1164d686a342d18f5", "error": null, "s": 0.0}
+{"task_id": "b3-844-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "economy-40", "ok": true, "arl": 1, "build_id": "03db10ee480ea73b95abd742", "error": null, "s": 0.0}
+{"task_id": "b3-2375-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "economy-40", "ok": true, "arl": 1, "build_id": "5ff73df3e56156dd468ceace", "error": null, "s": 0.0}
+{"task_id": "b3-853-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "health-4", "ok": true, "arl": 1, "build_id": "4e8b3001bd2378a778430811", "error": null, "s": 0.0}
+{"task_id": "b3-2384-C", "kind": "none", "stratum": "Calculation", "dataset": "health-4", "ok": true, "arl": 1, "build_id": "cf7624775bfbc58163cc0a27", "error": null, "s": 0.0}
+{"task_id": "b3-859-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "health-5", "ok": true, "arl": 1, "build_id": "32c5a84d5790cabafee8899c", "error": null, "s": 0.0}
+{"task_id": "b3-2390-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "health-5", "ok": true, "arl": 1, "build_id": "a47a4be144a58268cfb3572e", "error": null, "s": 0.0}
+{"task_id": "b3-869-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "sport-5", "ok": true, "arl": 1, "build_id": "0c43ab8d765b0c58000afb7c", "error": null, "s": 0.0}
+{"task_id": "b3-2400-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "sport-5", "ok": true, "arl": 1, "build_id": "c93ef4d39cd5a680f3d1da7c", "error": null, "s": 0.0}
+{"task_id": "b3-898-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "manufacture-7", "ok": true, "arl": 1, "build_id": "cb52281b7645ccf1535c3707", "error": null, "s": 0.0}
+{"task_id": "b3-2429-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "manufacture-7", "ok": true, "arl": 1, "build_id": "e831fa01c8e33d305cb2553c", "error": null, "s": 0.0}
+{"task_id": "b3-901-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "labor-16", "ok": true, "arl": 1, "build_id": "3c59a8b1222cdff0a2d2ec7f", "error": null, "s": 0.0}
+{"task_id": "b3-2432-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "labor-16", "ok": true, "arl": 1, "build_id": "159a32bc2ba393ff87e38c7a", "error": null, "s": 0.0}
+{"task_id": "b3-918-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "economy-44", "ok": true, "arl": 1, "build_id": "7be2b918aeb0bb16588af678", "error": null, "s": 0.0}
+{"task_id": "b3-2449-C", "kind": "none", "stratum": "Statistics", "dataset": "economy-44", "ok": true, "arl": 1, "build_id": "5e1dcf29fd992a87af38e9aa", "error": null, "s": 0.0}
+{"task_id": "b3-920-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "economy-45", "ok": true, "arl": 1, "build_id": "2173a538538970f0fda50167", "error": null, "s": 0.0}
+{"task_id": "b3-2451-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "economy-45", "ok": true, "arl": 1, "build_id": "fc835ff2f8a2d9fec2c59804", "error": null, "s": 0.0}
+{"task_id": "b3-928-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-46", "ok": true, "arl": 1, "build_id": "f588238de37ec2dce512a26e", "error": null, "s": 0.0}
+{"task_id": "b3-2459-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-46", "ok": true, "arl": 1, "build_id": "c50ad2c1ce2d9e6b190e764f", "error": null, "s": 0.0}
+{"task_id": "b3-936-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-48", "ok": true, "arl": 1, "build_id": "cf8aef50d47c881b38ebcbaa", "error": null, "s": 0.0}
+{"task_id": "b3-2467-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-48", "ok": true, "arl": 1, "build_id": "cbcf84b3196d9f84cb003462", "error": null, "s": 0.0}
+{"task_id": "b3-937-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-48", "ok": true, "arl": 1, "build_id": "a7fd11a00d14e8f81bf53759", "error": null, "s": 0.0}
+{"task_id": "b3-2468-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-48", "ok": true, "arl": 1, "build_id": "cbcf84b3196d9f84cb003462", "error": null, "s": 0.0}
+{"task_id": "b3-939-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-48", "ok": true, "arl": 1, "build_id": "562fb60f00d23fabf6f41c27", "error": null, "s": 0.0}
+{"task_id": "b3-2470-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-48", "ok": true, "arl": 1, "build_id": "cbcf84b3196d9f84cb003462", "error": null, "s": 0.0}
+{"task_id": "b3-944-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "economy-49", "ok": true, "arl": 1, "build_id": "64ac9ac1e1aec91bdaf7cb81", "error": null, "s": 0.0}
+{"task_id": "b3-2475-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "economy-49", "ok": true, "arl": 1, "build_id": "d9dafcb949c9c535106082a8", "error": null, "s": 0.0}
+{"task_id": "b3-950-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "economy-51", "ok": true, "arl": 1, "build_id": "df7bc62cb78cc5ee7eb51514", "error": null, "s": 0.0}
+{"task_id": "b3-2481-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "economy-51", "ok": true, "arl": 1, "build_id": "61fc734c04ae0ff2b6cbdc98", "error": null, "s": 0.0}
+{"task_id": "b3-954-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "economy-51", "ok": true, "arl": 1, "build_id": "90f3f376b38a36ed89c9bfdb", "error": null, "s": 0.0}
+{"task_id": "b3-2485-C", "kind": "none", "stratum": "Statistics", "dataset": "economy-51", "ok": true, "arl": 1, "build_id": "61fc734c04ae0ff2b6cbdc98", "error": null, "s": 0.0}
+{"task_id": "b3-955-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "economy-52", "ok": true, "arl": 1, "build_id": "9da7561712faf5fc045fce7d", "error": null, "s": 0.0}
+{"task_id": "b3-2486-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "economy-52", "ok": true, "arl": 1, "build_id": "2212e379bdf47dbdf2ceba1e", "error": null, "s": 0.0}
+{"task_id": "b3-958-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-52", "ok": true, "arl": 1, "build_id": "452bf079069c30b39b9e367b", "error": null, "s": 0.0}
+{"task_id": "b3-2489-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-52", "ok": true, "arl": 1, "build_id": "2212e379bdf47dbdf2ceba1e", "error": null, "s": 0.0}
+{"task_id": "b3-960-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "environment-8", "ok": true, "arl": 1, "build_id": "bed84af411e8b738756f7601", "error": null, "s": 0.0}
+{"task_id": "b3-2491-C", "kind": "none", "stratum": "Calculation", "dataset": "environment-8", "ok": true, "arl": 1, "build_id": "9f23cc8af8234bb62870be1b", "error": null, "s": 0.0}
+{"task_id": "b3-965-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "environment-9", "ok": true, "arl": 1, "build_id": "4d0c691c8890f32a2ae17113", "error": null, "s": 0.0}
+{"task_id": "b3-2496-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "environment-9", "ok": true, "arl": 1, "build_id": "2e4ca6a72f44059847a41180", "error": null, "s": 0.0}
+{"task_id": "b3-970-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "environment-11", "ok": true, "arl": 1, "build_id": "da98d6937abf001749e2c0e3", "error": null, "s": 0.0}
+{"task_id": "b3-2501-C", "kind": "none", "stratum": "Statistics", "dataset": "environment-11", "ok": true, "arl": 1, "build_id": "ca6fac081342803e97bd2e85", "error": null, "s": 0.0}
+{"task_id": "b3-1000-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "agriculture-4", "ok": true, "arl": 1, "build_id": "99c25f61ca2dfdb9cafce25f", "error": null, "s": 0.0}
+{"task_id": "b3-2531-C", "kind": "none", "stratum": "Calculation", "dataset": "agriculture-4", "ok": true, "arl": 1, "build_id": "0a9daece8f51f7e90f39b90a", "error": null, "s": 0.0}
+{"task_id": "b3-1008-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "agriculture-5", "ok": true, "arl": 1, "build_id": "e8fd669648956ecbf6059938", "error": null, "s": 0.0}
+{"task_id": "b3-2539-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "agriculture-5", "ok": true, "arl": 1, "build_id": "30190d904889737036f30695", "error": null, "s": 0.0}
+{"task_id": "b3-1030-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "labor-2", "ok": true, "arl": 1, "build_id": "7c2f3cc38a57c615137510b5", "error": null, "s": 0.0}
+{"task_id": "b3-2561-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "labor-2", "ok": true, "arl": 1, "build_id": "626d4af056cd079c48e0adf4", "error": null, "s": 0.0}
+{"task_id": "b3-1032-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "labor-2", "ok": true, "arl": 1, "build_id": "b857a1277e2ab5286d18a5b9", "error": null, "s": 0.0}
+{"task_id": "b3-2563-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "labor-2", "ok": true, "arl": 1, "build_id": "626d4af056cd079c48e0adf4", "error": null, "s": 0.0}
+{"task_id": "b3-1033-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "labor-2", "ok": true, "arl": 1, "build_id": "5b593a3de84940125a0ba226", "error": null, "s": 0.0}
+{"task_id": "b3-2564-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "labor-2", "ok": true, "arl": 1, "build_id": "626d4af056cd079c48e0adf4", "error": null, "s": 0.0}
+{"task_id": "b3-1035-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "society-5", "ok": true, "arl": 1, "build_id": "8e1a5dea69e5666fc651642c", "error": null, "s": 0.0}
+{"task_id": "b3-2566-C", "kind": "none", "stratum": "Statistics", "dataset": "society-5", "ok": true, "arl": 1, "build_id": "fc4526f6a6b6d2ab209cb100", "error": null, "s": 0.0}
+{"task_id": "b3-1037-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-5", "ok": true, "arl": 1, "build_id": "309c4b3cd3aaf55b1dca2e9e", "error": null, "s": 0.0}
+{"task_id": "b3-2568-C", "kind": "none", "stratum": "Calculation", "dataset": "society-5", "ok": true, "arl": 1, "build_id": "fc4526f6a6b6d2ab209cb100", "error": null, "s": 0.0}
+{"task_id": "b3-1039-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "biology-10", "ok": true, "arl": 1, "build_id": "eb50e3c4f18a77f323ddf953", "error": null, "s": 0.0}
+{"task_id": "b3-2570-C", "kind": "none", "stratum": "Calculation", "dataset": "biology-10", "ok": true, "arl": 1, "build_id": "9177522e8cb73e474820d6b7", "error": null, "s": 0.0}
+{"task_id": "b3-1044-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-6", "ok": true, "arl": 1, "build_id": "8b498dcb69d804b430e0755d", "error": null, "s": 0.0}
+{"task_id": "b3-2575-C", "kind": "none", "stratum": "Calculation", "dataset": "society-6", "ok": true, "arl": 1, "build_id": "763e7bb30c23a095c88f42a6", "error": null, "s": 0.0}
+{"task_id": "b3-1056-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "education-9", "ok": true, "arl": 1, "build_id": "0cabb9a1948b7c6d59629148", "error": null, "s": 0.0}
+{"task_id": "b3-2587-C", "kind": "none", "stratum": "Calculation", "dataset": "education-9", "ok": true, "arl": 1, "build_id": "780f46c1eeff6322ad78da73", "error": null, "s": 0.0}
+{"task_id": "b3-1064-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "labor-32", "ok": true, "arl": 1, "build_id": "1552022b778010c8505930a9", "error": null, "s": 0.0}
+{"task_id": "b3-2595-C", "kind": "none", "stratum": "Calculation", "dataset": "labor-32", "ok": true, "arl": 1, "build_id": "e465b09c8ae7453e698835b6", "error": null, "s": 0.0}
+{"task_id": "b3-1073-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "labor-31", "ok": true, "arl": 1, "build_id": "3fc32cf9827d9927925765d9", "error": null, "s": 0.0}
+{"task_id": "b3-2604-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "labor-31", "ok": true, "arl": 1, "build_id": "74c77dc437c01bb3b1d4a336", "error": null, "s": 0.0}
+{"task_id": "b3-1084-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "labor-24", "ok": true, "arl": 1, "build_id": "78ea458079b4732e0be8b406", "error": null, "s": 0.0}
+{"task_id": "b3-2615-C", "kind": "none", "stratum": "Statistics", "dataset": "labor-24", "ok": true, "arl": 1, "build_id": "55c433ae158e932b12994a1c", "error": null, "s": 0.0}
+{"task_id": "b3-1099-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "labor-21", "ok": true, "arl": 1, "build_id": "40bd450ea242986d74b096c2", "error": null, "s": 0.0}
+{"task_id": "b3-2630-C", "kind": "none", "stratum": "Statistics", "dataset": "labor-21", "ok": true, "arl": 1, "build_id": "af7cac28876d8f2c867eb1f6", "error": null, "s": 0.0}
+{"task_id": "b3-1113-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "labor-19", "ok": true, "arl": 1, "build_id": "59250a7c14c223acd17825c9", "error": null, "s": 0.0}
+{"task_id": "b3-2644-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "labor-19", "ok": true, "arl": 1, "build_id": "1903d44f55138871ebab0f9e", "error": null, "s": 0.0}
+{"task_id": "b3-1114-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "labor-26", "ok": true, "arl": 1, "build_id": "339475e1aeb95e3fd213e8d0", "error": null, "s": 0.0}
+{"task_id": "b3-2645-C", "kind": "none", "stratum": "Calculation", "dataset": "labor-26", "ok": true, "arl": 1, "build_id": "e438e35d58da4111a080e584", "error": null, "s": 0.0}
+{"task_id": "b3-1126-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "labor-28", "ok": true, "arl": 1, "build_id": "b26cda2033a5bdd8f6148886", "error": null, "s": 0.0}
+{"task_id": "b3-2657-C", "kind": "none", "stratum": "Statistics", "dataset": "labor-28", "ok": true, "arl": 1, "build_id": "31ae601200464d40d99c8d37", "error": null, "s": 0.0}
+{"task_id": "b3-1127-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "labor-28", "ok": true, "arl": 1, "build_id": "cafbf8a607da6249ff0f008b", "error": null, "s": 0.0}
+{"task_id": "b3-2658-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "labor-28", "ok": true, "arl": 1, "build_id": "31ae601200464d40d99c8d37", "error": null, "s": 0.0}
+{"task_id": "b3-1135-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "religion-5", "ok": true, "arl": 1, "build_id": "13356687cc8d5a75720c211f", "error": null, "s": 0.0}
+{"task_id": "b3-2666-C", "kind": "none", "stratum": "Calculation", "dataset": "religion-5", "ok": true, "arl": 1, "build_id": "9e96aeb40b36d0c1885be063", "error": null, "s": 0.0}
+{"task_id": "b3-1140-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "religion-6", "ok": true, "arl": 1, "build_id": "5c6fe9b8dbec4762008ae1fe", "error": null, "s": 0.0}
+{"task_id": "b3-2671-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "religion-6", "ok": true, "arl": 1, "build_id": "3baa8b768c6ffb871e27b3d2", "error": null, "s": 0.0}
+{"task_id": "b3-1153-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "religion-1", "ok": true, "arl": 1, "build_id": "1d02fecb1d6c8053186f6815", "error": null, "s": 0.0}
+{"task_id": "b3-2684-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "religion-1", "ok": true, "arl": 1, "build_id": "53e29b3ddb5f2c5eaee68d20", "error": null, "s": 0.0}
+{"task_id": "b3-1169-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "labor-33", "ok": true, "arl": 1, "build_id": "59e1c0384e611e1cc1bb4d5e", "error": null, "s": 0.0}
+{"task_id": "b3-2700-C", "kind": "none", "stratum": "Statistics", "dataset": "labor-33", "ok": true, "arl": 1, "build_id": "04a6b5a74175b4ac9e0a1b9c", "error": null, "s": 0.0}
+{"task_id": "b3-1188-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-10", "ok": true, "arl": 1, "build_id": "417036d919d02984a278dd15", "error": null, "s": 0.0}
+{"task_id": "b3-2719-C", "kind": "none", "stratum": "Calculation", "dataset": "society-10", "ok": true, "arl": 1, "build_id": "9985be92da5b7af4ac4e32c6", "error": null, "s": 0.0}
+{"task_id": "b3-1215-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-55", "ok": true, "arl": 1, "build_id": "e9e7453101c2d7d5bd65645a", "error": null, "s": 0.0}
+{"task_id": "b3-2746-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-55", "ok": true, "arl": 1, "build_id": "50849204594d1e0742818bb7", "error": null, "s": 0.0}
+{"task_id": "b3-1219-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-56", "ok": true, "arl": 1, "build_id": "d0894c2ce1221c21500d8a1b", "error": null, "s": 0.0}
+{"task_id": "b3-2750-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-56", "ok": true, "arl": 1, "build_id": "3d4afb2c2fbf19de2559861d", "error": null, "s": 0.0}
+{"task_id": "b3-1228-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "business-5", "ok": true, "arl": 1, "build_id": "def9d11077961b92c6ec9243", "error": null, "s": 0.0}
+{"task_id": "b3-2759-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "business-5", "ok": true, "arl": 1, "build_id": "ecfd559519eb92c29f2642ce", "error": null, "s": 0.0}
+{"task_id": "b3-1242-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-17", "ok": true, "arl": 1, "build_id": "2a7a93d31fed91798ef4e1ff", "error": null, "s": 0.0}
+{"task_id": "b3-2773-C", "kind": "none", "stratum": "Calculation", "dataset": "society-17", "ok": true, "arl": 1, "build_id": "2748ad5d410825797107c4ca", "error": null, "s": 0.0}
+{"task_id": "b3-1261-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "sport-7", "ok": true, "arl": 1, "build_id": "99d6c33bcb35651d795f0d4c", "error": null, "s": 0.0}
+{"task_id": "b3-2792-C", "kind": "none", "stratum": "Calculation", "dataset": "sport-7", "ok": true, "arl": 1, "build_id": "07be883d64f175597e682950", "error": null, "s": 0.0}
+{"task_id": "b3-1264-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "economy-57", "ok": true, "arl": 1, "build_id": "12e5f71771e47e94ba8bf786", "error": null, "s": 0.0}
+{"task_id": "b3-2795-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "economy-57", "ok": true, "arl": 1, "build_id": "078f780f64b5bc04f3c52c6a", "error": null, "s": 0.0}
+{"task_id": "b3-1274-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-58", "ok": true, "arl": 1, "build_id": "b38cb957c01ac3b6c13b17f4", "error": null, "s": 0.0}
+{"task_id": "b3-2805-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-58", "ok": true, "arl": 1, "build_id": "bc27281f35a8702b218aca10", "error": null, "s": 0.0}
+{"task_id": "b3-1278-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-59", "ok": true, "arl": 1, "build_id": "a673b00046c0ab7a880acf3a", "error": null, "s": 0.0}
+{"task_id": "b3-2809-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-59", "ok": true, "arl": 1, "build_id": "d029e25ff51818cae2069d93", "error": null, "s": 0.0}
+{"task_id": "b3-1287-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "manufacture-9", "ok": true, "arl": 1, "build_id": "82e0bb3d7b86ef97e486ecf9", "error": null, "s": 0.0}
+{"task_id": "b3-2818-C", "kind": "none", "stratum": "Calculation", "dataset": "manufacture-9", "ok": true, "arl": 1, "build_id": "82cec12836e17e064bc07b1e", "error": null, "s": 0.0}
+{"task_id": "b3-1290-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "manufacture-9", "ok": true, "arl": 1, "build_id": "dada8271ee3c10497a5b6a46", "error": null, "s": 0.0}
+{"task_id": "b3-2821-C", "kind": "none", "stratum": "Calculation", "dataset": "manufacture-9", "ok": true, "arl": 1, "build_id": "82cec12836e17e064bc07b1e", "error": null, "s": 0.0}
+{"task_id": "b3-1294-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "economy-61", "ok": true, "arl": 1, "build_id": "57acc0cf2f3cae5b9f22c8b1", "error": null, "s": 0.0}
+{"task_id": "b3-2825-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "economy-61", "ok": true, "arl": 1, "build_id": "2e8914e26f1c691d07df3cce", "error": null, "s": 0.0}
+{"task_id": "b3-1310-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "science-2", "ok": true, "arl": 1, "build_id": "18be12410b4148c5d134ac35", "error": null, "s": 0.0}
+{"task_id": "b3-2841-C", "kind": "none", "stratum": "Calculation", "dataset": "science-2", "ok": true, "arl": 1, "build_id": "b9ade40cdc1bcdb38413bade", "error": null, "s": 0.0}
+{"task_id": "b3-1314-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "science-3", "ok": true, "arl": 1, "build_id": "708405a7263a32b20e3c3f56", "error": null, "s": 0.0}
+{"task_id": "b3-2845-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "science-3", "ok": true, "arl": 1, "build_id": "e1ff8f1d573335a0e040bb8d", "error": null, "s": 0.0}
+{"task_id": "b3-1329-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-22", "ok": true, "arl": 1, "build_id": "1e76a2b1b5d71a35bff83c15", "error": null, "s": 0.0}
+{"task_id": "b3-2860-C", "kind": "none", "stratum": "Calculation", "dataset": "society-22", "ok": true, "arl": 1, "build_id": "29d9f4ebb8350e6265133757", "error": null, "s": 0.0}
+{"task_id": "b3-1335-W", "kind": "Row/Col Duplicate", "stratum": "Row/Col Duplicate", "dataset": "science-6", "ok": true, "arl": 1, "build_id": "00904b36dc290b1a8e06ffe2", "error": null, "s": 0.0}
+{"task_id": "b3-2866-C", "kind": "none", "stratum": "Row/Col Duplicate", "dataset": "science-6", "ok": true, "arl": 1, "build_id": "b44f08ae2c825ae0c1134fc1", "error": null, "s": 0.0}
+{"task_id": "b3-1337-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "science-7", "ok": true, "arl": 1, "build_id": "7b07f00b8514686e566c77d3", "error": null, "s": 0.0}
+{"task_id": "b3-2868-C", "kind": "none", "stratum": "Calculation", "dataset": "science-7", "ok": true, "arl": 1, "build_id": "77582900af05386dde2e2d44", "error": null, "s": 0.0}
+{"task_id": "b3-1355-W", "kind": "Row/Col Head Name Error", "stratum": "Row/Col Head Name Error", "dataset": "science-10", "ok": true, "arl": 1, "build_id": "2621903081e88650c33183ee", "error": null, "s": 0.0}
+{"task_id": "b3-2886-C", "kind": "none", "stratum": "Row/Col Head Name Error", "dataset": "science-10", "ok": true, "arl": 1, "build_id": "a87b027a0877dd09afb767c8", "error": null, "s": 0.0}
+{"task_id": "b3-1389-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "science-18", "ok": true, "arl": 1, "build_id": "c68aa4b94a844e6eeeea5f0e", "error": null, "s": 0.0}
+{"task_id": "b3-2920-C", "kind": "none", "stratum": "Calculation", "dataset": "science-18", "ok": true, "arl": 1, "build_id": "114fdd0464ab341ac95af779", "error": null, "s": 0.0}
+{"task_id": "b3-1420-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "activitytime-2", "ok": true, "arl": 1, "build_id": "5d698daf75ed3885b9f2d59c", "error": null, "s": 0.0}
+{"task_id": "b3-1707-C", "kind": "none", "stratum": "Calculation", "dataset": "activitytime-2", "ok": true, "arl": 1, "build_id": "2d92027917947e39d8b69195", "error": null, "s": 0.0}
+{"task_id": "b3-1421-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "activitytime-2", "ok": true, "arl": 1, "build_id": "3acc2aa01e5ce5b41809c0e2", "error": null, "s": 0.0}
+{"task_id": "b3-1708-C", "kind": "none", "stratum": "Calculation", "dataset": "activitytime-2", "ok": true, "arl": 1, "build_id": "2d92027917947e39d8b69195", "error": null, "s": 0.0}
+{"task_id": "b3-1423-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "activitytime-3", "ok": true, "arl": 1, "build_id": "b31386fdef586b8d1acb8d6b", "error": null, "s": 0.0}
+{"task_id": "b3-1712-C", "kind": "none", "stratum": "Calculation", "dataset": "activitytime-3", "ok": true, "arl": 1, "build_id": "7639bd5e09055a77fec7b78e", "error": null, "s": 0.0}
+{"task_id": "b3-1450-W", "kind": "Statistics", "stratum": "Statistics", "dataset": "economy-11", "ok": true, "arl": 1, "build_id": "d3173480731ae2eff529f0bb", "error": null, "s": 0.0}
+{"task_id": "b3-1861-C", "kind": "none", "stratum": "Statistics", "dataset": "economy-11", "ok": true, "arl": 1, "build_id": "7d48bff26c1bcecc4a7029e7", "error": null, "s": 0.0}
+{"task_id": "b3-1454-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-1", "ok": true, "arl": 1, "build_id": "6633e17f115210482746e1e3", "error": null, "s": 0.0}
+{"task_id": "b3-1867-C", "kind": "none", "stratum": "Calculation", "dataset": "society-1", "ok": true, "arl": 1, "build_id": "e24b85d6b009d1dc738efb33", "error": null, "s": 0.0}
+{"task_id": "b3-1476-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-20", "ok": true, "arl": 1, "build_id": "279c56a50aa7fd753d485800", "error": null, "s": 0.0}
+{"task_id": "b3-2048-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-20", "ok": true, "arl": 1, "build_id": "ad5df650a71627306e68a08a", "error": null, "s": 0.0}
+{"task_id": "b3-1478-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "economy-20", "ok": true, "arl": 1, "build_id": "a588fa6e83806cea3340915f", "error": null, "s": 0.0}
+{"task_id": "b3-2050-C", "kind": "none", "stratum": "Calculation", "dataset": "economy-20", "ok": true, "arl": 1, "build_id": "ad5df650a71627306e68a08a", "error": null, "s": 0.0}
+{"task_id": "b3-1482-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "economy-36", "ok": true, "arl": 1, "build_id": "0a01e4706338c9835e1093e3", "error": null, "s": 0.0}
+{"task_id": "b3-3013-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "economy-36", "ok": true, "arl": 1, "build_id": "e2c9f3e023949b3e30a0f7fc", "error": null, "s": 0.0}
+{"task_id": "b3-1495-W", "kind": "Rule Conflict", "stratum": "Rule Conflict", "dataset": "economy-40", "ok": true, "arl": 1, "build_id": "77fedfeab70b8e30b5854929", "error": null, "s": 0.0}
+{"task_id": "b3-2374-C", "kind": "none", "stratum": "Rule Conflict", "dataset": "economy-40", "ok": true, "arl": 1, "build_id": "5ff73df3e56156dd468ceace", "error": null, "s": 0.0}
+{"task_id": "b3-1497-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "manufacture-6", "ok": true, "arl": 1, "build_id": "c253e80cb3f9ce7e4d81cbf8", "error": null, "s": 0.0}
+{"task_id": "b3-2407-C", "kind": "none", "stratum": "Calculation", "dataset": "manufacture-6", "ok": true, "arl": 1, "build_id": "971a2c94779b933fc827afa3", "error": null, "s": 0.0}
+{"task_id": "b3-1520-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "environment-12", "ok": true, "arl": 1, "build_id": "1a254243515f1e1edccdb6df", "error": null, "s": 0.0}
+{"task_id": "b3-2505-C", "kind": "none", "stratum": "Calculation", "dataset": "environment-12", "ok": true, "arl": 1, "build_id": "e3905a171c6725a86259825f", "error": null, "s": 0.0}
+{"task_id": "b3-1523-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "environment-12", "ok": true, "arl": 1, "build_id": "a84583fbcfc45a6dbe3e84e2", "error": null, "s": 0.0}
+{"task_id": "b3-2508-C", "kind": "none", "stratum": "Calculation", "dataset": "environment-12", "ok": true, "arl": 1, "build_id": "e3905a171c6725a86259825f", "error": null, "s": 0.0}
+{"task_id": "b3-1527-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "environment-13", "ok": true, "arl": 1, "build_id": "611937841856064b1a89b446", "error": null, "s": 0.0}
+{"task_id": "b3-3058-C", "kind": "none", "stratum": "Calculation", "dataset": "environment-13", "ok": true, "arl": 1, "build_id": "b67b7a0c5234b3776199b2fe", "error": null, "s": 0.0}
+{"task_id": "b3-1530-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-8", "ok": true, "arl": 1, "build_id": "8f447b6b48abc86cc17f115b", "error": null, "s": 0.0}
+{"task_id": "b3-3061-C", "kind": "none", "stratum": "Calculation", "dataset": "society-8", "ok": true, "arl": 1, "build_id": "9fc42a3b86d6bbdb3240f0ad", "error": null, "s": 0.0}
+{"task_id": "b3-1531-W", "kind": "Calculation", "stratum": "Calculation", "dataset": "society-8", "ok": true, "arl": 1, "build_id": "c70616d00d723e9ee30770e1", "error": null, "s": 0.0}
+{"task_id": "b3-3062-C", "kind": "none", "stratum": "Calculation", "dataset": "society-8", "ok": true, "arl": 1, "build_id": "9fc42a3b86d6bbdb3240f0ad", "error": null, "s": 0.0}
+{"task_id": "b3-3071-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "geography-3", "ok": true, "arl": 1, "build_id": "ffd0989978ba66fe5e0afbf6", "error": null, "s": 0.0}
+{"task_id": "b3-3111-C", "kind": "none", "stratum": "General Knowledge", "dataset": "geography-3", "ok": true, "arl": 1, "build_id": "2e65fcbddc4074269fbe97f1", "error": null, "s": 0.0}
+{"task_id": "b3-3072-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "geography-3", "ok": true, "arl": 1, "build_id": "c97ffdd997b6f1bfc0da1b69", "error": null, "s": 0.0}
+{"task_id": "b3-3112-C", "kind": "none", "stratum": "General Knowledge", "dataset": "geography-3", "ok": true, "arl": 1, "build_id": "2e65fcbddc4074269fbe97f1", "error": null, "s": 0.0}
+{"task_id": "b3-3073-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "geography-3", "ok": true, "arl": 1, "build_id": "3e875d8f520a7d967e46d26e", "error": null, "s": 0.0}
+{"task_id": "b3-3113-C", "kind": "none", "stratum": "General Knowledge", "dataset": "geography-3", "ok": true, "arl": 1, "build_id": "2e65fcbddc4074269fbe97f1", "error": null, "s": 0.0}
+{"task_id": "b3-3075-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "biology-1", "ok": true, "arl": 1, "build_id": "c988f36eed21c61448e56f12", "error": null, "s": 0.0}
+{"task_id": "b3-3115-C", "kind": "none", "stratum": "General Knowledge", "dataset": "biology-1", "ok": true, "arl": 1, "build_id": "5f151f042a9316eaf8080e4f", "error": null, "s": 0.0}
+{"task_id": "b3-3076-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "biology-1", "ok": true, "arl": 1, "build_id": "8c63061855722f207f93c436", "error": null, "s": 0.0}
+{"task_id": "b3-3116-C", "kind": "none", "stratum": "General Knowledge", "dataset": "biology-1", "ok": true, "arl": 1, "build_id": "5f151f042a9316eaf8080e4f", "error": null, "s": 0.0}
+{"task_id": "b3-3079-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "biology-1", "ok": true, "arl": 1, "build_id": "06fe100b7b4b960cd301d2a4", "error": null, "s": 0.0}
+{"task_id": "b3-3119-C", "kind": "none", "stratum": "General Knowledge", "dataset": "biology-1", "ok": true, "arl": 1, "build_id": "5f151f042a9316eaf8080e4f", "error": null, "s": 0.0}
+{"task_id": "b3-3081-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "biology-2", "ok": true, "arl": 1, "build_id": "eb9228db11cc68b4f0c8699f", "error": null, "s": 0.0}
+{"task_id": "b3-3120-C", "kind": "none", "stratum": "General Knowledge", "dataset": "biology-2", "ok": true, "arl": 1, "build_id": "884a2b8388966c9b250ae4f7", "error": null, "s": 0.0}
+{"task_id": "b3-3082-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "biology-2", "ok": true, "arl": 1, "build_id": "e7b0759e87b61102de69efd6", "error": null, "s": 0.0}
+{"task_id": "b3-3122-C", "kind": "none", "stratum": "General Knowledge", "dataset": "biology-2", "ok": true, "arl": 1, "build_id": "884a2b8388966c9b250ae4f7", "error": null, "s": 0.0}
+{"task_id": "b3-3083-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "biology-2", "ok": true, "arl": 1, "build_id": "613abf747e7ccbebf7e1ee5a", "error": null, "s": 0.0}
+{"task_id": "b3-3123-C", "kind": "none", "stratum": "General Knowledge", "dataset": "biology-2", "ok": true, "arl": 1, "build_id": "884a2b8388966c9b250ae4f7", "error": null, "s": 0.0}
+{"task_id": "b3-3084-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "biology-2", "ok": true, "arl": 1, "build_id": "5b5d0f86abe29f74cc9e0c00", "error": null, "s": 0.0}
+{"task_id": "b3-3124-C", "kind": "none", "stratum": "General Knowledge", "dataset": "biology-2", "ok": true, "arl": 1, "build_id": "884a2b8388966c9b250ae4f7", "error": null, "s": 0.0}
+{"task_id": "b3-3087-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "city-1", "ok": true, "arl": 1, "build_id": "ae2545d93739f490b2bd806a", "error": null, "s": 0.0}
+{"task_id": "b3-3127-C", "kind": "none", "stratum": "General Knowledge", "dataset": "city-1", "ok": true, "arl": 1, "build_id": "e4a3d72978b9edd573ee2b5d", "error": null, "s": 0.0}
+{"task_id": "b3-3088-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "city-1", "ok": true, "arl": 1, "build_id": "9ad119376893a97693a14141", "error": null, "s": 0.0}
+{"task_id": "b3-3128-C", "kind": "none", "stratum": "General Knowledge", "dataset": "city-1", "ok": true, "arl": 1, "build_id": "e4a3d72978b9edd573ee2b5d", "error": null, "s": 0.0}
+{"task_id": "b3-3089-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "city-1", "ok": true, "arl": 1, "build_id": "9ac8dfa5514e6c3405bdd724", "error": null, "s": 0.0}
+{"task_id": "b3-3129-C", "kind": "none", "stratum": "General Knowledge", "dataset": "city-1", "ok": true, "arl": 1, "build_id": "e4a3d72978b9edd573ee2b5d", "error": null, "s": 0.0}
+{"task_id": "b3-3090-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "city-2", "ok": true, "arl": 1, "build_id": "fad97d5b8e672d6833ebefa4", "error": null, "s": 0.0}
+{"task_id": "b3-3130-C", "kind": "none", "stratum": "General Knowledge", "dataset": "city-2", "ok": true, "arl": 1, "build_id": "8a0073138c9a7a240bb82870", "error": null, "s": 0.0}
+{"task_id": "b3-3091-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "city-2", "ok": true, "arl": 1, "build_id": "ed4a518e0a6869ad65be8de8", "error": null, "s": 0.0}
+{"task_id": "b3-3131-C", "kind": "none", "stratum": "General Knowledge", "dataset": "city-2", "ok": true, "arl": 1, "build_id": "8a0073138c9a7a240bb82870", "error": null, "s": 0.0}
+{"task_id": "b3-3093-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "city-2", "ok": true, "arl": 1, "build_id": "00f45f60ebe82d65813ecff4", "error": null, "s": 0.0}
+{"task_id": "b3-3133-C", "kind": "none", "stratum": "General Knowledge", "dataset": "city-2", "ok": true, "arl": 1, "build_id": "8a0073138c9a7a240bb82870", "error": null, "s": 0.0}
+{"task_id": "b3-3095-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "food-1", "ok": true, "arl": 1, "build_id": "3725b4519116962b05731554", "error": null, "s": 0.0}
+{"task_id": "b3-3135-C", "kind": "none", "stratum": "General Knowledge", "dataset": "food-1", "ok": true, "arl": 1, "build_id": "4dcac7753952bcac0ff8ce92", "error": null, "s": 0.0}
+{"task_id": "b3-3097-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "food-1", "ok": true, "arl": 1, "build_id": "16f858ac4b21148de0bd3d43", "error": null, "s": 0.0}
+{"task_id": "b3-3137-C", "kind": "none", "stratum": "General Knowledge", "dataset": "food-1", "ok": true, "arl": 1, "build_id": "4dcac7753952bcac0ff8ce92", "error": null, "s": 0.0}
+{"task_id": "b3-3099-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "food-1", "ok": true, "arl": 1, "build_id": "b6dc13853cc8cbbb8b213a82", "error": null, "s": 0.0}
+{"task_id": "b3-3139-C", "kind": "none", "stratum": "General Knowledge", "dataset": "food-1", "ok": true, "arl": 1, "build_id": "4dcac7753952bcac0ff8ce92", "error": null, "s": 0.0}
+{"task_id": "b3-3101-W", "kind": "General Knowledge", "stratum": "General Knowledge", "dataset": "geography-4", "ok": true, "arl": 1, "build_id": "a266537b6508e81e0434e30d", "error": null, "s": 0.0}
+{"task_id": "b3-3141-C", "kind": "none", "stratum": "General Knowledge", "dataset": "geography-4", "ok": true, "arl": 1, "build_id": "cfded34276282e028a6d38c0", "error": null, "s": 0.0}

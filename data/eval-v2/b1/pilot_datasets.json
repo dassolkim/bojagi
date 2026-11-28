@@ -1,0 +1,11 @@
+{
+ "seed": 20261113,
+ "datasets": [
+  "002_Titanic",
+  "009_Central",
+  "012_Heart",
+  "025_Data",
+  "056_Emoji"
+ ],
+ "pool": 63
+}

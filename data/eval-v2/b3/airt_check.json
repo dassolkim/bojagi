@@ -1,0 +1,14 @@
+{
+ "files": 342,
+ "built": 341,
+ "failed": 1,
+ "arl": {
+  "1": 341
+ },
+ "failures": [
+  {
+   "file": "data/ext/antbench/csv/employment-7.csv",
+   "error": "UnsupportedFormat: file:///Users/solgit/workspaces/ai-ready-transformation/data/ext/antbench/csv/employment-7.csv: [(0.0, 'delimited'), (0.0, 'json_records'), (0.0, 'xlsx')]"
+  }
+ ]
+}

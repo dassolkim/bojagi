@@ -1,0 +1,49 @@
+candidates (questions in scope with oracle attempts): 757  accepted oracles: 686
+accepted by answer type: {'boolean': 132, 'number': 148, 'category': 119, 'list[number]': 197, 'list[category]': 90}
+drops: {'K8:not_applicable': 7, 'K4:oracle_error': 8, 'K1:not_applicable': 3, 'K2:not_applicable': 3, 'K3:not_applicable': 3, 'K4:not_applicable': 3, 'K1:oracle_error': 2, 'K2:oracle_error': 1, 'K3:oracle_error': 1, 'K6:oracle_error': 1, 'original_run_failed': 1, 'K1:null_gold': 2, 'ORIG:null_gold': 1, 'K2:null_gold': 1, 'K3:null_gold': 1, 'K4:null_gold': 1, 'K6:null_gold': 1, 'K7:null_gold': 1, 'K8:null_gold': 1}
+
+eligible pool (before sampling) stratum x kind: 
+{('A', 'K1'): 243, ('A', 'K3'): 11, ('A', 'K6'): 303, ('O', 'K7'): 47, ('O', 'K8'): 178, ('S', 'K1'): 435, ('S', 'K2'): 680, ('S', 'K3'): 607, ('S', 'K4'): 274, ('S', 'K6'): 380, ('S', 'K7'): 637, ('S', 'K8'): 499, ('S', 'ORIG'): 684, ('U', 'K3'): 62, ('U', 'K4'): 399}
+
+tasks: stratum x kind
+  A K1     172
+  A K3     11
+  A K6     177
+  O K7     37
+  O K8     63
+  S K1>S   15
+  S K2     10
+  S K3>S   10
+  S K4>S   10
+  S K6>S   10
+  S K7>S   10
+  S K8>S   10
+  S ORIG   75
+  U K3     33
+  U K4     67
+
+tasks: stratum x answer type
+  A boolean        21
+  A category       73
+  A list[category] 66
+  A list[number]   100
+  A number         100
+  O boolean        3
+  O category       8
+  O list[category] 21
+  O list[number]   33
+  O number         35
+  S boolean        30
+  S category       30
+  S list[category] 30
+  S list[number]   30
+  S number         30
+  U boolean        14
+  U category       19
+  U list[category] 20
+  U list[number]   23
+  U number         24
+
+clusters (datasets) per stratum: {'A': 55, 'U': 43, 'S': 49, 'O': 44}
+tasks per stratum: {'A': 360, 'O': 100, 'U': 100, 'S': 150}
+questions covered: 434  datasets: 56

@@ -1,0 +1,9 @@
+stratum  kind    answer type       before  after  (excluded)
+natural  census_placeholder number                7      6  (1)
+natural  census_zero_placeholder number                2      1  (1)
+natural  documented_code number               36     18  (18)
+
+stratum A: tasks 0 -> 0; dataset clusters 0 -> 0; questions 0; max tasks per cluster 0
+stratum U: tasks 0 -> 0; dataset clusters 0 -> 0; questions 0; max tasks per cluster 0
+stratum S: tasks 0 -> 0; dataset clusters 0 -> 0; questions 0; max tasks per cluster 0
+stratum O: tasks 0 -> 0; dataset clusters 0 -> 0; questions 0; max tasks per cluster 0

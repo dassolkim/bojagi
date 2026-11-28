@@ -1,0 +1,443 @@
+[
+ {
+  "dataset": "001_Forbes",
+  "rows_original": 2668,
+  "rows_kept": 2668,
+  "truncated": false,
+  "cols": 17
+ },
+ {
+  "dataset": "002_Titanic",
+  "rows_original": 887,
+  "rows_kept": 887,
+  "truncated": false,
+  "cols": 8
+ },
+ {
+  "dataset": "003_Love",
+  "rows_original": 373,
+  "rows_kept": 373,
+  "truncated": false,
+  "cols": 35
+ },
+ {
+  "dataset": "007_Fifa",
+  "rows_original": 14620,
+  "rows_kept": 14620,
+  "truncated": false,
+  "cols": 59
+ },
+ {
+  "dataset": "010_ECommerce",
+  "rows_original": 23486,
+  "rows_kept": 23486,
+  "truncated": false,
+  "cols": 10
+ },
+ {
+  "dataset": "012_Heart",
+  "rows_original": 918,
+  "rows_kept": 918,
+  "truncated": false,
+  "cols": 12
+ },
+ {
+  "dataset": "013_Roller",
+  "rows_original": 1087,
+  "rows_kept": 1087,
+  "truncated": false,
+  "cols": 56
+ },
+ {
+  "dataset": "014_Airbnb",
+  "rows_original": 20776,
+  "rows_kept": 20776,
+  "truncated": false,
+  "cols": 75
+ },
+ {
+  "dataset": "016_Holiday",
+  "rows_original": 4888,
+  "rows_kept": 4888,
+  "truncated": false,
+  "cols": 20
+ },
+ {
+  "dataset": "017_Hacker",
+  "rows_original": 9429,
+  "rows_kept": 9429,
+  "truncated": false,
+  "cols": 20
+ },
+ {
+  "dataset": "018_Staff",
+  "rows_original": 14999,
+  "rows_kept": 14999,
+  "truncated": false,
+  "cols": 11
+ },
+ {
+  "dataset": "019_Aircraft",
+  "rows_original": 23519,
+  "rows_kept": 23519,
+  "truncated": false,
+  "cols": 23
+ },
+ {
+  "dataset": "020_Real",
+  "rows_original": 26026,
+  "rows_kept": 26026,
+  "truncated": false,
+  "cols": 59
+ },
+ {
+  "dataset": "021_Telco",
+  "rows_original": 7043,
+  "rows_kept": 7043,
+  "truncated": false,
+  "cols": 21
+ },
+ {
+  "dataset": "022_Airbnbs",
+  "rows_original": 37012,
+  "rows_kept": 37012,
+  "truncated": false,
+  "cols": 33
+ },
+ {
+  "dataset": "023_Climate",
+  "rows_original": 36858,
+  "rows_kept": 36858,
+  "truncated": false,
+  "cols": 26
+ },
+ {
+  "dataset": "025_Data",
+  "rows_original": 62,
+  "rows_kept": 62,
+  "truncated": false,
+  "cols": 5
+ },
+ {
+  "dataset": "026_Predicting",
+  "rows_original": 1599,
+  "rows_kept": 1599,
+  "truncated": false,
+  "cols": 12
+ },
+ {
+  "dataset": "027_Supermarket",
+  "rows_original": 1000,
+  "rows_kept": 1000,
+  "truncated": false,
+  "cols": 17
+ },
+ {
+  "dataset": "028_Predict",
+  "rows_original": 768,
+  "rows_kept": 768,
+  "truncated": false,
+  "cols": 9
+ },
+ {
+  "dataset": "030_Professionals",
+  "rows_original": 19169,
+  "rows_kept": 19169,
+  "truncated": false,
+  "cols": 64
+ },
+ {
+  "dataset": "031_Trustpilot",
+  "rows_original": 8020,
+  "rows_kept": 8020,
+  "truncated": false,
+  "cols": 6
+ },
+ {
+  "dataset": "032_Delicatessen",
+  "rows_original": 2240,
+  "rows_kept": 2240,
+  "truncated": false,
+  "cols": 29
+ },
+ {
+  "dataset": "033_Employee",
+  "rows_original": 14999,
+  "rows_kept": 14999,
+  "truncated": false,
+  "cols": 12
+ },
+ {
+  "dataset": "034_World",
+  "rows_original": 153,
+  "rows_kept": 153,
+  "truncated": false,
+  "cols": 20
+ },
+ {
+  "dataset": "035_Billboard",
+  "rows_original": 5100,
+  "rows_kept": 5100,
+  "truncated": false,
+  "cols": 6
+ },
+ {
+  "dataset": "037_Ted",
+  "rows_original": 4005,
+  "rows_kept": 4005,
+  "truncated": false,
+  "cols": 19
+ },
+ {
+  "dataset": "038_Stroke",
+  "rows_original": 5110,
+  "rows_kept": 5110,
+  "truncated": false,
+  "cols": 12
+ },
+ {
+  "dataset": "040_Speed",
+  "rows_original": 8378,
+  "rows_kept": 8378,
+  "truncated": false,
+  "cols": 123
+ },
+ {
+  "dataset": "041_Airline",
+  "rows_original": 14640,
+  "rows_kept": 14640,
+  "truncated": false,
+  "cols": 15
+ },
+ {
+  "dataset": "042_Predict",
+  "rows_original": 395,
+  "rows_kept": 395,
+  "truncated": false,
+  "cols": 33
+ },
+ {
+  "dataset": "045_Predict",
+  "rows_original": 21000,
+  "rows_kept": 21000,
+  "truncated": false,
+  "cols": 19
+ },
+ {
+  "dataset": "047_Bank",
+  "rows_original": 7088,
+  "rows_kept": 7088,
+  "truncated": false,
+  "cols": 15
+ },
+ {
+  "dataset": "048_Data",
+  "rows_original": 742,
+  "rows_kept": 742,
+  "truncated": false,
+  "cols": 28
+ },
+ {
+  "dataset": "049_Boris",
+  "rows_original": 3220,
+  "rows_kept": 3220,
+  "truncated": false,
+  "cols": 34
+ },
+ {
+  "dataset": "050_ING",
+  "rows_original": 7244,
+  "rows_kept": 7244,
+  "truncated": false,
+  "cols": 22
+ },
+ {
+  "dataset": "051_Pokemon",
+  "rows_original": 1072,
+  "rows_kept": 1072,
+  "truncated": false,
+  "cols": 13
+ },
+ {
+  "dataset": "052_Professional",
+  "rows_original": 1227,
+  "rows_kept": 1227,
+  "truncated": false,
+  "cols": 12
+ },
+ {
+  "dataset": "053_Patents",
+  "rows_original": 9999,
+  "rows_kept": 9999,
+  "truncated": false,
+  "cols": 20
+ },
+ {
+  "dataset": "054_Joe",
+  "rows_original": 491,
+  "rows_kept": 491,
+  "truncated": false,
+  "cols": 34
+ },
+ {
+  "dataset": "055_German",
+  "rows_original": 1000,
+  "rows_kept": 1000,
+  "truncated": false,
+  "cols": 18
+ },
+ {
+  "dataset": "056_Emoji",
+  "rows_original": 58,
+  "rows_kept": 58,
+  "truncated": false,
+  "cols": 35
+ },
+ {
+  "dataset": "057_Spain",
+  "rows_original": 20000,
+  "rows_kept": 20000,
+  "truncated": false,
+  "cols": 45
+ },
+ {
+  "dataset": "058_US",
+  "rows_original": 3523,
+  "rows_kept": 3523,
+  "truncated": false,
+  "cols": 52
+ },
+ {
+  "dataset": "059_Second",
+  "rows_original": 50000,
+  "rows_kept": 50000,
+  "truncated": false,
+  "cols": 21
+ },
+ {
+  "dataset": "060_Bakery",
+  "rows_original": 20507,
+  "rows_kept": 20507,
+  "truncated": false,
+  "cols": 5
+ },
+ {
+  "dataset": "061_Disneyland",
+  "rows_original": 42656,
+  "rows_kept": 42656,
+  "truncated": false,
+  "cols": 6
+ },
+ {
+  "dataset": "062_Trump",
+  "rows_original": 15039,
+  "rows_kept": 15039,
+  "truncated": false,
+  "cols": 20
+ },
+ {
+  "dataset": "063_Influencers",
+  "rows_original": 1039,
+  "rows_kept": 1039,
+  "truncated": false,
+  "cols": 14
+ },
+ {
+  "dataset": "064_Clustering",
+  "rows_original": 101,
+  "rows_kept": 101,
+  "truncated": false,
+  "cols": 18
+ },
+ {
+  "dataset": "004_Taxi",
+  "rows_original": 100000,
+  "rows_kept": 50000,
+  "truncated": true,
+  "cols": 20
+ },
+ {
+  "dataset": "005_NYC",
+  "rows_original": 100000,
+  "rows_kept": 50000,
+  "truncated": true,
+  "cols": 46
+ },
+ {
+  "dataset": "006_London",
+  "rows_original": 75241,
+  "rows_kept": 50000,
+  "truncated": true,
+  "cols": 74
+ },
+ {
+  "dataset": "008_Tornados",
+  "rows_original": 67558,
+  "rows_kept": 50000,
+  "truncated": true,
+  "cols": 14
+ },
+ {
+  "dataset": "009_Central",
+  "rows_original": 56245,
+  "rows_kept": 50000,
+  "truncated": true,
+  "cols": 6
+ },
+ {
+  "dataset": "011_SF",
+  "rows_original": 713107,
+  "rows_kept": 50000,
+  "truncated": true,
+  "cols": 35
+ },
+ {
+  "dataset": "024_Salary",
+  "rows_original": 216726,
+  "rows_kept": 50000,
+  "truncated": true,
+  "cols": 29
+ },
+ {
+  "dataset": "036_US",
+  "rows_original": 288300,
+  "rows_kept": 50000,
+  "truncated": true,
+  "cols": 9
+ },
+ {
+  "dataset": "039_Happy",
+  "rows_original": 100535,
+  "rows_kept": 50000,
+  "truncated": true,
+  "cols": 11
+ },
+ {
+  "dataset": "043_Predict",
+  "rows_original": 83656,
+  "rows_kept": 50000,
+  "truncated": true,
+  "cols": 20
+ },
+ {
+  "dataset": "044_IMDb",
+  "rows_original": 85855,
+  "rows_kept": 50000,
+  "truncated": true,
+  "cols": 22
+ },
+ {
+  "dataset": "046_120",
+  "rows_original": 271116,
+  "rows_kept": 50000,
+  "truncated": true,
+  "cols": 15
+ },
+ {
+  "dataset": "065_RFM",
+  "rows_original": 541909,
+  "rows_kept": 50000,
+  "truncated": true,
+  "cols": 8
+ }
+]

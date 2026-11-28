@@ -1,0 +1,14 @@
+{
+ "files": 31,
+ "built": 30,
+ "failed": 1,
+ "arl": {
+  "1": 30
+ },
+ "failures": [
+  {
+   "file": "data/ext/zenodo-b2/10888387/NGC2516_HR_diagram_to_zenodo.csv",
+   "error": "UnsupportedFormat: file:///Users/solgit/workspaces/ai-ready-transformation/data/ext/zenodo-b2/10888387/NGC2516_HR_diagram_to_zenodo.csv: [(0.0, 'delimited'), (0.0, 'json_records'), (0.0, 'xlsx')]"
+  }
+ ]
+}
