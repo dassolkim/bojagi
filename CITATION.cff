@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use Bojagi or its evaluation artifacts, please cite them as below."
+title: "Bojagi: agent-ready data packaging, with the agent-eval-v2 evaluation artifacts"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Dasol
+    orcid: "https://orcid.org/0000-0003-4389-5070"
+    affiliation: "National AI Institute for Science"
+repository-code: "https://github.com/dassolkim/bojagi"
+license: MIT
+version: 0.0.1
+keywords:
+  - AI-ready data
+  - LLM agents
+  - data packaging
+  - data quality
+  - preregistered evaluation

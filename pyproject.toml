@@ -1,7 +1,7 @@
 [project]
 name = "bojagi"
 version = "0.0.1"
-description = "AI-ready data transformation framework (가칭): LLM-compiled, reusable transformation plans executed deterministically at catalog scale"
+description = "Bojagi: packages raw tabular files into agent-ready data products with provenance, defect findings and an agent card"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"   # ADR-001: duckdb 2.0 macOS arm64 휠이 cp312까지
 license = "MIT"
